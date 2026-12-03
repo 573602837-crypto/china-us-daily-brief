@@ -1,0 +1,1721 @@
+[
+  {
+    "id": "art_oh19am",
+    "sourceName": "The Washington Post",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Trump has asked allies about who could replace Hegseth at the Pentagon",
+    "chineseTitle": "Trump has asked allies about who could replace Hegseth at…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2x0cnNhM2hxUDZhUklFM3RIU18wQnpOdXFrbENjVngzdXJjbWk1aHFPc0lZYkZrQ01aWldoYTBRbzVjbU1ORDZTUGNmZU1BS1VFeEhfUkxLNzVmdnlCOW52dkM3aEg4TTNRa0VwclJHdUlDTmVsakItM25kdkdwbWlvSHBXNVJFNFk2QmpyNzN5NmY5RW1wOUw5ZS1BUDNMMk95Tm5vS1ZqWXRQUVc0NXZuZlV0WDlvVVFFYXhWUkp3Zw?oc=5",
+    "publishedAt": "2026-12-03T21:59:14.000Z",
+    "fetchedAt": "2026-12-03T22:01:19.354Z",
+    "rawDescription": "Trump has asked allies about who could replace Hegseth at the Pentagon The Washington Post Trump stands by Hegseth as scrutiny of the Pentagon chief grows Politico Trump denies report he is asking allies about Hegseth replacement The Hill",
+    "contentSnippet": "Trump has asked allies about who could replace Hegseth at the Pentagon The Washington Post Trump stands by Hegseth as scrutiny of the Pentagon chief grows Politico Trump denies report he is asking allies about Hegseth replacement The Hill",
+    "summaryZh": "基于标题/摘要生成：Trump has asked allies about who could replace Hegseth at the 五角大楼 The Washington Post Trump stands",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "皮特·赫格塞思"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump has asked allies about who could replace Hegseth at the Pentagon Trump has asked allies"
+      },
+      {
+        "personId": "pete-hegseth",
+        "nameEn": "Pete Hegseth",
+        "nameZh": "皮特·赫格塞思",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Hegseth",
+        "confidence": "low",
+        "contextSnippet": "Trump has asked allies about who could replace Hegseth at the Pentagon Trump has asked allies about who could replace Hegseth at the Pentagon T"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump has asked allies about who could replace Hegseth at the Pentagon Trump has asked allies a"
+      },
+      {
+        "entityId": "pete-hegseth",
+        "name": "Pete Hegseth",
+        "type": "person",
+        "matchedAlias": "Hegseth",
+        "confidence": "medium",
+        "contextSnippet": "Trump has asked allies about who could replace Hegseth at the Pentagon Trump has asked allies about who could replace Hegseth at the Pentagon Th"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Pete Hegseth"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"Pete Hegseth\""
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_tdsgim",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’",
+    "chineseTitle": "Kushner Sues Author and Publisher of New Book，Calling It…",
+    "originalUrl": "https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html",
+    "publishedAt": "2026-12-03T21:55:46.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.069Z",
+    "rawDescription": "The book, “Princes of Thieves,” by the journalist Matthew Cole, says Mr. Kushner was given access to bank accounts containing roughly $2 billion when he was heavily involved in Mideast diplomacy.",
+    "contentSnippet": "The book, “Princes of Thieves,” by the journalist Matthew Cole, says Mr. Kushner was given access to bank accounts containing roughly $2 billion when he was heavily involved in Mideast diplomacy.",
+    "summaryZh": "基于标题/摘要生成：The book，“Princes of Thieves，” by the journalist Matthew Cole，says Mr. Kushner was given access to bank accounts containing roughly $2 billion when h…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_yv7023",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Lottery winner detained by ICE in East Boston alleges he had collarbone broken while being taken into custody, filings say",
+    "chineseTitle": "Lottery winner detained，filings say",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/03/metro/lottery-winner-ice-injury/",
+    "publishedAt": "2026-12-03T21:55:26.044Z",
+    "fetchedAt": "2026-12-03T22:01:04.109Z",
+    "rawDescription": "公开 sitemap 条目：Lottery winner detained by ICE in East Boston alleges he had collarbone broken while being taken into custody, filings say",
+    "contentSnippet": "公开 sitemap 条目：Lottery winner detained by ICE in East Boston alleges he had collarbone broken while being taken into custody, filings say",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Lottery winner detained，filings say",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_o9vp5u",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Kushner and Witkoff Don’t Understand the Ukraine War—But Putin Does",
+    "chineseTitle": "Kushner and Witkoff Don’t Understand the Ukraine War—But…",
+    "originalUrl": "https://www.theatlantic.com/ideas/2026/12/kushner-witkoff-ukraine-negotiations/689662/",
+    "publishedAt": "2026-12-03T21:54:03.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.106Z",
+    "rawDescription": "The president’s representatives think Ukrainians should just surrender their existence.",
+    "contentSnippet": "The president’s representatives think Ukrainians should just surrender their existence.",
+    "summaryZh": "基于标题/摘要生成：The president’s representatives think Ukrainians should just surrender their existence",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_snaf8v",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+    "chineseTitle": "The number of billionaires surges past 3，000 as their wea…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/03/business/billionaires-musk-huang-bezos/",
+    "publishedAt": "2026-12-03T21:53:24.864Z",
+    "fetchedAt": "2026-12-03T22:01:04.109Z",
+    "rawDescription": "公开 sitemap 条目：The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+    "contentSnippet": "公开 sitemap 条目：The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：The number of billionaires surges past 3，000 as their wealth hits nearly $20 trillion",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_31ova7",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
+    "chineseTitle": "Tech titan fumbles through fiery 参议院 hearing over 中国 sale…",
+    "originalUrl": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties",
+    "publishedAt": "2026-12-03T21:02:23.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.023Z",
+    "rawDescription": "Nvidia CEO Jensen Huang said he didn't know or couldn't remember about once every nine minutes as senators pressed him on chip diversions to China.",
+    "contentSnippet": "Nvidia CEO Jensen Huang said he didn't know or couldn't remember about once every nine minutes as senators pressed him on chip diversions to China.",
+    "summaryZh": "基于标题/摘要生成：Nvidia CEO Jensen Huang said he didn't know or couldn't remember about once every nine minutes as senators pressed him on 芯片 diversions to 中国",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "congress_china",
+      "us_china_relations",
+      "us_domestic"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties Nvidia CEO Jensen Huang said he didn't know"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_cruuj6",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
+    "chineseTitle": "Trump Signals That His Support for Nvidia’s Jensen Huang…",
+    "originalUrl": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
+    "publishedAt": "2026-12-03T20:48:15.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.070Z",
+    "rawDescription": "President Trump told The New York Times that Republicans should feel free to investigate Mr. Huang and his company. His remarks come as his embrace of Nvidia’s chief executive becomes a political liability.",
+    "contentSnippet": "President Trump told The New York Times that Republicans should feel free to investigate Mr. Huang and his company. His remarks come as his embrace of Nvidia’s chief executive becomes a political liability.",
+    "summaryZh": "基于标题/摘要生成：President Trump told The New York Times that 共和党人 should feel free to investigate Mr. Huang and his company. His remarks come as his embrace of Nvidi…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits Maggie Haberman, Jonath"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump Signals That His Support for Nvidia's Jensen Huang Has Its Limits Maggie Haberman, Jonath"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "ggie Haberman, Jonathan Swan and Ana Swanson President Trump told The New York Times that Republicans should feel free to investigate Mr. Huang and his company. His remarks come as his embrac"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Republican Party",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_niz2hh",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "New Jersey turns away tankers carrying Russian diesel",
+    "chineseTitle": "New Jersey turns away tankers carrying Russian diesel",
+    "originalUrl": "https://thehill.com/policy/energy-environment/6257867-nj-turns-away-russian-diesel/",
+    "publishedAt": "2026-12-03T20:20:54.000Z",
+    "fetchedAt": "2026-12-03T22:00:58.905Z",
+    "rawDescription": "New Jersey Gov. Mikie Sherrill (D) on Wednesday said her state had turned away tankers carrying Russian diesel after President Trump reached a deal with Russian President Vladimir Putin allowing his country to sell the fuel in the United States. “After [President] Trump’s corrupt and illegal Russian diesel deal with [Russian President] Vladimir Putin, three...",
+    "contentSnippet": "New Jersey Gov. Mikie Sherrill (D) on Wednesday said her state had turned away tankers carrying Russian diesel after President Trump reached a deal with Russian President Vladimir Putin allowing his country to sell the fuel in the United States. “After [President] Trump’s corrupt and illegal Russian diesel deal with [Russian President] Vladimir Putin, three...",
+    "summaryZh": "基于标题/摘要生成：New Jersey Gov. Mikie Sherrill (D) on Wednesday said her state had turned away tankers carrying Russian diesel after President Trump reached a deal w…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Wednesday said her state had turned away tankers carrying Russian diesel after President Trump reached a deal with Russian President Vladimir Putin allowing his country to sell the fue"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Wednesday said her state had turned away tankers carrying Russian diesel after President Trump reached a deal with Russian President Vladimir Putin allowing his country to sell the fue"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_m5hz2x",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Michael Caine’s A to Z of British Class",
+    "chineseTitle": "Michael Caine’s A to Z of British Class",
+    "originalUrl": "https://foreignpolicy.com/2026/12/03/michael-caine-united-kingdom-film-empire/",
+    "publishedAt": "2026-12-03T20:18:30.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.093Z",
+    "rawDescription": "The late actor was a working-class hero in a crumbling empire.",
+    "contentSnippet": "The late actor was a working-class hero in a crumbling empire.",
+    "summaryZh": "基于标题/摘要生成：The late actor was a working-class hero in a crumbling empire",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_luwpa",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
+    "chineseTitle": "Soros-backed prosecutor Steve Descano back in hot seat am…",
+    "originalUrl": "https://www.foxnews.com/politics/soros-backed-prosecutor-steve-descano-hot-seat-amid-eye-popping-crime-increase-fairfax-virginia",
+    "publishedAt": "2026-12-03T19:50:04.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.024Z",
+    "rawDescription": "Fairfax County Commonwealth's Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the reports cherry-picked.",
+    "contentSnippet": "Fairfax County Commonwealth's Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the reports cherry-picked.",
+    "summaryZh": "基于标题/摘要生成：Fairfax County Commonwealth's Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure，while 民主党人 call the repo…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "increase in Fairfax, Virginia Fairfax County Commonwealth's Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the re"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "increase in Fairfax, Virginia Fairfax County Commonwealth's Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the rep"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "ve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the reports cherry-picked. Fairfax County Commonwealth's Attorney Steve Descano face"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Democratic Party",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_7dd9ob",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Senate panel authorizes Lutnick subpoena if he skips hearing",
+    "chineseTitle": "参议院 panel authorizes Lutnick subpoena if he skips hearing",
+    "originalUrl": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
+    "publishedAt": "2026-12-03T18:36:58.000Z",
+    "fetchedAt": "2026-12-03T22:00:58.846Z",
+    "rawDescription": "The Senate Banking Committee voted Thursday to authorize a subpoena for Commerce Secretary Howard Lutnick if he again reneges on his commitment to testify publicly on the Jensen Huang saga . Why it matters: That Senate Republicans are preparing to compel testimony from a Trump Cabinet secretary underscores just how acute Hill Republicans' concerns are about the scandal — one of the few issues on which they've broadly defied Trump. Driving the news: Sen. Thom Tillis (R-N.C.) pushed for the subpoena during Thursday's public hearing with Nvidia CEO Jensen Huang and cited Lutnick's rescheduled hearing as the reason to ensure he keeps his commitment to testify. It took repeated negotiations with Senate Banking Committee chairman Sen. Tim Scott (R-S.C.), threats of a subpoena and White House in…",
+    "contentSnippet": "The Senate Banking Committee voted Thursday to authorize a subpoena for Commerce Secretary Howard Lutnick if he again reneges on his commitment to testify publicly on the Jensen Huang saga . Why it matters: That Senate Republicans are preparing to compel testimony from a Trump Cabinet secretary underscores just how acute Hill Republicans' concerns are about the scandal — one of the few issues on which they've broadly defied Trump. Driving the news: Sen. Thom Tillis (R-N.C.) pushed for the subpoena during Thursday's public hearing with Nvidia CEO Jensen Huang and cited Lutnick's rescheduled hearing as the reason to ensure he keeps his commitment to testify. It took repeated negotiations with Senate Banking Committee chairman Sen. Tim Scott (R-S.C.), threats of a subpoena and White House in…",
+    "summaryZh": "基于标题/摘要生成：The 参议院 Banking Committee voted Thursday to authorize a subpoena for Commerce Secretary Howard Lutnick if he again reneges on his commitment to testi…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "霍华德·卢特尼克"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "ng saga . Why it matters: That Senate Republicans are preparing to compel testimony from a Trump Cabinet secretary underscores just how acute Hill Republicans' concerns are about the sc"
+      },
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "The Senate Banking Committee voted Thursday to authorize a subpoena for Commerce Secretary Howard Lutnick if he again reneges on his commitment to testify publicly on the Jensen Huang saga . Why"
+      },
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lutnick",
+        "confidence": "low",
+        "contextSnippet": "Senate panel authorizes Lutnick subpoena if he skips hearing The Senate Banking Committee voted Thursday to authorize a"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "g saga . Why it matters: That Senate Republicans are preparing to compel testimony from a Trump Cabinet secretary underscores just how acute Hill Republicans' concerns are about the sca"
+      },
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "he Senate Banking Committee voted Thursday to authorize a subpoena for Commerce Secretary Howard Lutnick if he again reneges on his commitment to testify publicly on the Jensen Huang saga . Why"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "his commitment to testify publicly on the Jensen Huang saga . Why it matters: That Senate Republicans are preparing to compel testimony from a Trump Cabinet secretary underscores just how acu"
+      },
+      {
+        "entityId": "white-house",
+        "name": "White House",
+        "type": "organization",
+        "matchedAlias": "White House",
+        "confidence": "high",
+        "contextSnippet": "with Senate Banking Committee chairman Sen. Tim Scott (R-S.C.), threats of a subpoena and White House in… The Senate Banking Committee voted Thursday to authorize a subpoena for Commerce Secr"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "Senate panel authorizes Lutnick subpoena if he skips hearing The Senate Banking Committee voted"
+      },
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Lutnick",
+        "confidence": "medium",
+        "contextSnippet": "Lutnick Subpoena Nvidia Jensen Huang 公开 sitemap 条目：Lutnick Subpoena Nvidia Jensen Huang 公开 sitema"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party",
+      "White House",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Howard Lutnick",
+      "Republican Party",
+      "White House",
+      "Congress",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_jjqya9",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+    "chineseTitle": "Jensen Huang testimony：\"Possible\" 芯片 were diverted to 中国",
+    "originalUrl": "https://www.axios.com/2026/12/03/jensen-huang-hearing",
+    "publishedAt": "2026-12-03T17:40:15.000Z",
+    "fetchedAt": "2026-12-03T22:00:58.849Z",
+    "rawDescription": "Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company. After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia. Why it matters: The global AI titan is facing a credibility crisis over his shifting account of what he knew regarding his relationship with Alice Huang. Driving the news: Huang said the affair started in late 2024 and ended in early 2026, \"something like that,\" while the company put Alice Huang's…",
+    "contentSnippet": "Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company. After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia. Why it matters: The global AI titan is facing a credibility crisis over his shifting account of what he knew regarding his relationship with Alice Huang. Driving the news: Huang said the affair started in late 2024 and ended in early 2026, \"something like that,\" while the company put Alice Huang's…",
+    "summaryZh": "基于标题/摘要生成：Nvidia CEO Jensen Huang told 美国国会 Thursday that he continued his affair with a suspected 中国 spy for months after Nvidia stopped selling 芯片 to her com…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "us_domestic",
+      "congress_china",
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "sen Huang testimony: \"Possible\" chips were diverted to China Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidi"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_esowfo",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Warren grills Huang over chips smuggled to China: &#039;You lied to the public&#039;",
+    "chineseTitle": "Warren grills Huang over 芯片 smuggled to 中国：&#039;You lied…",
+    "originalUrl": "https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/",
+    "publishedAt": "2026-12-03T17:04:03.000Z",
+    "fetchedAt": "2026-12-03T22:00:58.907Z",
+    "rawDescription": "Sen. Elizabeth Warren (D-Mass.) grilled Nvidia CEO Jensen Huang on Thursday over the smuggling of his company’s chips to China, accusing him of not being forthcoming with lawmakers and the public. During Huang’s testimony before the Senate Banking Committee, Warren cited Huang previously stating clients had not diverted advanced Nvidia chips to China. Warren, the...",
+    "contentSnippet": "Sen. Elizabeth Warren (D-Mass.) grilled Nvidia CEO Jensen Huang on Thursday over the smuggling of his company’s chips to China, accusing him of not being forthcoming with lawmakers and the public. During Huang’s testimony before the Senate Banking Committee, Warren cited Huang previously stating clients had not diverted advanced Nvidia chips to China. Warren, the...",
+    "summaryZh": "基于标题/摘要生成：Sen. Elizabeth Warren (D-Mass.) grilled Nvidia CEO Jensen Huang on Thursday over the smuggling of his company’s 芯片 to 中国，accusing him of not being fo…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "us_china_relations",
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "not being forthcoming with lawmakers and the public. During Huang's testimony before the Senate Banking Committee, Warren cited Huang previously stating clients had not diverted advance"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "the-hill-technology https://thehill.com/policy/technology/feed/"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_vvvb4h",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "So Long to the Last Quiet Billionaire",
+    "chineseTitle": "So Long to the Last Quiet Billionaire",
+    "originalUrl": "https://www.theatlantic.com/ideas/2026/12/warren-buffet-othmer-reflection/689649/",
+    "publishedAt": "2026-12-03T15:41:00.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.109Z",
+    "rawDescription": "Warren Buffett was a remnant of a world where people could get rich by investing, saving, and sacrificing.",
+    "contentSnippet": "Warren Buffett was a remnant of a world where people could get rich by investing, saving, and sacrificing.",
+    "summaryZh": "基于标题/摘要生成：Warren Buffett was a remnant of a world where people could get rich by investing，saving，and sacrificing",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_2ei5r4",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump’s AUKUS Pledge Is Unraveling",
+    "chineseTitle": "Trump’s AUKUS Pledge Is Unraveling",
+    "originalUrl": "https://foreignpolicy.com/2026/12/03/aukus-australia-alliance-china-navy-nuclear-submarines-shipbuilding/",
+    "publishedAt": "2026-12-03T15:22:01.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.095Z",
+    "rawDescription": "The U.S. Navy’s shipbuilding malaise puts Australia’s promised submarines at risk.",
+    "contentSnippet": "The U.S. Navy’s shipbuilding malaise puts Australia’s promised submarines at risk.",
+    "summaryZh": "基于标题/摘要生成：The U.S. Navy’s shipbuilding malaise puts Australia’s promised submarines at risk",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump’s AUKUS Pledge Is Unraveling Derek Grossman The U.S. Navy’s shipbuilding malaise puts Aus"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump's AUKUS Pledge Is Unraveling Derek Grossman The U.S. Navy's shipbuilding malaise puts Aus"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_fs04mi",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How to Slow the AI Race",
+    "chineseTitle": "How to Slow the AI Race",
+    "originalUrl": "https://www.foreignaffairs.com/united-states/how-slow-ai-race",
+    "publishedAt": "2026-12-03T09:00:00.000Z",
+    "fetchedAt": "2026-12-03T22:00:58.890Z",
+    "rawDescription": "Countries can create new tech standards without a new treaty.",
+    "contentSnippet": "Countries can create new tech standards without a new treaty.",
+    "summaryZh": "基于标题/摘要生成：Countries can create new tech standards without a new treaty",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/China/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ud07w0",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Jack Smith to publish memoir about Trump investigations",
+    "chineseTitle": "Jack Smith to publish memoir about Trump investigations",
+    "originalUrl": "https://www.politico.com/news/2026/12/02/jack-smith-trump-investigations-memoir-01188693",
+    "publishedAt": "2026-12-02T18:14:46.000Z",
+    "fetchedAt": "2026-12-03T22:00:58.961Z",
+    "rawDescription": "The former special counsel said he believes “principles that underlie the rule of law in our country” are under siege.",
+    "contentSnippet": "The former special counsel said he believes “principles that underlie the rule of law in our country” are under siege.",
+    "summaryZh": "基于标题/摘要生成：The former special counsel said he believes “principles that underlie the rule of law in our country” are under siege",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Jack Smith to publish memoir about Trump investigations By Gregory Svirnovskiy The former special counsel said he believes “princi"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Jack Smith to publish memoir about Trump investigations By Gregory Svirnovskiy The former special counsel said he believes \"princi"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "site:politico.com China OR Taiwan OR Trump OR Congress",
+      "site:politico.com Congress China OR Taiwan OR Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_wqxacl",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "GOP sweats midterm repeat in Louisiana runoff",
+    "chineseTitle": "GOP sweats midterm repeat in Louisiana runoff",
+    "originalUrl": "https://www.politico.com/news/2026/12/02/louisiana-election-runoff-2026-01187591",
+    "publishedAt": "2026-12-02T15:00:00.000Z",
+    "fetchedAt": "2026-12-03T22:00:58.962Z",
+    "rawDescription": "Republicans are racing to shore up a deep-red seat ahead of a mid-December election, fearing that Democrats can add another seat to their yawning majority.",
+    "contentSnippet": "Republicans are racing to shore up a deep-red seat ahead of a mid-December election, fearing that Democrats can add another seat to their yawning majority.",
+    "summaryZh": "基于标题/摘要生成：共和党人 are racing to shore up a deep-red seat ahead of a mid-December 选举，fearing that 民主党人 can add another seat to their yawning majority",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "ans are racing to shore up a deep-red seat ahead of a mid-December election, fearing that Democrats can add another seat to their yawning majority. Republicans are racing to shore up a deep"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "GOP sweats midterm repeat in Louisiana runoff By Aaron Pellish and Andrew Howard Republicans are racing to shore up a deep-red seat ahead of a mid-December election, fearing that Dem"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "GOP",
+        "confidence": "high",
+        "contextSnippet": "GOP sweats midterm repeat in Louisiana runoff GOP sweats midterm repeat in Louisiana runoff P"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Republican Party",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "\"Republican Party\""
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_8crus8",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "After American Primacy",
+    "chineseTitle": "After American Primacy",
+    "originalUrl": "https://www.foreignaffairs.com/united-states/after-american-primacy",
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "fetchedAt": "2026-12-03T22:00:58.893Z",
+    "rawDescription": "For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian president, hawkish neoconservatives, technocratic stewards of national security, and progressive forces assembled under an anti-Trump tent.This coalition supported Joe Biden when he assumed the presidency. Throughout the Biden years, the foundations of the United States’ conventional role in the world—its national security bureaucracy, its alliances, and its rhetorical commitment to a rules-based order—were temporarily fortified, most notably to support NATO expansion and Ukraine’s defense. Meanwhile, the administratio…",
+    "contentSnippet": "For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian president, hawkish neoconservatives, technocratic stewards of national security, and progressive forces assembled under an anti-Trump tent.This coalition supported Joe Biden when he assumed the presidency. Throughout the Biden years, the foundations of the United States’ conventional role in the world—its national security bureaucracy, its alliances, and its rhetorical commitment to a rules-based order—were temporarily fortified, most notably to support NATO expansion and Ukraine’s defense. Meanwhile, the administratio…",
+    "summaryZh": "基于标题/摘要生成：For a decade，民主党人 have struggled to forge a coherent foreign 政策. Instead，the unifying force for the party’s foreign 政策 apparatus has been opposition…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures",
+      "other_related",
+      "us_domestic",
+      "china_tech_policy"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian pres"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "ng force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian pres"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "urity, and progressive forces assembled under an anti-Trump tent.This coalition supported Joe Biden when he assumed the presidency. Throughout the Biden years, the foundations of the United"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "y, and progressive forces assembled under an anti-Trump tent.This coalition supported Joe Biden when he assumed the presidency. Throughout the Biden years, the foundations of the United"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "unifying force for the party's foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian pres"
+      },
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "urity, and progressive forces assembled under an anti-Trump tent.This coalition supported Joe Biden when he assumed the presidency. Throughout the Biden years, the foundations of the United"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "After American Primacy Ben Rhodes For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the pa"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Joe Biden",
+      "Democratic Party",
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_mm7t0t",
+    "sourceName": "The Washington Post",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "It’s time for Marco Rubio to resign",
+    "chineseTitle": "It’s time for Marco Rubio to resign",
+    "originalUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTklhQkpUTnlkQ2NCbEVPQWVyX3kwRGNpaGdHN2U4UEdoZm5XZEJDelFRcUQzMEJObk1fRE1CaThKT0ZITzBMNkdnVl9uM2NCZEdZYVBZUlpwdHVLV3A0Nmhja2hTcEc2NHN2SU1LOGVBUEhlYmNkTFBrYWZSSEM0SDE3SQ?oc=5",
+    "publishedAt": "2026-12-02T01:08:34.000Z",
+    "fetchedAt": "2026-12-03T22:01:19.350Z",
+    "rawDescription": "It’s time for Marco Rubio to resign The Washington Post",
+    "contentSnippet": "It’s time for Marco Rubio to resign The Washington Post",
+    "summaryZh": "基于标题/摘要生成：It’s time for Marco Rubio to resign The Washington Post",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "It’s time for Marco Rubio to resign It’s time for Marco Rubio to resign The Washington Post It’s time for Marco Ru"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "It’s time for Marco Rubio to resign It’s time for Marco Rubio to resign The Washington Post It’s time for Marco Ru"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "It's time for Marco Rubio to resign It's time for Marco Rubio to resign The Washington Post It's time for Marco Rub"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Marco Rubio"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"Marco Rubio\""
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_gbv6sl",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "AFPI Celebrates Passage of BAAJA, Advancing American Energy Dominance – AFPI",
+    "chineseTitle": "AFPI Celebrates Passage of BAAJA，Advancing American Energ…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLUpqVE5KZWpLTzY0VzQtTjd0Vjg0MUQ1M2tWenctZjJ3LVNmQ3hNaUh5Sktaa2tjTTFyUkpqUGhsSkpaN2VpallERDFUQWFBT016ZVBLRnNTd2NHX1hES1BBSFJwVVJGSHRhUGRpaXRhQ09aMHdRQWZHWGdwVnFFYmVvSHluRXhXLTV5Qzl5dndnV0NMei1nTGJXSzNKSzk1X2dMVk95Sk5BUnM?oc=5",
+    "publishedAt": "2026-12-01T23:01:49.000Z",
+    "fetchedAt": "2026-12-03T22:01:19.393Z",
+    "rawDescription": "AFPI Celebrates Passage of BAAJA, Advancing American Energy Dominance – AFPI americafirstpolicy.com",
+    "contentSnippet": "AFPI Celebrates Passage of BAAJA, Advancing American Energy Dominance – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：AFPI Celebrates Passage of BAAJA，Advancing American Energy Dominance – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "AFPI Celebrates Passage of BAAJA, Advancing American Energy Dominance – AFPI AFPI Celebrates P"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Congress"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_oolktk",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "https://truthsocial.com/users/realDonaldTrump/statuses/117683175541431490During my conversations in China with President Vladimir Putin, of Russia, I spent a lot of time talking about the fact that I would like to see President Putin pull back all Military aggr",
+    "chineseTitle": "https：，，truthsocial.com，users，realDonaldTrump，statuses，11…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rMGQxWERld1N2LUdUS21ETkJHVFJzcTV6SUJKcjdqRFRJOEI5eFJKajI0MjJOR3Vrc09NRjZJRzdJazdZTDg2X0VEUEhlaG1TaDRpVWJXQzlBWnB4NkRPNjF1Zzdxd0tqdUQ2UW8yNmJoLVU?oc=5",
+    "publishedAt": "2026-11-26T15:09:15.000Z",
+    "fetchedAt": "2026-12-03T22:01:19.597Z",
+    "rawDescription": "https://truthsocial.com/users/realDonaldTrump/statuses/117683175541431490During my conversations in China with President Vladimir Putin, of Russia, I spent a lot of time talking about the fact that I would like to see President Putin pull back all Military aggr Truth Social",
+    "contentSnippet": "https://truthsocial.com/users/realDonaldTrump/statuses/117683175541431490During my conversations in China with President Vladimir Putin, of Russia, I spent a lot of time talking about the fact that I would like to see President Putin pull back all Military aggr Truth Social",
+    "summaryZh": "基于标题/摘要生成：https：，，truthsocial.com，users，realDonaldTrump，statuses，117683175541431490During my conversations in 中国 with President Vladimir Putin，of Russia，I spen…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "lking about the fact that I would like to see President Putin pull back all Military aggr Truth Social https://truthsocial.com/users/realDonaldTrump/statuses/117683175541431490During my conver"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_yl8y03",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "I am proud to announce that, effective immediately, I am banning Fake News CNN, MSNOW (who recently changed their name from MSNBC due to lack of viewership and credibility!), and Politico (The recipients of an illegal and ridiculous $8 Million Dollar sub",
+    "chineseTitle": "I am proud to announce that，effective immediately，I am ba…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EZHF4R0FSakQxbFdyMUF5SjdnNTNBRW1MendlZkg5dnZ2WG5sNWhlcnNRZnY0cFRpLUxhSW9reHpNb2tOblhVQndfMWM5YmNTc09rdVVGbjFfVFVWZGJEa2hfNjVpQ0tMal9z?oc=5",
+    "publishedAt": "2026-09-18T19:15:02.000Z",
+    "fetchedAt": "2026-12-03T22:01:19.596Z",
+    "rawDescription": "I am proud to announce that, effective immediately, I am banning Fake News CNN, MSNOW (who recently changed their name from MSNBC due to lack of viewership and credibility!), and Politico (The recipients of an illegal and ridiculous $8 Million Dollar sub Truth Social",
+    "contentSnippet": "I am proud to announce that, effective immediately, I am banning Fake News CNN, MSNOW (who recently changed their name from MSNBC due to lack of viewership and credibility!), and Politico (The recipients of an illegal and ridiculous $8 Million Dollar sub Truth Social",
+    "summaryZh": "基于标题/摘要生成：I am proud to announce that，effective immediately，I am banning Fake News CNN，MSNOW (who recently changed their name from MSNBC due to lack of viewers…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "bility!), and Politico (The recipients of an illegal and ridiculous $8 Million Dollar sub Truth Social I am proud to announce that, effective immediately, I am banning Fake News CNN, MSNOW (wh"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ifk8xt",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Lighthizer – AFPI",
+    "chineseTitle": "The Honorable Robert Lighthizer – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2STBHMXNzZTE3d3A4RGVHQWtwemFOcVJVVUwxWDhHQjRZWU1mVkhtalFBNk1hclhTWGpENEd6ZkJDWC1Gc0xKNHNsUHRQWGE1ZHlDUVRPRm51NzlNcUJFWUxiUEI?oc=5",
+    "publishedAt": "2026-09-18T03:00:14.000Z",
+    "fetchedAt": "2026-12-03T22:01:19.363Z",
+    "rawDescription": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "罗伯特·莱特希泽"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      },
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lighthizer",
+        "confidence": "low",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "robert-lighthizer",
+        "name": "Robert Lighthizer",
+        "type": "person",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert"
+      },
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert Lighth"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "Robert Lighthizer",
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"Robert Lighthizer\"",
+      "\"Robert Lighthizer\" China",
+      "\"America First Policy Institute\" trade",
+      "\"Robert Lighthizer\" Taiwan"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4kwty9",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "How Foreign Aid Benefits The American People And Bolsters National Security",
+    "chineseTitle": "How Foreign Aid Benefits The American People And Bolsters…",
+    "originalUrl": "https://nationalsecurityaction.org/how-foreign-aid-benefits-the-american-people-and-bolsters-national-security",
+    "publishedAt": "2025-06-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-03T22:01:04.069Z",
+    "rawDescription": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "contentSnippet": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters 国家安全",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_axbi8n",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "chineseTitle": "Leading 中国 Property Developer Reports Huge loss，in Sign o…",
+    "originalUrl": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
+    "publishedAt": "2025-01-27T17:32:00.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.163Z",
+    "rawDescription": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "contentSnippet": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "summaryZh": "基于标题/摘要生成：Troubles at Vanke raise questions about the continued spread of the property crisis and whether the 中国 state will step in",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_3zp5n7",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "chineseTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies…",
+    "originalUrl": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
+    "publishedAt": "2025-01-27T17:12:00.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.164Z",
+    "rawDescription": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "contentSnippet": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "summaryZh": "基于标题/摘要生成：Some of the women were held alone for extended periods and spent eight months in tunnels，an Israeli medical official said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9b0wvn",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "American Public Opinion On Us China Policy",
+    "chineseTitle": "American Public Opinion On Us 中国 政策",
+    "originalUrl": "https://nationalsecurityaction.org/american-public-opinion-on-us-china-policy",
+    "publishedAt": "2024-07-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-03T22:01:04.068Z",
+    "rawDescription": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "contentSnippet": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：American Public Opinion On Us 中国 政策",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "china-policy",
+        "name": "China policy",
+        "type": "issue",
+        "matchedAlias": "China policy",
+        "confidence": "high",
+        "contextSnippet": "American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Op"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "China policy",
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1nutzs",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill",
+    "chineseTitle": "Meet the woman steering Biden's bipartisan winning streak…",
+    "originalUrl": "https://www.cnn.com/2022/12/11/politics/louisa-terrell-legislative-director/index.html",
+    "publishedAt": "2022-12-11T16:16:48.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.055Z",
+    "rawDescription": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "contentSnippet": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "summaryZh": "基于标题/摘要生成：The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midt"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill The Biden administration managed to rack up"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midte"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms. The Biden"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Democratic Party",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_at8qj6",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter",
+    "chineseTitle": "How Kyrsten Sinema's decision makes 民主党人' 2024 参议院 map ti…",
+    "originalUrl": "https://www.cnn.com/2022/12/10/politics/kyrsten-sinema-independent-democrats/index.html",
+    "publishedAt": "2022-12-10T17:24:17.000Z",
+    "fetchedAt": "2026-12-03T22:00:59.052Z",
+    "rawDescription": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "contentSnippet": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "summaryZh": "基于标题/摘要生成：Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political wo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  }
+]
