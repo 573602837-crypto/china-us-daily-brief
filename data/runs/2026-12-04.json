@@ -1,11 +1,11 @@
 {
   "runDate": "2026-12-04",
-  "startedAt": "2026-12-03T22:00:47.077Z",
-  "endedAt": "2026-12-03T22:04:30.771Z",
+  "startedAt": "2026-12-04T11:28:14.842Z",
+  "endedAt": "2026-12-04T11:32:01.511Z",
   "status": "partial",
-  "totalFetched": 1645,
-  "totalSaved": 30,
-  "totalSkipped": 1615,
+  "totalFetched": 2269,
+  "totalSaved": 0,
+  "totalSkipped": 2269,
   "providerLogs": [
     {
       "providerName": "TruthSocialProvider",
@@ -30,8 +30,8 @@
       "query": "axios https://www.axios.com/feeds/feed.rss",
       "status": "success",
       "totalFetched": 20,
-      "totalSaved": 2,
-      "totalSkipped": 18
+      "totalSaved": 0,
+      "totalSkipped": 20
     },
     {
       "providerName": "RssProvider",
@@ -47,16 +47,16 @@
       "query": "foreign-affairs https://www.foreignaffairs.com/rss.xml",
       "status": "success",
       "totalFetched": 16,
-      "totalSaved": 2,
-      "totalSkipped": 14
+      "totalSaved": 0,
+      "totalSkipped": 16
     },
     {
       "providerName": "RssProvider",
       "query": "the-hill https://thehill.com/policy/international/feed/",
       "status": "success",
       "totalFetched": 12,
-      "totalSaved": 2,
-      "totalSkipped": 10
+      "totalSaved": 0,
+      "totalSkipped": 12
     },
     {
       "providerName": "RssProvider",
@@ -87,8 +87,8 @@
       "query": "politico https://rss.politico.com/politics-news.xml",
       "status": "success",
       "totalFetched": 16,
-      "totalSaved": 2,
-      "totalSkipped": 14
+      "totalSaved": 0,
+      "totalSkipped": 16
     },
     {
       "providerName": "RssProvider",
@@ -119,16 +119,16 @@
       "query": "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
       "status": "success",
       "totalFetched": 20,
-      "totalSaved": 2,
-      "totalSkipped": 18
+      "totalSaved": 0,
+      "totalSkipped": 20
     },
     {
       "providerName": "RssProvider",
       "query": "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss",
       "status": "success",
       "totalFetched": 18,
-      "totalSaved": 2,
-      "totalSkipped": 16
+      "totalSaved": 0,
+      "totalSkipped": 18
     },
     {
       "providerName": "RssProvider",
@@ -153,8 +153,8 @@
       "query": "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
       "status": "success",
       "totalFetched": 16,
-      "totalSaved": 2,
-      "totalSkipped": 14
+      "totalSaved": 0,
+      "totalSkipped": 16
     },
     {
       "providerName": "RssProvider",
@@ -169,16 +169,16 @@
       "query": "foreign-policy https://foreignpolicy.com/feed/",
       "status": "success",
       "totalFetched": 16,
-      "totalSaved": 2,
-      "totalSkipped": 14
+      "totalSaved": 0,
+      "totalSkipped": 16
     },
     {
       "providerName": "RssProvider",
       "query": "the-atlantic https://www.theatlantic.com/feed/all/",
       "status": "success",
       "totalFetched": 16,
-      "totalSaved": 2,
-      "totalSkipped": 14
+      "totalSaved": 0,
+      "totalSkipped": 16
     },
     {
       "providerName": "RssProvider",
@@ -219,8 +219,8 @@
       "query": "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml",
       "status": "success",
       "totalFetched": 16,
-      "totalSaved": 2,
-      "totalSkipped": 14
+      "totalSaved": 0,
+      "totalSkipped": 16
     },
     {
       "providerName": "RssProvider",
@@ -287,8 +287,8 @@
       "query": "national-security-action https://nationalsecurityaction.org/sitemap.xml",
       "status": "success",
       "totalFetched": 12,
-      "totalSaved": 2,
-      "totalSkipped": 22
+      "totalSaved": 0,
+      "totalSkipped": 24
     },
     {
       "providerName": "SitemapProvider",
@@ -582,9 +582,9 @@
       "providerName": "PublicPageProvider",
       "query": "boston-globe https://www.bostonglobe.com/nation/",
       "status": "success",
-      "totalFetched": 11,
+      "totalFetched": 12,
       "totalSaved": 0,
-      "totalSkipped": 11
+      "totalSkipped": 12
     },
     {
       "providerName": "PublicPageProvider",
@@ -754,54 +754,50 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Truth Social\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"America First Policy Institute\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Donald Trump\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"JD Vance\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Marco Rubio\"",
       "status": "success",
       "totalFetched": 10,
-      "totalSaved": 1,
-      "totalSkipped": 9
+      "totalSaved": 0,
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Pete Hegseth\"",
       "status": "success",
       "totalFetched": 10,
-      "totalSaved": 1,
-      "totalSkipped": 9
+      "totalSaved": 0,
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -814,29 +810,26 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Howard Lutnick\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Mike Johnson\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"John Thune\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -851,26 +844,24 @@
       "query": "\"Robert Lighthizer\"",
       "status": "success",
       "totalFetched": 10,
-      "totalSaved": 1,
-      "totalSkipped": 9
+      "totalSaved": 0,
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Stephen Miller\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Michael Needham\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -891,11 +882,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Jake Sullivan\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -916,29 +906,26 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Antony Blinken\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Chuck Schumer\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Hakeem Jeffries\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -967,11 +954,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Democratic Party\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -992,20 +978,18 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"State Department\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Commerce Department\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1026,20 +1010,18 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"China policy\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"export controls\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1060,28 +1042,26 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Truth Social\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"America First Policy Institute\" Congress",
       "status": "success",
       "totalFetched": 10,
-      "totalSaved": 1,
-      "totalSkipped": 9
+      "totalSaved": 0,
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Donald Trump\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1094,20 +1074,18 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Marco Rubio\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Pete Hegseth\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1120,11 +1098,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Howard Lutnick\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1145,11 +1122,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Elise Stefanik\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1170,38 +1146,34 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Michael Needham\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Susie Wiles\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Gavin Newsom\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Jake Sullivan\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1230,11 +1202,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Chuck Schumer\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1303,11 +1274,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Commerce Department\" China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1360,11 +1330,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Truth Social\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1377,11 +1346,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Donald Trump\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1410,11 +1378,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Scott Bessent\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1467,20 +1434,18 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Michael Needham\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 3,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 3
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Susie Wiles\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 2,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 2
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1493,11 +1458,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Jake Sullivan\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1518,11 +1482,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Antony Blinken\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1535,11 +1498,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Hakeem Jeffries\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1552,11 +1514,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"National Security Action\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1593,38 +1554,34 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"State Department\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Commerce Department\" Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "USTR Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "Congress Taiwan",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1669,20 +1626,18 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"America First Policy Institute\" technology",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "site:thehill.com China OR Taiwan OR Trump OR Congress",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1727,11 +1682,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "site:politico.com White House China OR Taiwan OR Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1752,11 +1706,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Donald Trump\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1769,20 +1722,18 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Marco Rubio\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Pete Hegseth\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1819,29 +1770,26 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Elise Stefanik\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Robert Lighthizer\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Stephen Miller\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1862,11 +1810,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Gavin Newsom\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1887,29 +1834,26 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Kamala Harris\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Antony Blinken\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Chuck Schumer\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -1922,11 +1866,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Nancy Pelosi\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -2011,20 +1954,18 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"export controls\" Trump",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"JD Vance\" \"Michael Needham\"",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 8,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 8
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -2039,35 +1980,32 @@
       "query": "site:truthsocial.com/@realDonaldTrump China",
       "status": "success",
       "totalFetched": 10,
-      "totalSaved": 2,
-      "totalSkipped": 8
+      "totalSaved": 0,
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "\"Truth Social\" Congress",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "AFPI",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "site:thehill.com China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -2080,11 +2018,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "site:foxnews.com China OR Taiwan OR Trump OR Congress",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -2097,11 +2034,10 @@
     {
       "providerName": "GoogleNewsRssProvider",
       "query": "site:nytimes.com China",
-      "status": "failed",
-      "errorMessage": "HTTP 429",
-      "totalFetched": 0,
+      "status": "success",
+      "totalFetched": 10,
       "totalSaved": 0,
-      "totalSkipped": 0
+      "totalSkipped": 10
     },
     {
       "providerName": "GoogleNewsRssProvider",
@@ -2123,7 +2059,7 @@
       "providerName": "SourceCoverageProvider",
       "query": "domain:thehill.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)",
       "status": "failed",
-      "errorMessage": "fetch failed",
+      "errorMessage": "HTTP 429",
       "totalFetched": 0,
       "totalSaved": 0,
       "totalSkipped": 0
@@ -2132,7 +2068,7 @@
       "providerName": "SourceCoverageProvider",
       "query": "domain:axios.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)",
       "status": "failed",
-      "errorMessage": "fetch failed",
+      "errorMessage": "HTTP 429",
       "totalFetched": 0,
       "totalSaved": 0,
       "totalSkipped": 0
@@ -2141,7 +2077,7 @@
       "providerName": "SourceCoverageProvider",
       "query": "domain:politico.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)",
       "status": "failed",
-      "errorMessage": "fetch failed",
+      "errorMessage": "HTTP 429",
       "totalFetched": 0,
       "totalSaved": 0,
       "totalSkipped": 0
@@ -2150,7 +2086,7 @@
       "providerName": "SourceCoverageProvider",
       "query": "domain:foxnews.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)",
       "status": "failed",
-      "errorMessage": "fetch failed",
+      "errorMessage": "HTTP 429",
       "totalFetched": 0,
       "totalSaved": 0,
       "totalSkipped": 0
@@ -2159,7 +2095,7 @@
       "providerName": "SourceCoverageProvider",
       "query": "domain:cnn.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)",
       "status": "failed",
-      "errorMessage": "fetch failed",
+      "errorMessage": "HTTP 429",
       "totalFetched": 0,
       "totalSaved": 0,
       "totalSkipped": 0
@@ -2168,7 +2104,7 @@
       "providerName": "SourceCoverageProvider",
       "query": "domain:bostonglobe.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)",
       "status": "failed",
-      "errorMessage": "fetch failed",
+      "errorMessage": "HTTP 429",
       "totalFetched": 0,
       "totalSaved": 0,
       "totalSkipped": 0
@@ -2177,7 +2113,7 @@
       "providerName": "SourceCoverageProvider",
       "query": "domain:wsj.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)",
       "status": "failed",
-      "errorMessage": "fetch failed",
+      "errorMessage": "HTTP 429",
       "totalFetched": 0,
       "totalSaved": 0,
       "totalSkipped": 0
@@ -2195,7 +2131,7 @@
       "providerName": "SourceCoverageProvider",
       "query": "domain:nytimes.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)",
       "status": "failed",
-      "errorMessage": "HTTP 429",
+      "errorMessage": "fetch failed",
       "totalFetched": 0,
       "totalSaved": 0,
       "totalSkipped": 0
@@ -2240,7 +2176,7 @@
       "providerName": "SourceCoverageProvider",
       "query": "domain:nationalsecurityaction.org (Congress OR national security OR election OR Trump)",
       "status": "failed",
-      "errorMessage": "HTTP 429",
+      "errorMessage": "fetch failed",
       "totalFetched": 0,
       "totalSaved": 0,
       "totalSkipped": 0

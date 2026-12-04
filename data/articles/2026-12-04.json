@@ -39,6 +39,15 @@
         "matchedAlias": "Hegseth",
         "confidence": "low",
         "contextSnippet": "Trump has asked allies about who could replace Hegseth at the Pentagon Trump has asked allies about who could replace Hegseth at the Pentagon T"
+      },
+      {
+        "personId": "pete-hegseth",
+        "nameEn": "Pete Hegseth",
+        "nameZh": "皮特·赫格塞思",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Pete Hegseth",
+        "confidence": "high",
+        "contextSnippet": "to replace him’ The Hill Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth Time Magazine Hegseth’s future in doubt as Trump said to discuss potential replacements"
       }
     ],
     "entityMatches": [
@@ -57,6 +66,14 @@
         "matchedAlias": "Hegseth",
         "confidence": "medium",
         "contextSnippet": "Trump has asked allies about who could replace Hegseth at the Pentagon Trump has asked allies about who could replace Hegseth at the Pentagon Th"
+      },
+      {
+        "entityId": "pete-hegseth",
+        "name": "Pete Hegseth",
+        "type": "person",
+        "matchedAlias": "Pete Hegseth",
+        "confidence": "high",
+        "contextSnippet": "o replace him' The Hill Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth Time Magazine Hegseth's future in doubt as Trump said to discuss potential replacements T"
       }
     ],
     "relatedOrganizationTags": [],
@@ -71,7 +88,8 @@
       "entity"
     ],
     "matchedQueries": [
-      "\"Pete Hegseth\""
+      "\"Pete Hegseth\"",
+      "\"Pete Hegseth\" Trump"
     ],
     "importanceLevel": 2,
     "chinaRelated": false
@@ -175,13 +193,15 @@
       "The Atlantic"
     ],
     "providersSeen": [
-      "RssProvider"
+      "RssProvider",
+      "GoogleNewsRssProvider"
     ],
     "discoveryLayers": [
       "source"
     ],
     "matchedQueries": [
-      "the-atlantic https://www.theatlantic.com/feed/all/"
+      "the-atlantic https://www.theatlantic.com/feed/all/",
+      "site:theatlantic.com China OR Taiwan OR Trump OR politics"
     ],
     "importanceLevel": 3,
     "chinaRelated": false
@@ -1190,7 +1210,8 @@
       "entity"
     ],
     "matchedQueries": [
-      "\"Marco Rubio\""
+      "\"Marco Rubio\"",
+      "\"Marco Rubio\" Trump"
     ],
     "importanceLevel": 3,
     "chinaRelated": false
@@ -1237,7 +1258,8 @@
       "entity"
     ],
     "matchedQueries": [
-      "\"America First Policy Institute\" Congress"
+      "\"America First Policy Institute\" Congress",
+      "AFPI"
     ],
     "importanceLevel": 2,
     "chinaRelated": false
@@ -1411,7 +1433,10 @@
       "\"Robert Lighthizer\"",
       "\"Robert Lighthizer\" China",
       "\"America First Policy Institute\" trade",
-      "\"Robert Lighthizer\" Taiwan"
+      "\"Robert Lighthizer\" Taiwan",
+      "\"America First Policy Institute\" Taiwan",
+      "\"Robert Lighthizer\" Trump",
+      "AFPI"
     ],
     "importanceLevel": 3,
     "chinaRelated": false
