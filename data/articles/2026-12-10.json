@@ -1,0 +1,1845 @@
+[
+  {
+    "id": "art_2bhuqf",
+    "sourceName": "The Washington Post",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Opinion | The GOP doesn’t need a presidential nominee who talks like Obama",
+    "chineseTitle": "Opinion | The GOP doesn’t need a presidential nominee who…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3lXcFBwWnpVX1dWQVhDLW5WeDdfTlZQX1RvR2JFcnNKWW51RklseHdhS05pczZiRGdEeGh5eDFPeHNrME1rNFdVamVLWUF6MjJzYlVUb2JjSmxQLXM2QlRWS2dxS051UjFRNHJRbGI5cFI3UmVJaTBtYkdRbEtPZnJ0cmU5SF9lRDhVU1UxMExqVW9QOUpnX0J1QlpxcF9FSjNJTzRIV3RTQVE?oc=5",
+    "publishedAt": "2026-12-10T11:06:44.000Z",
+    "fetchedAt": "2026-12-10T11:09:10.239Z",
+    "rawDescription": "Opinion | The GOP doesn’t need a presidential nominee who talks like Obama The Washington Post",
+    "contentSnippet": "Opinion | The GOP doesn’t need a presidential nominee who talks like Obama The Washington Post",
+    "summaryZh": "基于标题/摘要生成：Opinion | The GOP doesn’t need a presidential nominee who talks like Obama The Washington Post",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "GOP",
+        "confidence": "high",
+        "contextSnippet": "Opinion | The GOP doesn't need a presidential nominee who talks like Obama Opinion | The GOP doesn't need a"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "Republican Party",
+      "JD Vance"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"JD Vance\""
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_983l7s",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "From Schumer to A.O.C.: The Democrats’ Generational Shift",
+    "chineseTitle": "From Schumer to A.O.C.：The 民主党人’ Generational Shift",
+    "originalUrl": "https://www.nytimes.com/2026/12/10/podcasts/the-daily/schumer-aoc-democrats-2028-election.html",
+    "publishedAt": "2026-12-10T11:00:15.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.492Z",
+    "rawDescription": "The New York congresswoman Alexandria Ocasio-Cortez declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement.",
+    "contentSnippet": "The New York congresswoman Alexandria Ocasio-Cortez declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement.",
+    "summaryZh": "基于标题/摘要生成：The New York congresswoman Alexandria Ocasio-Cortez declared her intent to run for the 参议院 less than two days after Senator Chuck Schumer announced h…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "查克·舒默"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "chuck-schumer",
+        "nameEn": "Chuck Schumer",
+        "nameZh": "查克·舒默",
+        "team": "民主党重点人物",
+        "matchedAlias": "Chuck Schumer",
+        "confidence": "high",
+        "contextSnippet": "Ocasio-Cortez declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement. The New York congresswoman Alexandria Ocasio-Cortez declared he"
+      },
+      {
+        "personId": "chuck-schumer",
+        "nameEn": "Chuck Schumer",
+        "nameZh": "查克·舒默",
+        "team": "民主党重点人物",
+        "matchedAlias": "Schumer",
+        "confidence": "low",
+        "contextSnippet": "From Schumer to A.O.C.: The Democrats’ Generational Shift Michael Barbaro, Shane Goldmacher, Michael G"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "chuck-schumer",
+        "name": "Chuck Schumer",
+        "type": "person",
+        "matchedAlias": "Chuck Schumer",
+        "confidence": "high",
+        "contextSnippet": "Ocasio-Cortez declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement. The New York congresswoman Alexandria Ocasio-Cortez declared he"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "From Schumer to A.O.C.: The Democrats' Generational Shift Michael Barbaro, Shane Goldmacher, Michael Gold, Reid J. Epstein, Ste"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "ey The New York congresswoman Alexandria Ocasio-Cortez declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement. The New York con"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Chuck Schumer",
+      "Democratic Party",
+      "Congress",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_e0m3tw",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "35 years ago, a beloved pair of friends was killed in their Portsmouth, N.H. home. Their murders have never been solved.",
+    "chineseTitle": "35 years ago，a beloved pair of friends was killed in thei…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/10/metro/stella-bolton-james-moore/",
+    "publishedAt": "2026-12-10T11:00:11.252Z",
+    "fetchedAt": "2026-12-10T11:08:51.762Z",
+    "rawDescription": "公开 sitemap 条目：35 years ago, a beloved pair of friends was killed in their Portsmouth, N.H. home. Their murders have never been solved.",
+    "contentSnippet": "公开 sitemap 条目：35 years ago, a beloved pair of friends was killed in their Portsmouth, N.H. home. Their murders have never been solved.",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：35 years ago，a beloved pair of friends was killed in their Portsmouth，N.H. home. Their murders have never been solved",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider",
+      "PublicPageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt",
+      "boston-globe https://www.bostonglobe.com/metro/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_6npvce",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Rhode Island Energy is working against the state’s climate action. It’s time the company becomes part of the solution.",
+    "chineseTitle": "Rhode Island Energy is working against the state’s climat…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/10/metro/ri-energy-commentary-electric-prices-climate-change/",
+    "publishedAt": "2026-12-10T10:55:00.414Z",
+    "fetchedAt": "2026-12-10T11:08:51.763Z",
+    "rawDescription": "公开 sitemap 条目：Rhode Island Energy is working against the state’s climate action. It’s time the company becomes part of the solution.",
+    "contentSnippet": "公开 sitemap 条目：Rhode Island Energy is working against the state’s climate action. It’s time the company becomes part of the solution.",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Rhode Island Energy is working against the state’s climate action. It’s time the company becomes part of the solution",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_sir6nt",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Democratic advisers to 2028 hopefuls meet Labour officials in London",
+    "chineseTitle": "Democratic advisers to 2028 hopefuls meet Labour official…",
+    "originalUrl": "https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405",
+    "publishedAt": "2026-12-10T10:55:00.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.447Z",
+    "rawDescription": "The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties.",
+    "contentSnippet": "The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties.",
+    "summaryZh": "基于标题/摘要生成：The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ftd97z",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Behind the Curtain: Unsafe AI houses",
+    "chineseTitle": "Behind the Curtain：Unsafe AI houses",
+    "originalUrl": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+    "publishedAt": "2026-12-10T10:45:33.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.376Z",
+    "rawDescription": "The most powerful and dangerous advanced AI models are being built in ordinary, loosely secured office buildings that national security officials worry are highly vulnerable to hacking or espionage, multiple officials told Axios. Why it matters: The NSA stress-tests these models and sometimes slows their release for security reasons. But the government lets the companies self-police and self-secure their AI training in their Bay Area offices. A senior government official told us they worry the companies are \"reckless,\" allowing broad staff access to floors where advanced AI is built. Threat level: The systems being built by Anthropic, OpenAI and Google are capable of creating bioweapons, carrying out autonomous cyberattacks, and potentially cracking the digital locks to the entire interne…",
+    "contentSnippet": "The most powerful and dangerous advanced AI models are being built in ordinary, loosely secured office buildings that national security officials worry are highly vulnerable to hacking or espionage, multiple officials told Axios. Why it matters: The NSA stress-tests these models and sometimes slows their release for security reasons. But the government lets the companies self-police and self-secure their AI training in their Bay Area offices. A senior government official told us they worry the companies are \"reckless,\" allowing broad staff access to floors where advanced AI is built. Threat level: The systems being built by Anthropic, OpenAI and Google are capable of creating bioweapons, carrying out autonomous cyberattacks, and potentially cracking the digital locks to the entire interne…",
+    "summaryZh": "基于标题/摘要生成：The most powerful and dangerous advanced AI models are being built in ordinary，loosely secured office buildings that 国家安全 officials worry are highly…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_snrvbj",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The shrinking field of women White House contenders",
+    "chineseTitle": "The shrinking field of women White 众议院 contenders",
+    "originalUrl": "https://www.axios.com/2026/12/10/women-contenders-president-2028",
+    "publishedAt": "2026-12-10T10:20:05.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.378Z",
+    "rawDescription": "A record half-dozen women sought the Democratic nomination for president in 2020. For 2028, it's looking like the number could be zero. Why it matters: With New York Rep. Alexandria Ocasio-Cortez forgoing a White House bid and other women who could be contenders either on the fence or definitely out, Democrats are confronting the possibility of an all-male field in 2028. \"It will be glaring, given in 2020 how many women ran,\" said a Democratic strategist who was a top aide for a female presidential candidate in the past. \"I just feel like we're regressing.\" State of play: Few Democratic women are seen as certain to launch a 2028 campaign — a reflection, strategists say, of the party's lingering anxiety over two of its last three nominees, Kamala Harris and Hillary Clinton, losing to Presi…",
+    "contentSnippet": "A record half-dozen women sought the Democratic nomination for president in 2020. For 2028, it's looking like the number could be zero. Why it matters: With New York Rep. Alexandria Ocasio-Cortez forgoing a White House bid and other women who could be contenders either on the fence or definitely out, Democrats are confronting the possibility of an all-male field in 2028. \"It will be glaring, given in 2020 how many women ran,\" said a Democratic strategist who was a top aide for a female presidential candidate in the past. \"I just feel like we're regressing.\" State of play: Few Democratic women are seen as certain to launch a 2028 campaign — a reflection, strategists say, of the party's lingering anxiety over two of its last three nominees, Kamala Harris and Hillary Clinton, losing to Presi…",
+    "summaryZh": "基于标题/摘要生成：A record half-dozen women sought the Democratic nomination for president in 2020. For 2028，it's looking like the number could be zero. Why it matters…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "卡玛拉·哈里斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "kamala-harris",
+        "nameEn": "Kamala Harris",
+        "nameZh": "卡玛拉·哈里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Kamala Harris",
+        "confidence": "high",
+        "contextSnippet": "on, strategists say, of the party's lingering anxiety over two of its last three nominees, Kamala Harris and Hillary Clinton, losing to Presi… A record half-dozen women sought the Democratic no"
+      },
+      {
+        "personId": "kamala-harris",
+        "nameEn": "Kamala Harris",
+        "nameZh": "卡玛拉·哈里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Harris",
+        "confidence": "low",
+        "contextSnippet": "ategists say, of the party's lingering anxiety over two of its last three nominees, Kamala Harris and Hillary Clinton, losing to Presi… A record half-dozen women sought the Democratic no"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "kamala-harris",
+        "name": "Kamala Harris",
+        "type": "person",
+        "matchedAlias": "Kamala Harris",
+        "confidence": "high",
+        "contextSnippet": "n, strategists say, of the party's lingering anxiety over two of its last three nominees, Kamala Harris and Hillary Clinton, losing to Presi… A record half-dozen women sought the Democratic nom"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "House bid and other women who could be contenders either on the fence or definitely out, Democrats are confronting the possibility of an all-male field in 2028. \"It will be glaring, given"
+      },
+      {
+        "entityId": "white-house",
+        "name": "White House",
+        "type": "organization",
+        "matchedAlias": "White House",
+        "confidence": "high",
+        "contextSnippet": "The shrinking field of women White House contenders A record half-dozen women sought the Democratic nomination for president in 20"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "White House"
+    ],
+    "relatedEntityTags": [
+      "Kamala Harris",
+      "Democratic Party",
+      "White House",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "\"White House\""
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_xxc26k",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
+    "chineseTitle": "民主党人 Propose 法案 Putting 美国国会 on Record Against an A.I. Ba…",
+    "originalUrl": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
+    "publishedAt": "2026-12-10T10:04:35.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.492Z",
+    "rawDescription": "Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to an A.I.-related downturn on workers and communities.",
+    "contentSnippet": "Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to an A.I.-related downturn on workers and communities.",
+    "summaryZh": "基于标题/摘要生成：Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout Michael Gold Senator Adam"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout Michael Gold Senator Adam B. Schiff and Representative"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_oqgtad",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum",
+    "chineseTitle": "Rubio deputy teams up with Trump’s economic lieutenant in…",
+    "originalUrl": "https://www.foxnews.com/politics/rubio-deputy-teams-trump-economic-lieutenant-push-oust-dei-iconic-american-art-museum",
+    "publishedAt": "2026-12-10T10:00:11.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.473Z",
+    "rawDescription": "Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward \"artistic excellence\" and away from DEI ahead of America 250.",
+    "contentSnippet": "Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward \"artistic excellence\" and away from DEI ahead of America 250.",
+    "summaryZh": "基于标题/摘要生成：Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward \"artistic excellence\" and away from DEI ahead of America 250",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "马尔科·鲁比奥",
+      "斯科特·贝森特"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum Sarah Rogers s"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American"
+      },
+      {
+        "personId": "scott-bessent",
+        "nameEn": "Scott Bessent",
+        "nameZh": "斯科特·贝森特",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Scott Bessent",
+        "confidence": "high",
+        "contextSnippet": "lieutenant in push to oust DEI from iconic American art museum Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward \"artistic excellence\" and away from DEI"
+      },
+      {
+        "personId": "scott-bessent",
+        "nameEn": "Scott Bessent",
+        "nameZh": "斯科特·贝森特",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Bessent",
+        "confidence": "low",
+        "contextSnippet": "enant in push to oust DEI from iconic American art museum Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward \"artistic excellence\" and away from DEI"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Rubio deputy teams up with Trump's economic lieutenant in push to oust DEI from iconic American art museum Sarah Rogers sa"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "Rubio deputy teams up with Trump's economic lieutenant in push to oust DEI from iconic American"
+      },
+      {
+        "entityId": "scott-bessent",
+        "name": "Scott Bessent",
+        "type": "person",
+        "matchedAlias": "Scott Bessent",
+        "confidence": "high",
+        "contextSnippet": "lieutenant in push to oust DEI from iconic American art museum Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward \"artistic excellence\" and away from DEI a"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Marco Rubio",
+      "Scott Bessent",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_e1je1d",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Republicans say ‘no amnesty.’ We asked them what that means.",
+    "chineseTitle": "共和党人 say ‘no amnesty.’ We asked them what that means",
+    "originalUrl": "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863",
+    "publishedAt": "2026-12-10T10:00:00.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.448Z",
+    "rawDescription": "We asked dozens of top Republican lawmakers, former and current Trump administration officials and activists about where they draw the line on future immigration policy.",
+    "contentSnippet": "We asked dozens of top Republican lawmakers, former and current Trump administration officials and activists about where they draw the line on future immigration policy.",
+    "summaryZh": "基于标题/摘要生成：We asked dozens of top Republican lawmakers，former and current Trump administration officials and activists about where they draw the line on future…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "muel Benson and Myah Ward We asked dozens of top Republican lawmakers, former and current Trump administration officials and activists about where they draw the line on future immigrati"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "muel Benson and Myah Ward We asked dozens of top Republican lawmakers, former and current Trump administration officials and activists about where they draw the line on future immigrati"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "muel Benson and Myah Ward We asked dozens of top Republican lawmakers, former and current Trump administration officials and activists about where they draw the line on future immigration policy. We a"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "Republicans say 'no amnesty.' We asked them what that means. By Samuel Benson and Myah Ward We asked"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team",
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Trump team",
+      "Republican Party",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "\"Republican Party\""
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_me2zpk",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "A U.S. Foreign Policy for a Multipolar World",
+    "chineseTitle": "A U.S. Foreign 政策 for a Multipolar World",
+    "originalUrl": "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world",
+    "publishedAt": "2026-12-10T09:00:00.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.407Z",
+    "rawDescription": "How Democrats can move past a failed consensus.",
+    "contentSnippet": "How Democrats can move past a failed consensus.",
+    "summaryZh": "基于标题/摘要生成：How 民主党人 can move past a failed consensus",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "A U.S. Foreign Policy for a Multipolar World Sara Jacobs How Democrats can move past a failed consensus. How Democrats can move past a failed consensus."
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/China/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_f5b7yi",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "America’s Vanishing Diplomats",
+    "chineseTitle": "America’s Vanishing Diplomats",
+    "originalUrl": "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats",
+    "publishedAt": "2026-12-10T09:00:00.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.408Z",
+    "rawDescription": "The costs of a hollowed-out State Department.",
+    "contentSnippet": "The costs of a hollowed-out State Department.",
+    "summaryZh": "基于标题/摘要生成：The costs of a hollowed-out 美国国务院",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "state-department",
+        "name": "State Department",
+        "type": "organization",
+        "matchedAlias": "State Department",
+        "confidence": "high",
+        "contextSnippet": "anishing Diplomats Linda Thomas-Greenfield, Jennifer L. Davis The costs of a hollowed-out State Department. The costs of a hollowed-out State Department."
+      }
+    ],
+    "relatedOrganizationTags": [
+      "State Department"
+    ],
+    "relatedEntityTags": [
+      "State Department",
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml",
+      "\"State Department\""
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_j3gdz0",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump to be named honorary FBI special agent at Quantico graduation ceremony",
+    "chineseTitle": "Trump to be named honorary FBI special agent at Quantico…",
+    "originalUrl": "https://www.foxnews.com/politics/trump-named-honorary-fbi-special-agent-quantico-graduation-ceremony",
+    "publishedAt": "2026-12-10T06:31:41.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.474Z",
+    "rawDescription": "President Donald Trump will be named an honorary FBI special agent at Quantico, joining past honorees like George W. Bush and Shaquille O'Neal.",
+    "contentSnippet": "President Donald Trump will be named an honorary FBI special agent at Quantico, joining past honorees like George W. Bush and Shaquille O'Neal.",
+    "summaryZh": "基于标题/摘要生成：President 特朗普 will be named an honorary FBI special agent at Quantico，joining past honorees like George W. Bush and Shaquille O'Neal",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "Trump to be named honorary FBI special agent at Quantico graduation ceremony President Donald Trump will be named an honorary FBI special agent at Quantico, joining past honorees like Geor"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump to be named honorary FBI special agent at Quantico graduation ceremony President Donald"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "Trump to be named honorary FBI special agent at Quantico graduation ceremony President Donald Trump will be named an honorary FBI special agent at Quantico, joining past honorees like Georg"
+      },
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump to be named honorary FBI special agent at Quantico graduation ceremony 公开 sitemap 条目：Trum"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_mdhhna",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Wall Street Won’t Sleep",
+    "chineseTitle": "Wall Street Won’t Sleep",
+    "originalUrl": "https://www.theatlantic.com/newsletters/2026/12/stock-market-trading-hours-night/689730/",
+    "publishedAt": "2026-12-10T00:52:00.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.514Z",
+    "rawDescription": "The New York Stock Exchange and Nasdaq are now trading 23 hours a day, five days a week. The new hours pose risks for both traders and companies.",
+    "contentSnippet": "The New York Stock Exchange and Nasdaq are now trading 23 hours a day, five days a week. The new hours pose risks for both traders and companies.",
+    "summaryZh": "基于标题/摘要生成：The New York Stock Exchange and Nasdaq are now trading 23 hours a day，five days a week. The new hours pose risks for both traders and companies",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "trade_tariffs"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_borh72",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "5 takeaways from Rubio’s marathon press conference",
+    "chineseTitle": "5 takeaways from Rubio’s marathon press conference",
+    "originalUrl": "https://thehill.com/policy/international/6270330-rubio-press-conference-nvidia-zelensky/",
+    "publishedAt": "2026-12-09T23:16:02.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.416Z",
+    "rawDescription": "Secretary of State Marco Rubio on Wednesday swatted away questions on his ambitions for higher office, said Ukraine was “ungrateful” for American support, and defended his role in thwarting China’s pursuit of advanced artificial intelligence chips. These were just some of the topics covered during a marathon press conference at the State Department, where the...",
+    "contentSnippet": "Secretary of State Marco Rubio on Wednesday swatted away questions on his ambitions for higher office, said Ukraine was “ungrateful” for American support, and defended his role in thwarting China’s pursuit of advanced artificial intelligence chips. These were just some of the topics covered during a marathon press conference at the State Department, where the...",
+    "summaryZh": "基于标题/摘要生成：Secretary of State Marco Rubio on Wednesday swatted away questions on his ambitions for higher office，said Ukraine was “ungrateful” for American supp…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "us_china_relations",
+      "key_figures",
+      "other_related"
+    ],
+    "peopleTags": [
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "5 takeaways from Rubio’s marathon press conference Laura Kelly Secretary of State Marco Rubio on Wednesday swatted away questions on his ambitions for higher office, said Ukraine was"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "5 takeaways from Rubio’s marathon press conference Laura Kelly Secretary of State Marco Rubio on Wednesday swatt"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "5 takeaways from Rubio's marathon press conference Laura Kelly Secretary of State Marco Rubio on Wednesday swatted away questions on his ambitions for higher office, said Ukraine was"
+      },
+      {
+        "entityId": "state-department",
+        "name": "State Department",
+        "type": "organization",
+        "matchedAlias": "State Department",
+        "confidence": "high",
+        "contextSnippet": "ips. These were just some of the topics covered during a marathon press conference at the State Department, where the... Secretary of State Marco Rubio on Wednesday swatted away questions on his a"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "State Department"
+    ],
+    "relatedEntityTags": [
+      "Marco Rubio",
+      "State Department",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_kqy6jm",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The Fed Stands Alone",
+    "chineseTitle": "The Fed Stands Alone",
+    "originalUrl": "https://www.theatlantic.com/ideas/2026/12/trump-fed-interest-rates/689728/",
+    "publishedAt": "2026-12-09T22:20:37.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.515Z",
+    "rawDescription": "There’s one institution in the federal government that hasn’t just rolled over for Donald Trump.",
+    "contentSnippet": "There’s one institution in the federal government that hasn’t just rolled over for Donald Trump.",
+    "summaryZh": "基于标题/摘要生成：There’s one institution in the federal government that hasn’t just rolled over for 特朗普",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "Chait There’s one institution in the federal government that hasn’t just rolled over for Donald Trump. There’s one institution in the federal government that hasn’t just rolled over for Donal"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "There’s one institution in the federal government that hasn’t just rolled over for Donald Trump. There’s one institution in the federal government that hasn’t just rolled over for Donal"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "Chait There's one institution in the federal government that hasn't just rolled over for Donald Trump. There's one institution in the federal government that hasn't just rolled over for Donal"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_n1nds8",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The Case for Chip Controls",
+    "chineseTitle": "The Case for 芯片 Controls",
+    "originalUrl": "https://foreignpolicy.com/2026/12/09/jensen-huang-nvidia-us-china-ai-chip-control-ben-buchanan/",
+    "publishedAt": "2026-12-09T21:38:26.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.508Z",
+    "rawDescription": "The AI expert who designed export restrictions for China explains why Nvidia’s Jensen Huang is wrong in opposing protectionism.",
+    "contentSnippet": "The AI expert who designed export restrictions for China explains why Nvidia’s Jensen Huang is wrong in opposing protectionism.",
+    "summaryZh": "基于标题/摘要生成：The AI expert who designed export restrictions for 中国 explains why Nvidia’s Jensen Huang is wrong in opposing protectionism",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "export-controls",
+        "name": "Export controls",
+        "type": "issue",
+        "matchedAlias": "chip controls",
+        "confidence": "high",
+        "contextSnippet": "The Case for Chip Controls Ravi Agrawal The AI expert who designed export restrictions for China explains why Nvidia"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Export controls",
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_vm9s7q",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Rubio distances himself from Lutnick on Megaspeed, Nvidia chips",
+    "chineseTitle": "Rubio distances himself from Lutnick on Megaspeed，Nvidia…",
+    "originalUrl": "https://thehill.com/homenews/administration/6269867-rubio-distances-himself-from-lutnick-on-megaspeed-nvidia-chips/",
+    "publishedAt": "2026-12-09T21:17:42.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.418Z",
+    "rawDescription": "Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department’s decisions related to the export of Nvidia's computer chips, as lawmakers prepare to grill Commerce Secretary Howard Lutnick later this month. Many of Nvidia’s advanced chips have ended up in China despite export controls, and Lutnick reportedly resisted advice from other Trump...",
+    "contentSnippet": "Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department’s decisions related to the export of Nvidia's computer chips, as lawmakers prepare to grill Commerce Secretary Howard Lutnick later this month. Many of Nvidia’s advanced chips have ended up in China despite export controls, and Lutnick reportedly resisted advice from other Trump...",
+    "summaryZh": "基于标题/摘要生成：Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department’s decisions related to the export of Nvidia's computer 芯片，…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "us_china_relations",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "马尔科·鲁比奥",
+      "霍华德·卢特尼克"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "ed up in China despite export controls, and Lutnick reportedly resisted advice from other Trump... Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Depart"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "distances himself from Lutnick on Megaspeed, Nvidia chips Laura Kelly Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department’s decisions related to the ex"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "Rubio distances himself from Lutnick on Megaspeed, Nvidia chips Laura Kelly Secretary of State"
+      },
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "o the export of Nvidia's computer chips, as lawmakers prepare to grill Commerce Secretary Howard Lutnick later this month. Many of Nvidia’s advanced chips have ended up in China despite export c"
+      },
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lutnick",
+        "confidence": "low",
+        "contextSnippet": "Rubio distances himself from Lutnick on Megaspeed, Nvidia chips Laura Kelly Secretary of State Marco Rubio on Wednesday distan"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "ed up in China despite export controls, and Lutnick reportedly resisted advice from other Trump... Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Depart"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "distances himself from Lutnick on Megaspeed, Nvidia chips Laura Kelly Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department's decisions related to the ex"
+      },
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "o the export of Nvidia's computer chips, as lawmakers prepare to grill Commerce Secretary Howard Lutnick later this month. Many of Nvidia's advanced chips have ended up in China despite export c"
+      },
+      {
+        "entityId": "commerce-department",
+        "name": "Commerce Department",
+        "type": "organization",
+        "matchedAlias": "Commerce Department",
+        "confidence": "high",
+        "contextSnippet": "chips Laura Kelly Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department's decisions related to the export of Nvidia's computer chips, as lawmakers prepare to gri"
+      },
+      {
+        "entityId": "export-controls",
+        "name": "Export controls",
+        "type": "issue",
+        "matchedAlias": "export controls",
+        "confidence": "high",
+        "contextSnippet": "Lutnick later this month. Many of Nvidia's advanced chips have ended up in China despite export controls, and Lutnick reportedly resisted advice from other Trump... Secretary of State Marco Rubi"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "Rubio distances himself from Lutnick on Megaspeed, Nvidia chips Rubio distances himself from Lu"
+      },
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Lutnick",
+        "confidence": "medium",
+        "contextSnippet": "Rubio distances himself from Lutnick on Megaspeed, Nvidia chips Rubio distances himself from Lutnick on Megaspeed, Nvidia chip"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Commerce Department"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Marco Rubio",
+      "Howard Lutnick",
+      "Commerce Department",
+      "Export controls",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "the-hill-technology https://thehill.com/policy/technology/feed/",
+      "\"Marco Rubio\"",
+      "\"Howard Lutnick\""
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_6u7z84",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Fed Hikes Rates—and Signals More to Come",
+    "chineseTitle": "Fed Hikes Rates—and Signals More to Come",
+    "originalUrl": "https://foreignpolicy.com/2026/12/09/federal-reserve-raises-interest-rates-trump-kevin-warsh-inflation/",
+    "publishedAt": "2026-12-09T20:38:59.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.510Z",
+    "rawDescription": "The inflation dragon has yet to be slain, and rates will keep rising next year.",
+    "contentSnippet": "The inflation dragon has yet to be slain, and rates will keep rising next year.",
+    "summaryZh": "基于标题/摘要生成：The inflation dragon has yet to be slain，and rates will keep rising next year",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_o6zhqr",
+    "sourceName": "The Washington Post",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
+    "chineseTitle": "美国国会 rejects Trump’s ‘Department of War’ rebrand in 五角大楼…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
+    "publishedAt": "2026-12-08T19:59:56.000Z",
+    "fetchedAt": "2026-12-10T11:09:10.245Z",
+    "rawDescription": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill The Washington Post",
+    "contentSnippet": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill The Washington Post",
+    "summaryZh": "基于标题/摘要生成：美国国会 rejects Trump’s ‘Department of War’ rebrand in 五角大楼 政策 法案 The Washington Post",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "congress_china",
+      "us_domestic",
+      "other_related",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill Congress rejects Trump’s ‘Departme"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Congress rejects Trump's 'Department of War' rebrand in Pentagon policy bill Congress rejects Trump's 'Departmen"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Congress rejects Trump's 'Department of War' rebrand in Pentagon policy bill Congress rejects Trum"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Congress",
+      "Pete Hegseth"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"Pete Hegseth\"",
+      "Congress",
+      "\"Pete Hegseth\" Trump",
+      "Congress Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_dovill",
+    "sourceName": "CNN",
+    "sourceDomain": "edition.cnn.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Hakeem Jeffries has a plan for Donald Trump and for his Democratic critics | CNN Politics",
+    "chineseTitle": "Hakeem Jeffries has a plan for 特朗普 and for his Democratic…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb1Q5SFJXRHJVQWFKTUVQaFVlQ2NnZFEzNUVYYWUzUmN6Zm5yQ3dKbDluUkdNVVdiTWxaU21sOHVlREtoREFRMktibXNTNS15TXJ5NHdIelZOSDlSZHZtVWtRTGttdXotcDMxVmRSRzVOVlJQXzBuamdpMU51VmpCd2xRVEVPZFpWd3RlVmsxb0lOQmo5MHpVeUdVa2d3cUpCUjk0Vw?oc=5",
+    "publishedAt": "2026-11-08T08:00:00.000Z",
+    "fetchedAt": "2026-12-10T11:09:10.435Z",
+    "rawDescription": "Hakeem Jeffries has a plan for Donald Trump and for his Democratic critics | CNN Politics CNN",
+    "contentSnippet": "Hakeem Jeffries has a plan for Donald Trump and for his Democratic critics | CNN Politics CNN",
+    "summaryZh": "基于标题/摘要生成：Hakeem Jeffries has a plan for 特朗普 and for his Democratic critics | CNN Politics CNN",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "哈基姆·杰弗里斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "Hakeem Jeffries has a plan for Donald Trump and for his Democratic critics | CNN Politics Hakeem Jeffries has a plan for Donald Trum"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Hakeem Jeffries has a plan for Donald Trump and for his Democratic critics | CNN Politics Hakeem Jeffries has a plan for Donald Trum"
+      },
+      {
+        "personId": "hakeem-jeffries",
+        "nameEn": "Hakeem Jeffries",
+        "nameZh": "哈基姆·杰弗里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Hakeem Jeffries",
+        "confidence": "high",
+        "contextSnippet": "Hakeem Jeffries has a plan for Donald Trump and for his Democratic critics | CNN Politics Hakeem Jeffrie"
+      },
+      {
+        "personId": "hakeem-jeffries",
+        "nameEn": "Hakeem Jeffries",
+        "nameZh": "哈基姆·杰弗里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Jeffries",
+        "confidence": "low",
+        "contextSnippet": "Hakeem Jeffries has a plan for Donald Trump and for his Democratic critics | CNN Politics Hakeem Jeffrie"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "Hakeem Jeffries has a plan for Donald Trump and for his Democratic critics | CNN Politics Hakeem Jeffries has a plan for Donald Trump"
+      },
+      {
+        "entityId": "hakeem-jeffries",
+        "name": "Hakeem Jeffries",
+        "type": "person",
+        "matchedAlias": "Hakeem Jeffries",
+        "confidence": "high",
+        "contextSnippet": "Hakeem Jeffries has a plan for Donald Trump and for his Democratic critics | CNN Politics Hakeem Jeffries"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Hakeem Jeffries"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"Hakeem Jeffries\" Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ifk8xt",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Lighthizer – AFPI",
+    "chineseTitle": "The Honorable Robert Lighthizer – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2STBHMXNzZTE3d3A4RGVHQWtwemFOcVJVVUwxWDhHQjRZWU1mVkhtalFBNk1hclhTWGpENEd6ZkJDWC1Gc0xKNHNsUHRQWGE1ZHlDUVRPRm51NzlNcUJFWUxiUEI?oc=5",
+    "publishedAt": "2026-09-18T03:00:14.000Z",
+    "fetchedAt": "2026-12-10T11:09:10.233Z",
+    "rawDescription": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "罗伯特·莱特希泽"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      },
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lighthizer",
+        "confidence": "low",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "robert-lighthizer",
+        "name": "Robert Lighthizer",
+        "type": "person",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert"
+      },
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert Lighth"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "Robert Lighthizer",
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "\"Robert Lighthizer\"",
+      "\"Robert Lighthizer\" China",
+      "\"America First Policy Institute\" trade",
+      "\"Robert Lighthizer\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qjysbz",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Wilkie – AFPI",
+    "chineseTitle": "The Honorable Robert Wilkie – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JTEdpWVl0SlJlaDQwUHZCLUktSV90TmhMODlqNjFYdzFqOE5YcWM5bTdmM283R25nd180U0ZVUk8zZUY3emEyd2hYcDRJbkFTcVVXcHdmSXR0dkh6bUJsMWRyWlUzX3NTOTd2NEYxNVZYdw?oc=5",
+    "publishedAt": "2026-09-18T01:04:47.000Z",
+    "fetchedAt": "2026-12-10T11:09:10.233Z",
+    "rawDescription": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Wilkie – AFPI The Honorable Robert Wilkie – AFPI americafirstpolicy.com The Honorable Robert Wilkie – A"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4kwty9",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "How Foreign Aid Benefits The American People And Bolsters National Security",
+    "chineseTitle": "How Foreign Aid Benefits The American People And Bolsters…",
+    "originalUrl": "https://nationalsecurityaction.org/how-foreign-aid-benefits-the-american-people-and-bolsters-national-security",
+    "publishedAt": "2025-06-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-10T11:08:51.737Z",
+    "rawDescription": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "contentSnippet": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters 国家安全",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_axbi8n",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "chineseTitle": "Leading 中国 Property Developer Reports Huge loss，in Sign o…",
+    "originalUrl": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
+    "publishedAt": "2025-01-27T17:32:00.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.554Z",
+    "rawDescription": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "contentSnippet": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "summaryZh": "基于标题/摘要生成：Troubles at Vanke raise questions about the continued spread of the property crisis and whether the 中国 state will step in",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_3zp5n7",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "chineseTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies…",
+    "originalUrl": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
+    "publishedAt": "2025-01-27T17:12:00.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.555Z",
+    "rawDescription": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "contentSnippet": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "summaryZh": "基于标题/摘要生成：Some of the women were held alone for extended periods and spent eight months in tunnels，an Israeli medical official said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9b0wvn",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "American Public Opinion On Us China Policy",
+    "chineseTitle": "American Public Opinion On Us 中国 政策",
+    "originalUrl": "https://nationalsecurityaction.org/american-public-opinion-on-us-china-policy",
+    "publishedAt": "2024-07-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-10T11:08:51.737Z",
+    "rawDescription": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "contentSnippet": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：American Public Opinion On Us 中国 政策",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "china-policy",
+        "name": "China policy",
+        "type": "issue",
+        "matchedAlias": "China policy",
+        "confidence": "high",
+        "contextSnippet": "American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Op"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "China policy",
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1nutzs",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill",
+    "chineseTitle": "Meet the woman steering Biden's bipartisan winning streak…",
+    "originalUrl": "https://www.cnn.com/2022/12/11/politics/louisa-terrell-legislative-director/index.html",
+    "publishedAt": "2022-12-11T16:16:48.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.486Z",
+    "rawDescription": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "contentSnippet": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "summaryZh": "基于标题/摘要生成：The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midt"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill The Biden administration managed to rack up"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midte"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms. The Biden"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Democratic Party",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_at8qj6",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter",
+    "chineseTitle": "How Kyrsten Sinema's decision makes 民主党人' 2024 参议院 map ti…",
+    "originalUrl": "https://www.cnn.com/2022/12/10/politics/kyrsten-sinema-independent-democrats/index.html",
+    "publishedAt": "2022-12-10T17:24:17.000Z",
+    "fetchedAt": "2026-12-10T11:08:48.485Z",
+    "rawDescription": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "contentSnippet": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "summaryZh": "基于标题/摘要生成：Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political wo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  }
+]
