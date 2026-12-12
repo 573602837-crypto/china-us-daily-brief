@@ -1,0 +1,1689 @@
+[
+  {
+    "id": "art_uake65",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
+    "chineseTitle": "Watch：Far-left 2028 hopeful backs 美国国会 stock ban，faces qu…",
+    "originalUrl": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations",
+    "publishedAt": "2026-12-12T12:00:27.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.019Z",
+    "rawDescription": "Progressive Rep. Ro Khanna backs a stock trading ban for officials while defending his family trust's trades flagged in a Georgetown University analysis.",
+    "contentSnippet": "Progressive Rep. Ro Khanna backs a stock trading ban for officials while defending his family trust's trades flagged in a Georgetown University analysis.",
+    "summaryZh": "基于标题/摘要生成：Progressive Rep. Ro Khanna backs a stock trading ban for officials while defending his family trust's trades flagged in a Georgetown University analy…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "trade_tariffs",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations Progressive Rep. Ro Khanna backs a"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_fj92jp",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Boston Calling postpones festival again this year, promises a return in 2028",
+    "chineseTitle": "Boston Calling postpones festival again this year，promise…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/11/metro/boston-calling-postpones-return-2028/",
+    "publishedAt": "2026-12-12T11:42:55.420Z",
+    "fetchedAt": "2026-12-12T12:13:24.063Z",
+    "rawDescription": "公开 sitemap 条目：Boston Calling postpones festival again this year, promises a return in 2028",
+    "contentSnippet": "公开 sitemap 条目：Boston Calling postpones festival again this year, promises a return in 2028",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Boston Calling postpones festival again this year，promises a return in 2028",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_662wg9",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Stephen Miller’s lifelong conservative fight and rise to White House chief of staff: ‘unwaveringly loyal’",
+    "chineseTitle": "Stephen Miller’s lifelong conservative fight and rise to…",
+    "originalUrl": "https://www.foxnews.com/politics/stephen-miller-lifelong-conservative-fight-rise-white-house-chief-staff-unwaveringly-loyal",
+    "publishedAt": "2026-12-12T11:30:17.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.021Z",
+    "rawDescription": "Long before his White House chief of staff role, Stephen Miller defended the Duke lacrosse players in 2006, defying 88 faculty members who condemned them.",
+    "contentSnippet": "Long before his White House chief of staff role, Stephen Miller defended the Duke lacrosse players in 2006, defying 88 faculty members who condemned them.",
+    "summaryZh": "基于标题/摘要生成：Long before his White 众议院 chief of staff role，Stephen Miller defended the Duke lacrosse players in 2006，defying 88 faculty members who condemned them",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "斯蒂芬·米勒"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "stephen-miller",
+        "nameEn": "Stephen Miller",
+        "nameZh": "斯蒂芬·米勒",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Stephen Miller",
+        "confidence": "high",
+        "contextSnippet": "Stephen Miller’s lifelong conservative fight and rise to White House chief of staff: ‘unwaveringly loyal"
+      },
+      {
+        "personId": "stephen-miller",
+        "nameEn": "Stephen Miller",
+        "nameZh": "斯蒂芬·米勒",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Miller",
+        "confidence": "low",
+        "contextSnippet": "Stephen Miller’s lifelong conservative fight and rise to White House chief of staff: ‘unwaveringly loyal"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "stephen-miller",
+        "name": "Stephen Miller",
+        "type": "person",
+        "matchedAlias": "Stephen Miller",
+        "confidence": "high",
+        "contextSnippet": "Stephen Miller's lifelong conservative fight and rise to White House chief of staff: 'unwaveringly loyal"
+      },
+      {
+        "entityId": "white-house",
+        "name": "White House",
+        "type": "organization",
+        "matchedAlias": "White House",
+        "confidence": "high",
+        "contextSnippet": "Stephen Miller's lifelong conservative fight and rise to White House chief of staff: 'unwaveringly loyal' Long before his White House chief of staff role, Ste"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "White House"
+    ],
+    "relatedEntityTags": [
+      "Stephen Miller",
+      "White House",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_5op8rh",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "chineseTitle": "Catalan separatist Puigdemont returns to Spain after 9 ye…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/12/world/carles-puigdemont-arrived-in-barcelona-catalonias-failed-independence-bid/",
+    "publishedAt": "2026-12-12T11:30:12.310Z",
+    "fetchedAt": "2026-12-12T12:13:24.064Z",
+    "rawDescription": "公开 sitemap 条目：Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "contentSnippet": "公开 sitemap 条目：Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_kp0bvr",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "AI-fueled chaos marches into everyday life",
+    "chineseTitle": "AI-fueled chaos marches into everyday life",
+    "originalUrl": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+    "publishedAt": "2026-12-12T11:00:05.000Z",
+    "fetchedAt": "2026-12-12T12:13:20.843Z",
+    "rawDescription": "This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increasingly consequential hacks, outages and security breaches. All year, heads of the top AI labs, alongside intel and cyber experts, have been warning us about what's coming as AI rapidly advances. This is what they're talking about. Why it matters: You might not feel it yet. But that's starting to depend more and more on which state you live in or which company handles your money or which software you use at work. Just this week, you might have seen disruptions to… Your unemployment check: Cyberattacks hit unemployment systems in at least 17 states, AP reports . Many Americans couldn't file claims, and some didn't get money they'd been counting on to pay their bills. On Friday…",
+    "contentSnippet": "This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increasingly consequential hacks, outages and security breaches. All year, heads of the top AI labs, alongside intel and cyber experts, have been warning us about what's coming as AI rapidly advances. This is what they're talking about. Why it matters: You might not feel it yet. But that's starting to depend more and more on which state you live in or which company handles your money or which software you use at work. Just this week, you might have seen disruptions to… Your unemployment check: Cyberattacks hit unemployment systems in at least 17 states, AP reports . Many Americans couldn't file claims, and some didn't get money they'd been counting on to pay their bills. On Friday…",
+    "summaryZh": "基于标题/摘要生成：This week，we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary，disruptive and increasingly consequential hacks，outages…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_onydq5",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+    "chineseTitle": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Make…",
+    "originalUrl": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+    "publishedAt": "2026-12-12T10:15:08.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.049Z",
+    "rawDescription": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.",
+    "contentSnippet": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.",
+    "summaryZh": "基于标题/摘要生成：The governor of Arkansas and Trump loyalist on what comes next for 共和党人",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case. Lulu Garcia-Navarro The governor of Arkansas and"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case. Lulu Garcia-Navarro The governor of Arkansas and"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "e. Lulu Garcia-Navarro The governor of Arkansas and Trump loyalist on what comes next for Republicans. The governor of Arkansas and Trump loyalist on what comes next for Republicans."
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Republican Party",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_5gpu8t",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+    "chineseTitle": "The Final Midterms：What to Know About Louisiana’s 众议院 Run…",
+    "originalUrl": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+    "publishedAt": "2026-12-12T10:02:03.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.050Z",
+    "rawDescription": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+    "contentSnippet": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+    "summaryZh": "基于标题/摘要生成：President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in 美国国会",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "idterms: What to Know About Louisiana’s House Runoffs on Saturday. Emily Davies President Trump won both districts by more than 30 points in 2024. Democratic victories would give the pa"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "idterms: What to Know About Louisiana's House Runoffs on Saturday. Emily Davies President Trump won both districts by more than 30 points in 2024. Democratic victories would give the pa"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress. President Trump won both districts by more than 30 points in 2024. Democratic victories"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Congress",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_3yhgss",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Slow-moving Senate braces for big class of freshmen demanding change",
+    "chineseTitle": "Slow-moving 参议院 braces for big class of freshmen demandin…",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/12/slow-moving-senate-braces-big-class-freshmen-demanding-change/",
+    "publishedAt": "2026-12-12T10:00:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.188Z",
+    "rawDescription": "Newcomers will make up a quarter of the Democratic caucus, giving them considerable sway over their party’s direction.",
+    "contentSnippet": "Newcomers will make up a quarter of the Democratic caucus, giving them considerable sway over their party’s direction.",
+    "summaryZh": "基于标题/摘要生成：Newcomers will make up a quarter of the Democratic caucus，giving them considerable sway over their party’s direction",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "Slow-moving Senate braces for big class of freshmen demanding change Theodoric Meyer Newcomers will make up"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_50qh9q",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Will Democrats have any women candidates in 2028?",
+    "chineseTitle": "Will 民主党人 have any women candidates in 2028",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/12/will-democrats-have-any-women-candidates-2028/",
+    "publishedAt": "2026-12-12T10:00:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.189Z",
+    "rawDescription": "AOC and Gretchen Whitmer say they won't run for president, Thomas Massie floats a bid, and more 2028 news from this week.",
+    "contentSnippet": "AOC and Gretchen Whitmer say they won't run for president, Thomas Massie floats a bid, and more 2028 news from this week.",
+    "summaryZh": "基于标题/摘要生成：AOC and Gretchen Whitmer say they won't run for president，Thomas Massie floats a bid，and more 2028 news from this week",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Will Democrats have any women candidates in 2028? Alec Dent AOC and Gretchen Whitmer say they won't run"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qxrn5c",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Live updates: Senate passes bill to avoid government shutdown",
+    "chineseTitle": "Live updates：参议院 passes 法案 to avoid government shutdown",
+    "originalUrl": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+    "publishedAt": "2026-12-12T02:04:57.000Z",
+    "fetchedAt": "2026-12-12T12:13:20.905Z",
+    "rawDescription": "Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline. The Senate’s action sends the funding measure, which passed the House on Wednesday,...",
+    "contentSnippet": "Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline. The Senate’s action sends the funding measure, which passed the House on Wednesday,...",
+    "summaryZh": "基于标题/摘要生成：Following a series of obstacles，the 参议院 voted Friday night in favor of a 众议院-approved stopgap funding 法案，which passed a procedural hurdle in the uppe…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "congress_china",
+      "us_domestic"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "Live updates: Senate passes bill to avoid government shutdown The Hill Staff Following a series of obstacles,"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "the-hill-house https://thehill.com/homenews/house/feed/",
+      "the-hill-senate https://thehill.com/homenews/senate/feed/",
+      "the-hill https://thehill.com/robots.txt",
+      "the-hill-technology https://thehill.com/robots.txt",
+      "the-hill-house https://thehill.com/robots.txt",
+      "the-hill-senate https://thehill.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_5sj3ks",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump holds up Saudi nuclear deal over Israel",
+    "chineseTitle": "Trump holds up Saudi nuclear deal over Israel",
+    "originalUrl": "https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/",
+    "publishedAt": "2026-12-11T23:05:07.000Z",
+    "fetchedAt": "2026-12-12T12:13:20.906Z",
+    "rawDescription": "President Trump is reportedly sticking to his demand for Saudi Arabia to establish diplomatic relations with Israel before it can access U.S. civil nuclear technology as part of an energy deal. The president has yet to follow through on his multibillion-dollar deal with Saudi Arabia to build a civilian nuclear program because of Riyadh’s unwillingness...",
+    "contentSnippet": "President Trump is reportedly sticking to his demand for Saudi Arabia to establish diplomatic relations with Israel before it can access U.S. civil nuclear technology as part of an energy deal. The president has yet to follow through on his multibillion-dollar deal with Saudi Arabia to build a civilian nuclear program because of Riyadh’s unwillingness...",
+    "summaryZh": "基于标题/摘要生成：President Trump is reportedly sticking to his demand for Saudi Arabia to establish diplomatic relations with Israel before it can access U.S. civil n…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "congress_china",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump holds up Saudi nuclear deal over Israel Suryatapa Chakraborty President Trump is reported"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump holds up Saudi nuclear deal over Israel Suryatapa Chakraborty President Trump is reported"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "site:thehill.com China OR Taiwan OR Trump OR Congress"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_a14i3d",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump’s Bet on Huang Is Souring Before Our Eyes",
+    "chineseTitle": "Trump’s Bet on Huang Is Souring Before Our Eyes",
+    "originalUrl": "https://www.theatlantic.com/newsletters/2026/12/trumps-bet-jensen-huang-souring/689763/",
+    "publishedAt": "2026-12-11T22:48:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.092Z",
+    "rawDescription": "Congress, public opinion, and even the stock market have turned against the Nvidia CEO. What accounts for President Trump’s unusually steadfast support for him?",
+    "contentSnippet": "Congress, public opinion, and even the stock market have turned against the Nvidia CEO. What accounts for President Trump’s unusually steadfast support for him?",
+    "summaryZh": "基于标题/摘要生成：美国国会，public opinion，and even the stock market have turned against the Nvidia CEO. What accounts for President Trump’s unusually steadfast support for…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "congress_china",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump’s Bet on Huang Is Souring Before Our Eyes David A. Graham Congress, public opinion, and e"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump's Bet on Huang Is Souring Before Our Eyes David A. Graham Congress, public opinion, and e"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Trump's Bet on Huang Is Souring Before Our Eyes David A. Graham Congress, public opinion, and even the stock market have turned against the Nvidia CEO. What accou"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Congress",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/",
+      "\"Donald Trump\"",
+      "site:theatlantic.com China OR Taiwan OR Trump OR politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_1ov9gp",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Hacker Exposes Security Flaws in Six Countries’ Immigration Systems",
+    "chineseTitle": "Hacker Exposes Security Flaws in Six Countries’ Immigrati…",
+    "originalUrl": "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
+    "publishedAt": "2026-12-11T21:35:18.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.077Z",
+    "rawDescription": "The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age.",
+    "contentSnippet": "The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age.",
+    "summaryZh": "基于标题/摘要生成：The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_3eaad",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Congress suddenly wants to clean up its own act",
+    "chineseTitle": "美国国会 suddenly wants to clean up its own act",
+    "originalUrl": "https://www.axios.com/2026/12/11/congress-term-limits-stock-trading-age",
+    "publishedAt": "2026-12-11T20:38:28.000Z",
+    "fetchedAt": "2026-12-12T12:13:20.846Z",
+    "rawDescription": "Congress is finally confronting two things Americans hate about it : It's too old and too corrupt. Why it matters: Ancient leaders are headed for the exits, with the biggest freshman class in decades coming in January. The new lawmakers will arrive at a Congress with new limits on tenure and perks. The big picture: Polls show Americans overwhelmingly see the number of septuagenarians in Congress as a major problem, while supporting age limits, term limits and stock-trading bans for their representatives. More than 100 new House lawmakers and at least 19 new senators will enter the 120th Congress, according to a New York Times analysis . The average age in the Senate will be 63 on Jan. 3, down from 64 this Congress. The median age in the House will decline from 58 to 56. New leaders: Forme…",
+    "contentSnippet": "Congress is finally confronting two things Americans hate about it : It's too old and too corrupt. Why it matters: Ancient leaders are headed for the exits, with the biggest freshman class in decades coming in January. The new lawmakers will arrive at a Congress with new limits on tenure and perks. The big picture: Polls show Americans overwhelmingly see the number of septuagenarians in Congress as a major problem, while supporting age limits, term limits and stock-trading bans for their representatives. More than 100 new House lawmakers and at least 19 new senators will enter the 120th Congress, according to a New York Times analysis . The average age in the Senate will be 63 on Jan. 3, down from 64 this Congress. The median age in the House will decline from 58 to 56. New leaders: Forme…",
+    "summaryZh": "基于标题/摘要生成：美国国会 is finally confronting two things Americans hate about it：It's too old and too corrupt. Why it matters：Ancient leaders are headed for the exits，…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Congress suddenly wants to clean up its own act Stef W. Kight Congress is finally confronting two"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml",
+      "Congress"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_jssrpw",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The Authoritarian AI Paradox",
+    "chineseTitle": "The Authoritarian AI Paradox",
+    "originalUrl": "https://foreignpolicy.com/2026/12/11/artificial-intelligence-ai-authoritarian-governments-dictatorship-information-problem/",
+    "publishedAt": "2026-12-11T20:00:12.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.077Z",
+    "rawDescription": "AI will make dictatorships stronger, but not necessarily more stable.",
+    "contentSnippet": "AI will make dictatorships stronger, but not necessarily more stable.",
+    "summaryZh": "基于标题/摘要生成：AI will make dictatorships stronger，but not necessarily more stable",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_682lxf",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Hank Green on Math, Intelligence, and What Humans Are Really Good At",
+    "chineseTitle": "Hank Green on Math，Intelligence，and What Humans Are Reall…",
+    "originalUrl": "https://www.theatlantic.com/podcasts/2026/12/hank-green-on-math-intelligence-and-what-humans-are-really-good-at/689754/",
+    "publishedAt": "2026-12-11T18:00:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.093Z",
+    "rawDescription": "The conversation we need to have about AI",
+    "contentSnippet": "The conversation we need to have about AI",
+    "summaryZh": "基于标题/摘要生成：The conversation we need to have about AI",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9g6wl6",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The nation’s cartoonists on the week in politics",
+    "chineseTitle": "The nation’s cartoonists on the week in politics",
+    "originalUrl": "https://www.politico.com/gallery/2026/12/11/the-nations-cartoonists-on-the-week-in-politics-01206157",
+    "publishedAt": "2026-12-11T13:19:47.000Z",
+    "fetchedAt": "2026-12-12T12:13:20.970Z",
+    "rawDescription": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that entertain and enrage readers of all political stripes. Here's an offering of the best of this week's crop, picked fresh off the Toonosphere. Edited by Matt Wuerker.",
+    "contentSnippet": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that entertain and enrage readers of all political stripes. Here's an offering of the best of this week's crop, picked fresh off the Toonosphere. Edited by Matt Wuerker.",
+    "summaryZh": "基于标题/摘要生成：Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles，memes…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_tuneew",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Vance and Rubio’s Cold War?",
+    "chineseTitle": "Vance and Rubio’s Cold War",
+    "originalUrl": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652",
+    "publishedAt": "2026-12-11T10:45:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:20.971Z",
+    "rawDescription": "Vance and Rubio’s Cold War? lead image",
+    "contentSnippet": "Vance and Rubio’s Cold War? lead image",
+    "summaryZh": "基于标题/摘要生成：Vance and Rubio’s Cold War? lead image",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "JD·万斯",
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "Vance and Rubio’s Cold War? Vance and Rubio’s Cold War? lead image Vance and Rubio’s Cold War?"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "Vance and Rubio’s Cold War? Vance and Rubio’s Cold War? lead image Vance and Rubio’s Cold War? lead imag"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "Vance",
+        "confidence": "medium",
+        "contextSnippet": "Vance and Rubio's Cold War? Vance and Rubio's Cold War? lead image Vance and Rubio's Cold War?"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "Vance and Rubio's Cold War? Vance and Rubio's Cold War? lead image Vance and Rubio's Cold War? lead image"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "JD Vance",
+      "Marco Rubio",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_glkfr5",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Ukraine Gained the Advantage",
+    "chineseTitle": "How Ukraine Gained the Advantage",
+    "originalUrl": "https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage",
+    "publishedAt": "2026-12-11T09:00:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:20.893Z",
+    "rawDescription": "Will Kyiv’s advances push Moscow to negotiate?",
+    "contentSnippet": "Will Kyiv’s advances push Moscow to negotiate?",
+    "summaryZh": "基于标题/摘要生成：Will Kyiv’s advances push Moscow to negotiate",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_me2zpk",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "A U.S. Foreign Policy for a Multipolar World",
+    "chineseTitle": "A U.S. Foreign 政策 for a Multipolar World",
+    "originalUrl": "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world",
+    "publishedAt": "2026-12-10T09:00:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:20.896Z",
+    "rawDescription": "How Democrats can move past a failed consensus.",
+    "contentSnippet": "How Democrats can move past a failed consensus.",
+    "summaryZh": "基于标题/摘要生成：How 民主党人 can move past a failed consensus",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "A U.S. Foreign Policy for a Multipolar World Sara Jacobs How Democrats can move past a failed consensus. How Democrats can move past a failed consensus."
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/China/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_77b9v1",
+    "sourceName": "CNN",
+    "sourceDomain": "edition.cnn.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Pelosi has some parting advice for Democrats on Trump | CNN Politics",
+    "chineseTitle": "Pelosi has some parting advice for 民主党人 on Trump | CNN Po…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0ZLSThpNzhaLTUwa1JMWDlxRDJBLURiX2FDZTN6WVpXaW9FR2tGNGY3YmVFeVlCRzlsLXZhMW9JN1hIRmo1VEhBMDJQcXlNQ2hISWZ2ZnZTY1FlcmpQVjlEOEhPbGtjc3c2bEhVOXgzb19LYXJoQ0J5NGJJWndNQS1DcU1OVWF0VjBqNWxnVGpNQQ?oc=5",
+    "publishedAt": "2026-12-09T19:02:22.000Z",
+    "fetchedAt": "2026-12-12T12:13:44.008Z",
+    "rawDescription": "Pelosi has some parting advice for Democrats on Trump | CNN Politics CNN",
+    "contentSnippet": "Pelosi has some parting advice for Democrats on Trump | CNN Politics CNN",
+    "summaryZh": "基于标题/摘要生成：Pelosi has some parting advice for 民主党人 on Trump | CNN Politics CNN",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "南希·佩洛西"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Pelosi has some parting advice for Democrats on Trump | CNN Politics Pelosi has some parting advice for Democrats on Trump | CNN Politics CNN"
+      },
+      {
+        "personId": "nancy-pelosi",
+        "nameEn": "Nancy Pelosi",
+        "nameZh": "南希·佩洛西",
+        "team": "民主党重点人物",
+        "matchedAlias": "Pelosi",
+        "confidence": "low",
+        "contextSnippet": "Pelosi has some parting advice for Democrats on Trump | CNN Politics Pelosi has some parting ad"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Pelosi has some parting advice for Democrats on Trump | CNN Politics Pelosi has some parting advice for Democrats on Trump | CNN Politics CNN P"
+      },
+      {
+        "entityId": "nancy-pelosi",
+        "name": "Nancy Pelosi",
+        "type": "person",
+        "matchedAlias": "Pelosi",
+        "confidence": "medium",
+        "contextSnippet": "Pelosi has some parting advice for Democrats on Trump | CNN Politics Pelosi has some parting adv"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Pelosi has some parting advice for Democrats on Trump | CNN Politics Pelosi has some parting advice for Democrats on Trump | CNN Polit"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Nancy Pelosi",
+      "Democratic Party"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"Nancy Pelosi\" Trump"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_xhwj4w",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is re",
+    "chineseTitle": "Elizabeth “Pocahontas” Warren，who spent her life defraudi…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ncGVwMmh6NmZVR2hMLV9SQkw4UlE0WEd2WVkxbHhpcG1tUFFnemFGUmhpeUYwRUlQaVhWZUVRR1k2ck8wYXZhQm96RldSb0xJaVRqQ0lXNHdocGREZjZURGc5X2gxMmJNTEEydnBRMFFCRlU?oc=5",
+    "publishedAt": "2026-12-03T16:42:35.000Z",
+    "fetchedAt": "2026-12-12T12:13:44.049Z",
+    "rawDescription": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is re Truth Social",
+    "contentSnippet": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is re Truth Social",
+    "summaryZh": "基于标题/摘要生成：Elizabeth “Pocahontas” Warren，who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heri…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "OVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is re Truth Social Elizabeth \"Pocahontas\" Warren, who spent her life defrauding Educational Institutions and"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_2x7l05",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a “Bad Ass,” but actually, for the position of Secr",
+    "chineseTitle": "The statement made by the Fake News Washington Post that…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xVGlIY250ck1STy1yejU3anowYUZyTEVRdTZtMVI5U3cyWUpPNktGeVdwcUNTNnY0dHFfSUFCek5FZ3ZyV2o3anZTUVlvMlVuMDMtaEI4VlNJMVZFMktMclVLV3htaG9UWkFv?oc=5",
+    "publishedAt": "2026-12-03T13:23:52.000Z",
+    "fetchedAt": "2026-12-12T12:13:44.051Z",
+    "rawDescription": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a “Bad Ass,” but actually, for the position of Secr Truth Social",
+    "contentSnippet": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a “Bad Ass,” but actually, for the position of Secr Truth Social",
+    "summaryZh": "基于标题/摘要生成：The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "皮特·赫格塞思"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "pete-hegseth",
+        "nameEn": "Pete Hegseth",
+        "nameZh": "皮特·赫格塞思",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Pete Hegseth",
+        "confidence": "high",
+        "contextSnippet": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree th"
+      },
+      {
+        "personId": "pete-hegseth",
+        "nameEn": "Pete Hegseth",
+        "nameZh": "皮特·赫格塞思",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Hegseth",
+        "confidence": "low",
+        "contextSnippet": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree th"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "pete-hegseth",
+        "name": "Pete Hegseth",
+        "type": "person",
+        "matchedAlias": "Pete Hegseth",
+        "confidence": "high",
+        "contextSnippet": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree th"
+      },
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "e for a comment! I agree that Pete is a \"Bad Ass,\" but actually, for the position of Secr Truth Social The statement made by the Fake News Washington Post that I am looking to replace Pete Heg"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Pete Hegseth",
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ifk8xt",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Lighthizer – AFPI",
+    "chineseTitle": "The Honorable Robert Lighthizer – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2STBHMXNzZTE3d3A4RGVHQWtwemFOcVJVVUwxWDhHQjRZWU1mVkhtalFBNk1hclhTWGpENEd6ZkJDWC1Gc0xKNHNsUHRQWGE1ZHlDUVRPRm51NzlNcUJFWUxiUEI?oc=5",
+    "publishedAt": "2026-09-18T03:00:14.000Z",
+    "fetchedAt": "2026-12-12T12:13:43.622Z",
+    "rawDescription": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "罗伯特·莱特希泽"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      },
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lighthizer",
+        "confidence": "low",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "robert-lighthizer",
+        "name": "Robert Lighthizer",
+        "type": "person",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert"
+      },
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert Lighth"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "Robert Lighthizer",
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "\"Robert Lighthizer\"",
+      "\"Robert Lighthizer\" China",
+      "\"America First Policy Institute\" trade",
+      "\"Robert Lighthizer\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qjysbz",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Wilkie – AFPI",
+    "chineseTitle": "The Honorable Robert Wilkie – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JTEdpWVl0SlJlaDQwUHZCLUktSV90TmhMODlqNjFYdzFqOE5YcWM5bTdmM283R25nd180U0ZVUk8zZUY3emEyd2hYcDRJbkFTcVVXcHdmSXR0dkh6bUJsMWRyWlUzX3NTOTd2NEYxNVZYdw?oc=5",
+    "publishedAt": "2026-09-18T01:04:47.000Z",
+    "fetchedAt": "2026-12-12T12:13:43.620Z",
+    "rawDescription": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Wilkie – AFPI The Honorable Robert Wilkie – AFPI americafirstpolicy.com The Honorable Robert Wilkie – A"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4kwty9",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "How Foreign Aid Benefits The American People And Bolsters National Security",
+    "chineseTitle": "How Foreign Aid Benefits The American People And Bolsters…",
+    "originalUrl": "https://nationalsecurityaction.org/how-foreign-aid-benefits-the-american-people-and-bolsters-national-security",
+    "publishedAt": "2025-06-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:24.022Z",
+    "rawDescription": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "contentSnippet": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters 国家安全",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_axbi8n",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "chineseTitle": "Leading 中国 Property Developer Reports Huge loss，in Sign o…",
+    "originalUrl": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
+    "publishedAt": "2025-01-27T17:32:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.160Z",
+    "rawDescription": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "contentSnippet": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "summaryZh": "基于标题/摘要生成：Troubles at Vanke raise questions about the continued spread of the property crisis and whether the 中国 state will step in",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_3zp5n7",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "chineseTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies…",
+    "originalUrl": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
+    "publishedAt": "2025-01-27T17:12:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.161Z",
+    "rawDescription": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "contentSnippet": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "summaryZh": "基于标题/摘要生成：Some of the women were held alone for extended periods and spent eight months in tunnels，an Israeli medical official said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9b0wvn",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "American Public Opinion On Us China Policy",
+    "chineseTitle": "American Public Opinion On Us 中国 政策",
+    "originalUrl": "https://nationalsecurityaction.org/american-public-opinion-on-us-china-policy",
+    "publishedAt": "2024-07-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-12T12:13:24.021Z",
+    "rawDescription": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "contentSnippet": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：American Public Opinion On Us 中国 政策",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "china-policy",
+        "name": "China policy",
+        "type": "issue",
+        "matchedAlias": "China policy",
+        "confidence": "high",
+        "contextSnippet": "American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Op"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "China policy",
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1nutzs",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill",
+    "chineseTitle": "Meet the woman steering Biden's bipartisan winning streak…",
+    "originalUrl": "https://www.cnn.com/2022/12/11/politics/louisa-terrell-legislative-director/index.html",
+    "publishedAt": "2022-12-11T16:16:48.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.039Z",
+    "rawDescription": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "contentSnippet": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "summaryZh": "基于标题/摘要生成：The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midt"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill The Biden administration managed to rack up"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midte"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms. The Biden"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Democratic Party",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_at8qj6",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter",
+    "chineseTitle": "How Kyrsten Sinema's decision makes 民主党人' 2024 参议院 map ti…",
+    "originalUrl": "https://www.cnn.com/2022/12/10/politics/kyrsten-sinema-independent-democrats/index.html",
+    "publishedAt": "2022-12-10T17:24:17.000Z",
+    "fetchedAt": "2026-12-12T12:13:21.038Z",
+    "rawDescription": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "contentSnippet": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "summaryZh": "基于标题/摘要生成：Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political wo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  }
+]
