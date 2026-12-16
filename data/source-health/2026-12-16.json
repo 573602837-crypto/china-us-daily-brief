@@ -1,6 +1,6 @@
 {
   "runDate": "2026-12-16",
-  "generatedAt": "2026-12-15T16:35:00.382Z",
+  "generatedAt": "2026-12-16T10:11:35.208Z",
   "entries": [
     {
       "id": "the-hill",
@@ -11,9 +11,9 @@
       "directSourceHits": 2,
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
-      "providerFetched": 112,
-      "providerSaved": 2,
-      "providerFailed": 6,
+      "providerFetched": 122,
+      "providerSaved": 0,
+      "providerFailed": 5,
       "status": "direct",
       "message": "HTTP 403"
     },
@@ -27,7 +27,7 @@
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
       "providerFetched": 80,
-      "providerSaved": 2,
+      "providerSaved": 0,
       "providerFailed": 1,
       "status": "direct",
       "message": "fetch failed"
@@ -42,8 +42,8 @@
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
       "providerFetched": 104,
-      "providerSaved": 2,
-      "providerFailed": 9,
+      "providerSaved": 0,
+      "providerFailed": 8,
       "status": "direct",
       "message": "HTTP 403"
     },
@@ -57,8 +57,8 @@
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
       "providerFetched": 68,
-      "providerSaved": 2,
-      "providerFailed": 2,
+      "providerSaved": 0,
+      "providerFailed": 1,
       "status": "direct",
       "message": "HTTP 404"
     },
@@ -69,10 +69,10 @@
       "type": "media",
       "enabled": true,
       "directSourceHits": 2,
-      "indexedSourceHits": 0,
+      "indexedSourceHits": 1,
       "relatedEntityHits": 0,
       "providerFetched": 78,
-      "providerSaved": 2,
+      "providerSaved": 0,
       "providerFailed": 2,
       "status": "direct",
       "message": "fetch failed"
@@ -102,7 +102,7 @@
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
       "providerFetched": 32,
-      "providerSaved": 2,
+      "providerSaved": 0,
       "providerFailed": 4,
       "status": "direct",
       "message": "HTTP 403"
@@ -117,8 +117,8 @@
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
       "providerFetched": 16,
-      "providerSaved": 2,
-      "providerFailed": 4,
+      "providerSaved": 0,
+      "providerFailed": 5,
       "status": "direct",
       "message": "This operation was aborted"
     },
@@ -131,9 +131,9 @@
       "directSourceHits": 2,
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
-      "providerFetched": 84,
-      "providerSaved": 2,
-      "providerFailed": 5,
+      "providerFetched": 94,
+      "providerSaved": 0,
+      "providerFailed": 4,
       "status": "direct",
       "message": "HTTP 403"
     },
@@ -147,10 +147,10 @@
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
       "providerFetched": 80,
-      "providerSaved": 2,
+      "providerSaved": 0,
       "providerFailed": 1,
       "status": "direct",
-      "message": "fetch failed"
+      "message": "HTTP 429"
     },
     {
       "id": "foreign-policy",
@@ -161,8 +161,8 @@
       "directSourceHits": 2,
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
-      "providerFetched": 25,
-      "providerSaved": 2,
+      "providerFetched": 31,
+      "providerSaved": 0,
       "providerFailed": 4,
       "status": "direct",
       "message": "HTTP 404"
@@ -176,8 +176,8 @@
       "directSourceHits": 2,
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
-      "providerFetched": 32,
-      "providerSaved": 2,
+      "providerFetched": 42,
+      "providerSaved": 0,
       "providerFailed": 3,
       "status": "direct",
       "message": "HTTP 403"
@@ -191,11 +191,11 @@
       "directSourceHits": 2,
       "indexedSourceHits": 0,
       "relatedEntityHits": 0,
-      "providerFetched": 86,
-      "providerSaved": 2,
-      "providerFailed": 3,
+      "providerFetched": 97,
+      "providerSaved": 0,
+      "providerFailed": 2,
       "status": "direct",
-      "message": "HTTP 429"
+      "message": "fetch failed"
     },
     {
       "id": "america-first-policy-institute",
@@ -206,8 +206,8 @@
       "directSourceHits": 0,
       "indexedSourceHits": 2,
       "relatedEntityHits": 0,
-      "providerFetched": 41,
-      "providerSaved": 2,
+      "providerFetched": 51,
+      "providerSaved": 0,
       "providerFailed": 6,
       "status": "indexed",
       "message": "HTTP 403"
@@ -221,9 +221,9 @@
       "directSourceHits": 0,
       "indexedSourceHits": 2,
       "relatedEntityHits": 0,
-      "providerFetched": 40,
-      "providerSaved": 2,
-      "providerFailed": 9,
+      "providerFetched": 60,
+      "providerSaved": 0,
+      "providerFailed": 7,
       "status": "indexed",
       "message": "HTTP 403"
     }

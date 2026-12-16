@@ -1241,6 +1241,72 @@
     "chinaRelated": false
   },
   {
+    "id": "art_4wt76l",
+    "sourceName": "CNN",
+    "sourceDomain": "edition.cnn.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "What fuels Nancy Pelosi? Hot dogs, ice cream and bacon-topped donuts | CNN Politics",
+    "chineseTitle": "What fuels Nancy Pelosi? Hot dogs，ice cream and bacon-top…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORmNtZEhtbWNFdVFNN3J2YjVQMXdMVXUzMEFRTGF2Z2t3eTRvTUVaeVZINHBYTnlsdE9NbDlvMXpGZW1NR0YxcndsM1FfQlZzVFhtMGVzaW1iMlIzSEZkMC1GNnpPZmc3ai00aWo2MUw3QTZ5V1g3NU9GcW5SdHdSUXdPU0lQQQ?oc=5",
+    "publishedAt": "2026-12-13T16:52:42.000Z",
+    "fetchedAt": "2026-12-16T10:07:53.895Z",
+    "rawDescription": "What fuels Nancy Pelosi? Hot dogs, ice cream and bacon-topped donuts | CNN Politics CNN",
+    "contentSnippet": "What fuels Nancy Pelosi? Hot dogs, ice cream and bacon-topped donuts | CNN Politics CNN",
+    "summaryZh": "基于标题/摘要生成：What fuels Nancy Pelosi? Hot dogs，ice cream and bacon-topped donuts | CNN Politics CNN",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "南希·佩洛西"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "nancy-pelosi",
+        "nameEn": "Nancy Pelosi",
+        "nameZh": "南希·佩洛西",
+        "team": "民主党重点人物",
+        "matchedAlias": "Nancy Pelosi",
+        "confidence": "high",
+        "contextSnippet": "What fuels Nancy Pelosi? Hot dogs, ice cream and bacon-topped donuts | CNN Politics What fuels Nancy Pelosi? Hot"
+      },
+      {
+        "personId": "nancy-pelosi",
+        "nameEn": "Nancy Pelosi",
+        "nameZh": "南希·佩洛西",
+        "team": "民主党重点人物",
+        "matchedAlias": "Pelosi",
+        "confidence": "low",
+        "contextSnippet": "What fuels Nancy Pelosi? Hot dogs, ice cream and bacon-topped donuts | CNN Politics What fuels Nancy Pelosi? Hot"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "nancy-pelosi",
+        "name": "Nancy Pelosi",
+        "type": "person",
+        "matchedAlias": "Nancy Pelosi",
+        "confidence": "high",
+        "contextSnippet": "What fuels Nancy Pelosi? Hot dogs, ice cream and bacon-topped donuts | CNN Politics What fuels Nancy Pelosi? Hot"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Nancy Pelosi"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"Nancy Pelosi\""
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
     "id": "art_ii3c3p",
     "sourceName": "Truth Social",
     "sourceDomain": "truthsocial.com",
