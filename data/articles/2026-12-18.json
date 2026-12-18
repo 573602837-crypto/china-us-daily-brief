@@ -1,0 +1,1872 @@
+[
+  {
+    "id": "art_t1g2ed",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "California Adopts Ban on Quartz Countertop Production",
+    "chineseTitle": "California Adopts Ban on Quartz Countertop Production",
+    "originalUrl": "https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html",
+    "publishedAt": "2026-12-18T01:47:01.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.639Z",
+    "rawDescription": "The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.",
+    "contentSnippet": "The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.",
+    "summaryZh": "基于标题/摘要生成：The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "California Adopts Ban on Quartz Countertop Production Rebecca Davis O’Brien The Trump administration had pushed the state not to end production practices that have been linked"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "California Adopts Ban on Quartz Countertop Production Rebecca Davis O'Brien The Trump administration had pushed the state not to end production practices that have been linked"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "California Adopts Ban on Quartz Countertop Production Rebecca Davis O'Brien The Trump administration had pushed the state not to end production practices that have been linked to a fatal lun"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Trump team",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_r56j6k",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Victim says she was ‘completely blindsided’ when a judge sentenced her rapist to probation, no jail time",
+    "chineseTitle": "Victim says she was ‘completely blindsided’ when a judge…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/17/metro/ira-gant-kingston-judge-sentence/",
+    "publishedAt": "2026-12-18T01:23:55.278Z",
+    "fetchedAt": "2026-12-18T01:59:40.159Z",
+    "rawDescription": "公开 sitemap 条目：Victim says she was ‘completely blindsided’ when a judge sentenced her rapist to probation, no jail time",
+    "contentSnippet": "公开 sitemap 条目：Victim says she was ‘completely blindsided’ when a judge sentenced her rapist to probation, no jail time",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Victim says she was ‘completely blindsided’ when a judge sentenced her rapist to probation，no jail time",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider",
+      "PublicPageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt",
+      "boston-globe https://www.bostonglobe.com/metro/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_l8y93a",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Embarrassing failures, surprise successes, and a veto override: Congress barrels toward a fittingly chaotic close",
+    "chineseTitle": "Embarrassing failures，surprise successes，and a veto overr…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/17/nation/congress-year-end-sprint/",
+    "publishedAt": "2026-12-18T01:04:10.773Z",
+    "fetchedAt": "2026-12-18T01:59:40.162Z",
+    "rawDescription": "公开 sitemap 条目：Embarrassing failures, surprise successes, and a veto override: Congress barrels toward a fittingly chaotic close",
+    "contentSnippet": "公开 sitemap 条目：Embarrassing failures, surprise successes, and a veto override: Congress barrels toward a fittingly chaotic close",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Embarrassing failures，surprise successes，and a veto override：美国国会 barrels toward a fittingly chaotic close",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Embarrassing failures, surprise successes, and a veto override: Congress barrels toward a fittingly chaotic close 公开 sitemap 条目：Embarrassing failures, surprise su"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ndi6kd",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump’s 11th-hour veto gives his biggest Republican foe the last laugh",
+    "chineseTitle": "Trump’s 11th-hour veto gives his biggest Republican foe t…",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/17/trumps-11th-hour-veto-gives-his-biggest-republican-foe-last-laugh/",
+    "publishedAt": "2026-12-18T00:42:38.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.748Z",
+    "rawDescription": "Nearly every GOP member in Congress sided with Rep. Thomas Massie over the president on a veto override vote.",
+    "contentSnippet": "Nearly every GOP member in Congress sided with Rep. Thomas Massie over the president on a veto override vote.",
+    "summaryZh": "基于标题/摘要生成：Nearly every GOP member in 美国国会 sided with Rep. Thomas Massie over the president on a veto override vote",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump’s 11th-hour veto gives his biggest Republican foe the last laugh Anna Liss-Roy Nearly eve"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump's 11th-hour veto gives his biggest Republican foe the last laugh Anna Liss-Roy Nearly eve"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "GOP",
+        "confidence": "high",
+        "contextSnippet": "11th-hour veto gives his biggest Republican foe the last laugh Anna Liss-Roy Nearly every GOP member in Congress sided with Rep. Thomas Massie over the president on a veto override vo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "gives his biggest Republican foe the last laugh Anna Liss-Roy Nearly every GOP member in Congress sided with Rep. Thomas Massie over the president on a veto override vote. Nearly every GO"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Republican Party",
+      "Congress",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_vmf2ub",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
+    "chineseTitle": "Bitter fights overshadow late breakthroughs in GOP's fina…",
+    "originalUrl": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
+    "publishedAt": "2026-12-18T00:33:09.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.475Z",
+    "rawDescription": "Senate Republicans took turns berating Commerce Secretary Howard Lutnick Thursday morning, then joined their House counterparts in clapping back at President Trump with a veto override that came one vote shy of being the most lopsided in 150 years. Why it matters: Out of tune with the president, congressional Republicans found a few notes of harmony among themselves. But their final weeks in the majority have largely been defined by discontent and discord. 📺 Zoom in: Even Trump allies like Sen. Jim Banks (R-Ind.), Katie Britt (R-Ala.) and Chair Tim Scott (R-S.C.) did not hold back as Lutnick was hammered in this morning's Senate Banking hearing on Nvidia. Incoming Senate Banking Chair Elizabeth Warren (D-Mass.) was overheard giving Scott a \" five-star \" review. 👎 When Lutnick was done,…",
+    "contentSnippet": "Senate Republicans took turns berating Commerce Secretary Howard Lutnick Thursday morning, then joined their House counterparts in clapping back at President Trump with a veto override that came one vote shy of being the most lopsided in 150 years. Why it matters: Out of tune with the president, congressional Republicans found a few notes of harmony among themselves. But their final weeks in the majority have largely been defined by discontent and discord. 📺 Zoom in: Even Trump allies like Sen. Jim Banks (R-Ind.), Katie Britt (R-Ala.) and Chair Tim Scott (R-S.C.) did not hold back as Lutnick was hammered in this morning's Senate Banking hearing on Nvidia. Incoming Senate Banking Chair Elizabeth Warren (D-Mass.) was overheard giving Scott a \" five-star \" review. 👎 When Lutnick was done,…",
+    "summaryZh": "基于标题/摘要生成：参议院 共和党人 took turns berating Commerce Secretary Howard Lutnick Thursday morning，then joined their 众议院 counterparts in clapping back at President Trum…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "霍华德·卢特尼克"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "tnick Thursday morning, then joined their House counterparts in clapping back at President Trump with a veto override that came one vote shy of being the most lopsided in 150 years. Why"
+      },
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "kthroughs in GOP's final sprint Senate Republicans took turns berating Commerce Secretary Howard Lutnick Thursday morning, then joined their House counterparts in clapping back at President Tru"
+      },
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lutnick",
+        "confidence": "low",
+        "contextSnippet": "hs in GOP's final sprint Senate Republicans took turns berating Commerce Secretary Howard Lutnick Thursday morning, then joined their House counterparts in clapping back at President Tru"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "nick Thursday morning, then joined their House counterparts in clapping back at President Trump with a veto override that came one vote shy of being the most lopsided in 150 years. Why"
+      },
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "kthroughs in GOP's final sprint Senate Republicans took turns berating Commerce Secretary Howard Lutnick Thursday morning, then joined their House counterparts in clapping back at President Trum"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump allies",
+        "confidence": "high",
+        "contextSnippet": "eks in the majority have largely been defined by discontent and discord. 📺 Zoom in: Even Trump allies like Sen. Jim Banks (R-Ind.), Katie Britt (R-Ala.) and Chair Tim Scott (R-S.C.) did not h"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "Bitter fights overshadow late breakthroughs in GOP's final sprint Senate Republicans took turns berating Commerce Secretary Howard Lutnick Thursday morning, then joined their"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "Bitter fights overshadow late breakthroughs in GOP's final sprint Senate Republicans took turns berating Commerce Secretary Howard Lutnick Thursday morning, then"
+      },
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Lutnick",
+        "confidence": "medium",
+        "contextSnippet": "Senate Republicans Lutnick Congress Trump 公开 sitemap 条目：Senate Republicans Lutnick Congress Trump 公开 sitemap 条目：Sena"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Senate Republicans Lutnick Congress Trump 公开 sitemap 条目：Senate Republicans Lutnick Congress Trump 公开 sitemap 条目：Senate Republ"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "GOP",
+        "confidence": "high",
+        "contextSnippet": "Bitter fights overshadow late breakthroughs in GOP's final sprint Bitter fights overshadow late breakthroughs in GOP's final sprint Axios Bi"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team",
+      "Republican Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Howard Lutnick",
+      "Trump team",
+      "Republican Party",
+      "Congress",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml",
+      "\"Howard Lutnick\" Trump"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_99vrsa",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "What the Work of a ‘Wife’ Entails",
+    "chineseTitle": "What the Work of a ‘Wife’ Entails",
+    "originalUrl": "https://www.theatlantic.com/newsletters/2026/12/wife-domestic-work-historical-concept/689837/",
+    "publishedAt": "2026-12-18T00:29:00.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.673Z",
+    "rawDescription": "Over the course of American history, the word wife has come to far outgrow its actual definition.",
+    "contentSnippet": "Over the course of American history, the word wife has come to far outgrow its actual definition.",
+    "summaryZh": "基于标题/摘要生成：Over the course of American history，the word wife has come to far outgrow its actual definition",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_mxjsjf",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Who Said It, Howard Lutnick or My 4-Year-Old?",
+    "chineseTitle": "Who Said It，Howard Lutnick or My 4-Year-Old",
+    "originalUrl": "https://www.theatlantic.com/newsletters/2026/12/howard-lutnick-senate-hearing/689834/",
+    "publishedAt": "2026-12-18T00:05:00.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.673Z",
+    "rawDescription": "The commerce secretary would like to go home now.",
+    "contentSnippet": "The commerce secretary would like to go home now.",
+    "summaryZh": "基于标题/摘要生成：The commerce secretary would like to go home now",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "霍华德·卢特尼克"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "Who Said It, Howard Lutnick or My 4-Year-Old? Alexandra Petri The commerce secretary would like to go home now. The c"
+      },
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lutnick",
+        "confidence": "low",
+        "contextSnippet": "Who Said It, Howard Lutnick or My 4-Year-Old? Alexandra Petri The commerce secretary would like to go home now. The c"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "Who Said It, Howard Lutnick or My 4-Year-Old? Alexandra Petri The commerce secretary would like to go home now. The c"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Howard Lutnick",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_iy530g",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump Faces a Festivus of Republican Grievances",
+    "chineseTitle": "Trump Faces a Festivus of Republican Grievances",
+    "originalUrl": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans.html",
+    "publishedAt": "2026-12-17T23:38:16.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.639Z",
+    "rawDescription": "For years, Republicans have done everything he wanted. No longer.",
+    "contentSnippet": "For years, Republicans have done everything he wanted. No longer.",
+    "summaryZh": "基于标题/摘要生成：For years，共和党人 have done everything he wanted. No longer",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump Faces a Festivus of Republican Grievances Jess Bidgood For years, Republicans have done e"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump Faces a Festivus of Republican Grievances Jess Bidgood For years, Republicans have done e"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "Trump Faces a Festivus of Republican Grievances Jess Bidgood For years, Republicans have done everything he wanted. No longer. For years, Republicans have done everything he"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Republican Party",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_stgfdc",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Will Trump Take Military Action in Cuba?",
+    "chineseTitle": "Will Trump Take Military Action in Cuba",
+    "originalUrl": "https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/",
+    "publishedAt": "2026-12-17T23:11:06.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.660Z",
+    "rawDescription": "“Something will probably happen with Cuba over the not too distant future,” Trump recently said.",
+    "contentSnippet": "“Something will probably happen with Cuba over the not too distant future,” Trump recently said.",
+    "summaryZh": "基于标题/摘要生成：“Something will probably happen with Cuba over the not too distant future，” Trump recently said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Will Trump Take Military Action in Cuba? John Haltiwanger and Rishi Iyengar “Something will probably"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Will Trump Take Military Action in Cuba? John Haltiwanger and Rishi Iyengar \"Something will probably"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4v4ggf",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Fox News Poll: Voters say 2026 was a bad year for the country, yet many remain hopeful",
+    "chineseTitle": "Fox News Poll：Voters say 2026 was a bad year for the coun…",
+    "originalUrl": "https://www.foxnews.com/politics/fox-news-poll-voters-say-2026-bad-year-country-yet-many-remain-hopeful",
+    "publishedAt": "2026-12-17T23:00:02.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.617Z",
+    "rawDescription": "High prices and a sour economy drag the national mood as a new Fox News Poll finds 71% of voters call 2026 a bad year for the United States.",
+    "contentSnippet": "High prices and a sour economy drag the national mood as a new Fox News Poll finds 71% of voters call 2026 a bad year for the United States.",
+    "summaryZh": "基于标题/摘要生成：High prices and a sour economy drag the national mood as a new Fox News Poll finds 71% of voters call 2026 a bad year for the United States",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_56cwpo",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay",
+    "chineseTitle": "哈里斯 calls current minimum wage 'poverty wages，' urges 民主党…",
+    "originalUrl": "https://www.foxnews.com/politics/kamala-harris-calls-current-minimum-wage-poverty-wages-urges-democrats-champion-25-hourly-pay",
+    "publishedAt": "2026-12-17T22:57:16.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.618Z",
+    "rawDescription": "Kamala Harris calls for a $25 federal minimum wage and scrapping the Senate filibuster as she weighs a 2028 White House run amid affordability concerns.",
+    "contentSnippet": "Kamala Harris calls for a $25 federal minimum wage and scrapping the Senate filibuster as she weighs a 2028 White House run amid affordability concerns.",
+    "summaryZh": "基于标题/摘要生成：哈里斯 calls for a $25 federal minimum wage and scrapping the 参议院 filibuster as she weighs a 2028 White 众议院 run amid affordability concerns",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "卡玛拉·哈里斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "kamala-harris",
+        "nameEn": "Kamala Harris",
+        "nameZh": "卡玛拉·哈里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Kamala Harris",
+        "confidence": "high",
+        "contextSnippet": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay K"
+      },
+      {
+        "personId": "kamala-harris",
+        "nameEn": "Kamala Harris",
+        "nameZh": "卡玛拉·哈里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Harris",
+        "confidence": "low",
+        "contextSnippet": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay K"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "kamala-harris",
+        "name": "Kamala Harris",
+        "type": "person",
+        "matchedAlias": "Kamala Harris",
+        "confidence": "high",
+        "contextSnippet": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay Ka"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay Kamala Harris calls for a $25 federal minimum wage and scrappi"
+      },
+      {
+        "entityId": "white-house",
+        "name": "White House",
+        "type": "organization",
+        "matchedAlias": "White House",
+        "confidence": "high",
+        "contextSnippet": "s for a $25 federal minimum wage and scrapping the Senate filibuster as she weighs a 2028 White House run amid affordability concerns. Kamala Harris calls for a $25 federal minimum wage and s"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "mpion $25 hourly pay Kamala Harris calls for a $25 federal minimum wage and scrapping the Senate filibuster as she weighs a 2028 White House run amid affordability concerns. Kamala Harri"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "White House",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Kamala Harris",
+      "Democratic Party",
+      "White House",
+      "Congress",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qb4e17",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Lutnick’s Blame Game",
+    "chineseTitle": "Lutnick’s Blame Game",
+    "originalUrl": "https://foreignpolicy.com/2026/12/17/lutnick-senate-testimony-nvidia-chips-china-megaspeed-bessent-greer/",
+    "publishedAt": "2026-12-17T22:37:57.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.661Z",
+    "rawDescription": "The U.S. commerce secretary defends his agency’s decision to delay blacklisting Megaspeed.",
+    "contentSnippet": "The U.S. commerce secretary defends his agency’s decision to delay blacklisting Megaspeed.",
+    "summaryZh": "基于标题/摘要生成：The U.S. commerce secretary defends his agency’s decision to delay blacklisting Megaspeed",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "霍华德·卢特尼克"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lutnick",
+        "confidence": "low",
+        "contextSnippet": "Lutnick’s Blame Game Alexandra Sharp The U.S. commerce secretary defends his agency’s decision to"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Lutnick",
+        "confidence": "medium",
+        "contextSnippet": "Lutnick's Blame Game Alexandra Sharp The U.S. commerce secretary defends his agency's decision to"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Howard Lutnick",
+      "Foreign Policy",
+      "China policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt",
+      "\"China policy\""
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_7ydz6x",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Rep. Ogles referred to Justice Dept. for possible campaign finance violations",
+    "chineseTitle": "Rep. Ogles referred to Justice Dept. for possible campaig…",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/17/rep-andy-ogles-referred-doj-possible-campaign-finance-violations/",
+    "publishedAt": "2026-12-17T22:14:03.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.749Z",
+    "rawDescription": "The House Ethics Committee found substantial evidence that Rep. Andy Ogles (R-Tennessee) reported a fictional loan to his campaign.",
+    "contentSnippet": "The House Ethics Committee found substantial evidence that Rep. Andy Ogles (R-Tennessee) reported a fictional loan to his campaign.",
+    "summaryZh": "基于标题/摘要生成：The 众议院 Ethics Committee found substantial evidence that Rep. Andy Ogles (R-Tennessee) reported a fictional loan to his campaign",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_z7ua9c",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Wright claims US in talks to send crude oil to China for refining",
+    "chineseTitle": "Wright claims US in talks to send crude oil to 中国 for ref…",
+    "originalUrl": "https://thehill.com/policy/energy-environment/6289103-trump-energy-secretary-china-oil-trade/",
+    "publishedAt": "2026-12-17T21:16:15.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.529Z",
+    "rawDescription": "The Trump administration is working with China to resume U.S. crude oil exports to the country after trade tensions halted shipments last year, Energy Secretary Chris Wright said Thursday. “We’re early on in those dialogues,” Wright said of the talks during a National Mining Association roundtable. Wright also told reporters any shipping agreements would be...",
+    "contentSnippet": "The Trump administration is working with China to resume U.S. crude oil exports to the country after trade tensions halted shipments last year, Energy Secretary Chris Wright said Thursday. “We’re early on in those dialogues,” Wright said of the talks during a National Mining Association roundtable. Wright also told reporters any shipping agreements would be...",
+    "summaryZh": "基于标题/摘要生成：The Trump administration is working with 中国 to resume U.S. crude oil exports to the country after 贸易 tensions halted shipments last year，Energy Secre…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "trade_tariffs",
+      "us_china_relations",
+      "us_domestic",
+      "china_tech_policy"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Wright claims US in talks to send crude oil to China for refining Finya Swai The Trump administration is working with China to resume U.S. crude oil exports to the country afte"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Wright claims US in talks to send crude oil to China for refining Finya Swai The Trump administration is working with China to resume U.S. crude oil exports to the country afte"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "Wright claims US in talks to send crude oil to China for refining Finya Swai The Trump administration is working with China to resume U.S. crude oil exports to the country after trade tension"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Trump team",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "site:thehill.com China"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_53830z",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren",
+    "chineseTitle": "Scoop：Trump hires \"true MAGA warrior\" Caroline Wren",
+    "originalUrl": "https://www.axios.com/2026/12/17/scoop-trump-hires-true-maga-warrior-caroline-wren",
+    "publishedAt": "2026-12-17T20:55:34.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.478Z",
+    "rawDescription": "President Trump is beefing up his senior White House staff by hiring longtime MAGA loyalist Caroline Wren as a top assistant, two sources told Axios Thursday. Why it matters: As assistant to the president for engagement, Wren will work with both the communications and political affairs teams, and she will handle outreach to conservative organizations. Zoom in: Wren, 39, is a political consultant and ally of Trump's longtime adviser and new Chief of Staff Stephen Miller. Miller pushed to hire Wren, who will work alongside Mike Waltz , the outgoing UN ambassador who takes the podium as the new White House press secretary next month. Wren is expected to start at the same time. Assistant to the president is the highest formal staff rank within the White House, and the title places Wren on Tru…",
+    "contentSnippet": "President Trump is beefing up his senior White House staff by hiring longtime MAGA loyalist Caroline Wren as a top assistant, two sources told Axios Thursday. Why it matters: As assistant to the president for engagement, Wren will work with both the communications and political affairs teams, and she will handle outreach to conservative organizations. Zoom in: Wren, 39, is a political consultant and ally of Trump's longtime adviser and new Chief of Staff Stephen Miller. Miller pushed to hire Wren, who will work alongside Mike Waltz , the outgoing UN ambassador who takes the podium as the new White House press secretary next month. Wren is expected to start at the same time. Assistant to the president is the highest formal staff rank within the White House, and the title places Wren on Tru…",
+    "summaryZh": "基于标题/摘要生成：President Trump is beefing up his senior White 众议院 staff by hiring longtime MAGA loyalist Caroline Wren as a top assistant，two sources told Axios Thu…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "斯蒂芬·米勒"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren Marc Caputo President Trump is beefing up his sen"
+      },
+      {
+        "personId": "stephen-miller",
+        "nameEn": "Stephen Miller",
+        "nameZh": "斯蒂芬·米勒",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Stephen Miller",
+        "confidence": "high",
+        "contextSnippet": "39, is a political consultant and ally of Trump's longtime adviser and new Chief of Staff Stephen Miller. Miller pushed to hire Wren, who will work alongside Mike Waltz , the outgoing UN ambassa"
+      },
+      {
+        "personId": "stephen-miller",
+        "nameEn": "Stephen Miller",
+        "nameZh": "斯蒂芬·米勒",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Miller",
+        "confidence": "low",
+        "contextSnippet": "political consultant and ally of Trump's longtime adviser and new Chief of Staff Stephen Miller. Miller pushed to hire Wren, who will work alongside Mike Waltz , the outgoing UN ambassa"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren Marc Caputo President Trump is beefing up his sen"
+      },
+      {
+        "entityId": "stephen-miller",
+        "name": "Stephen Miller",
+        "type": "person",
+        "matchedAlias": "Stephen Miller",
+        "confidence": "high",
+        "contextSnippet": "39, is a political consultant and ally of Trump's longtime adviser and new Chief of Staff Stephen Miller. Miller pushed to hire Wren, who will work alongside Mike Waltz , the outgoing UN ambassa"
+      },
+      {
+        "entityId": "white-house",
+        "name": "White House",
+        "type": "organization",
+        "matchedAlias": "White House",
+        "confidence": "high",
+        "contextSnippet": "es \"true MAGA warrior\" Caroline Wren Marc Caputo President Trump is beefing up his senior White House staff by hiring longtime MAGA loyalist Caroline Wren as a top assistant, two sources told"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "White House"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Stephen Miller",
+      "White House",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml",
+      "\"White House\"",
+      "\"White House\" Trump"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_43igem",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "EU fines TikTok $2B over ‘addictive design’",
+    "chineseTitle": "EU fines TikTok $2B over ‘addictive design’",
+    "originalUrl": "https://thehill.com/policy/technology/6288573-eu-fines-tiktok-billions-addictive/",
+    "publishedAt": "2026-12-17T19:21:47.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.530Z",
+    "rawDescription": "The European Union fined TikTok $2 billion on Thursday for violating EU internet policy, accusing the social platform of having addictive features that especially impact minors. The bloc said TikTok’s features — such as the ability to infinitely scroll, the short-form nature of its videos and the personalized “For You\" page — have made the...",
+    "contentSnippet": "The European Union fined TikTok $2 billion on Thursday for violating EU internet policy, accusing the social platform of having addictive features that especially impact minors. The bloc said TikTok’s features — such as the ability to infinitely scroll, the short-form nature of its videos and the personalized “For You\" page — have made the...",
+    "summaryZh": "基于标题/摘要生成：The European Union fined TikTok $2 billion on Thursday for violating EU internet 政策，accusing the social platform of having addictive features that es…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "the-hill-technology https://thehill.com/policy/technology/feed/"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1vtqmk",
+    "sourceName": "CNN",
+    "sourceDomain": "edition.cnn.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Jeffries tells Trump ‘checkmate’ over Epstein veto",
+    "chineseTitle": "Jeffries tells Trump ‘checkmate’ over Epstein veto",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcWxIN1hLdFJtZkFhd00tNnZNX3hsRVFTUGtuZ1A2MFh5WGM3bkRQX2gzYzZ5LUhhTk5rOXpfMW5xV3E2ZVdENVVVT05KSk5qVHlvN05UR3B5Ry1vTG1MOEtaSm0tRTk1NzRVd0RNUGpyMmJ4QmNVTm54R3ctNEtRd0IyczhSb1FD?oc=5",
+    "publishedAt": "2026-12-17T18:47:46.000Z",
+    "fetchedAt": "2026-12-18T01:59:58.890Z",
+    "rawDescription": "Jeffries tells Trump ‘checkmate’ over Epstein veto CNN",
+    "contentSnippet": "Jeffries tells Trump ‘checkmate’ over Epstein veto CNN",
+    "summaryZh": "基于标题/摘要生成：Jeffries tells Trump ‘checkmate’ over Epstein veto CNN",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "哈基姆·杰弗里斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Jeffries tells Trump ‘checkmate’ over Epstein veto Jeffries tells Trump ‘checkmate’ over Epstein veto CNN Jef"
+      },
+      {
+        "personId": "hakeem-jeffries",
+        "nameEn": "Hakeem Jeffries",
+        "nameZh": "哈基姆·杰弗里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Jeffries",
+        "confidence": "low",
+        "contextSnippet": "Jeffries tells Trump ‘checkmate’ over Epstein veto Jeffries tells Trump ‘checkmate’ over Epstein"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Jeffries tells Trump 'checkmate' over Epstein veto Jeffries tells Trump 'checkmate' over Epstein veto CNN Jeff"
+      },
+      {
+        "entityId": "hakeem-jeffries",
+        "name": "Hakeem Jeffries",
+        "type": "person",
+        "matchedAlias": "Jeffries",
+        "confidence": "medium",
+        "contextSnippet": "Jeffries tells Trump 'checkmate' over Epstein veto Jeffries tells Trump 'checkmate' over Epstein v"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Hakeem Jeffries"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"Hakeem Jeffries\" Trump"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_2y2mmg",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Lutnick takes the hot seat",
+    "chineseTitle": "Lutnick takes the hot seat",
+    "originalUrl": "https://www.politico.com/video/2026/12/17/lutnick-takes-the-hot-seat-2257094",
+    "publishedAt": "2026-12-17T10:45:00.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.575Z",
+    "rawDescription": "Lutnick takes the hot seat lead image",
+    "contentSnippet": "Lutnick takes the hot seat lead image",
+    "summaryZh": "基于标题/摘要生成：Lutnick takes the hot seat lead image",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "霍华德·卢特尼克"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lutnick",
+        "confidence": "low",
+        "contextSnippet": "Lutnick takes the hot seat Lutnick takes the hot seat lead image Lutnick takes the hot seat lead"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Lutnick",
+        "confidence": "medium",
+        "contextSnippet": "Lutnick takes the hot seat Lutnick takes the hot seat lead image Lutnick takes the hot seat lead"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Howard Lutnick",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_8zh2ih",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Deluzio taps former Fetterman finance director as he readies Senate challenge",
+    "chineseTitle": "Deluzio taps former Fetterman finance director as he read…",
+    "originalUrl": "https://www.politico.com/news/2026/12/16/deluzio-fetterman-finance-director-senate-01216701",
+    "publishedAt": "2026-12-16T22:33:54.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.576Z",
+    "rawDescription": "Rep. Chris Deluzio is gearing up to launch a bid for Fetterman’s Senate seat in January.",
+    "contentSnippet": "Rep. Chris Deluzio is gearing up to launch a bid for Fetterman’s Senate seat in January.",
+    "summaryZh": "基于标题/摘要生成：Rep. Chris Deluzio is gearing up to launch a bid for Fetterman’s 参议院 seat in January",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "Deluzio taps former Fetterman finance director as he readies Senate challenge By Meredith Lee Hill Rep. Chris Deluzio is gearing up to launch a bid for Fette"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_sotwki",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Only AI Can Govern AI",
+    "chineseTitle": "Only AI Can Govern AI",
+    "originalUrl": "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
+    "publishedAt": "2026-12-16T09:00:00.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.518Z",
+    "rawDescription": "Why existing tech regulations fall short.",
+    "contentSnippet": "Why existing tech regulations fall short.",
+    "summaryZh": "基于标题/摘要生成：Why existing tech regulations fall short",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/China/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_e6214y",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The World Is Re-Risking",
+    "chineseTitle": "The World Is Re-Risking",
+    "originalUrl": "https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.520Z",
+    "rawDescription": "America, China, and the new interdependence.",
+    "contentSnippet": "America, China, and the new interdependence.",
+    "summaryZh": "基于标题/摘要生成：America，中国，and the new interdependence",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/China/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/topic/Trade/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_ii3c3p",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Does anybody really think that the 12-year-old “child” that killed the Chinese chef, Jacky Liang, a wonderful man who was loved by everybody, will turn out to be an outstanding Citizen of the United States of America? It won’t happen, not even a chance, and thi",
+    "chineseTitle": "Does anybody really think that the 12-year-old “child” th…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MeUxnWW5OSWdaSFBvaWRZazNVOVJvLUtzaElRSG9yY00zTUs4VGp3M3JtRlVTMlpEWHdRcUlUX1lZc1lFa1NsR3dwVU9zRko3LUFZQjVtd054QWR4b0hWQjlZSU9ocktEYUFyZDNibnllX0E?oc=5",
+    "publishedAt": "2026-12-12T22:23:10.000Z",
+    "fetchedAt": "2026-12-18T01:59:58.928Z",
+    "rawDescription": "Does anybody really think that the 12-year-old “child” that killed the Chinese chef, Jacky Liang, a wonderful man who was loved by everybody, will turn out to be an outstanding Citizen of the United States of America? It won’t happen, not even a chance, and thi Truth Social",
+    "contentSnippet": "Does anybody really think that the 12-year-old “child” that killed the Chinese chef, Jacky Liang, a wonderful man who was loved by everybody, will turn out to be an outstanding Citizen of the United States of America? It won’t happen, not even a chance, and thi Truth Social",
+    "summaryZh": "基于标题/摘要生成：Does anybody really think that the 12-year-old “child” that killed the 中国 chef，Jacky Liang，a wonderful man who was loved by everybody，will turn out t…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "ding Citizen of the United States of America? It won't happen, not even a chance, and thi Truth Social Does anybody really think that the 12-year-old \"child\" that killed the Chinese chef, Jack"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_5kkrb1",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday. Thank you to President Xi, the President of China, for making t",
+    "chineseTitle": "It was my Great Honor to bring the family of Jacky Liang，…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84azF5RlNUZHZ5Wi1qN1B5YW51LVlmLXJRdEh5aWt2QzY0VDZJd0ZFS3JLOXFhV1hveXZPZnJUTERSZWNwVUNwakxmX1VMRzQ4NVRtN1IxeWZKaU9KVHRCX1VmWjJoT0p3T0cw?oc=5",
+    "publishedAt": "2026-12-12T18:36:50.000Z",
+    "fetchedAt": "2026-12-18T01:59:58.927Z",
+    "rawDescription": "It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday. Thank you to President Xi, the President of China, for making t Truth Social",
+    "contentSnippet": "It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday. Thank you to President Xi, the President of China, for making t Truth Social",
+    "summaryZh": "基于标题/摘要生成：It was my Great Honor to bring the family of Jacky Liang，the chef who was violently murdered by a 12-year-old thug，to the United States. They have ju…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "at the funeral on Friday. Thank you to President Xi, the President of China, for making t Truth Social It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murd"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_ifk8xt",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Lighthizer – AFPI",
+    "chineseTitle": "The Honorable Robert Lighthizer – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2STBHMXNzZTE3d3A4RGVHQWtwemFOcVJVVUwxWDhHQjRZWU1mVkhtalFBNk1hclhTWGpENEd6ZkJDWC1Gc0xKNHNsUHRQWGE1ZHlDUVRPRm51NzlNcUJFWUxiUEI?oc=5",
+    "publishedAt": "2026-09-18T03:00:14.000Z",
+    "fetchedAt": "2026-12-18T01:59:58.600Z",
+    "rawDescription": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "罗伯特·莱特希泽"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      },
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lighthizer",
+        "confidence": "low",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "robert-lighthizer",
+        "name": "Robert Lighthizer",
+        "type": "person",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert"
+      },
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert Lighth"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "Robert Lighthizer",
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "\"Robert Lighthizer\"",
+      "\"Robert Lighthizer\" China",
+      "\"America First Policy Institute\" trade",
+      "\"Robert Lighthizer\" Taiwan"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qjysbz",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Wilkie – AFPI",
+    "chineseTitle": "The Honorable Robert Wilkie – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JTEdpWVl0SlJlaDQwUHZCLUktSV90TmhMODlqNjFYdzFqOE5YcWM5bTdmM283R25nd180U0ZVUk8zZUY3emEyd2hYcDRJbkFTcVVXcHdmSXR0dkh6bUJsMWRyWlUzX3NTOTd2NEYxNVZYdw?oc=5",
+    "publishedAt": "2026-09-18T01:04:47.000Z",
+    "fetchedAt": "2026-12-18T01:59:58.599Z",
+    "rawDescription": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Wilkie – AFPI The Honorable Robert Wilkie – AFPI americafirstpolicy.com The Honorable Robert Wilkie – A"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4kwty9",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "How Foreign Aid Benefits The American People And Bolsters National Security",
+    "chineseTitle": "How Foreign Aid Benefits The American People And Bolsters…",
+    "originalUrl": "https://nationalsecurityaction.org/how-foreign-aid-benefits-the-american-people-and-bolsters-national-security",
+    "publishedAt": "2025-06-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T01:59:40.125Z",
+    "rawDescription": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "contentSnippet": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters 国家安全",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_axbi8n",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "chineseTitle": "Leading 中国 Property Developer Reports Huge loss，in Sign o…",
+    "originalUrl": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
+    "publishedAt": "2025-01-27T17:32:00.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.726Z",
+    "rawDescription": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "contentSnippet": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "summaryZh": "基于标题/摘要生成：Troubles at Vanke raise questions about the continued spread of the property crisis and whether the 中国 state will step in",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_3zp5n7",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "chineseTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies…",
+    "originalUrl": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
+    "publishedAt": "2025-01-27T17:12:00.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.727Z",
+    "rawDescription": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "contentSnippet": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "summaryZh": "基于标题/摘要生成：Some of the women were held alone for extended periods and spent eight months in tunnels，an Israeli medical official said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9b0wvn",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "American Public Opinion On Us China Policy",
+    "chineseTitle": "American Public Opinion On Us 中国 政策",
+    "originalUrl": "https://nationalsecurityaction.org/american-public-opinion-on-us-china-policy",
+    "publishedAt": "2024-07-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T01:59:40.125Z",
+    "rawDescription": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "contentSnippet": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：American Public Opinion On Us 中国 政策",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "china-policy",
+        "name": "China policy",
+        "type": "issue",
+        "matchedAlias": "China policy",
+        "confidence": "high",
+        "contextSnippet": "American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Op"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "China policy",
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1nutzs",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill",
+    "chineseTitle": "Meet the woman steering Biden's bipartisan winning streak…",
+    "originalUrl": "https://www.cnn.com/2022/12/11/politics/louisa-terrell-legislative-director/index.html",
+    "publishedAt": "2022-12-11T16:16:48.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.631Z",
+    "rawDescription": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "contentSnippet": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "summaryZh": "基于标题/摘要生成：The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midt"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill The Biden administration managed to rack up"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midte"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms. The Biden"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Democratic Party",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_at8qj6",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter",
+    "chineseTitle": "How Kyrsten Sinema's decision makes 民主党人' 2024 参议院 map ti…",
+    "originalUrl": "https://www.cnn.com/2022/12/10/politics/kyrsten-sinema-independent-democrats/index.html",
+    "publishedAt": "2022-12-10T17:24:17.000Z",
+    "fetchedAt": "2026-12-18T01:59:32.629Z",
+    "rawDescription": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "contentSnippet": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "summaryZh": "基于标题/摘要生成：Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political wo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  }
+]
