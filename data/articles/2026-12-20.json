@@ -1,0 +1,1753 @@
+[
+  {
+    "id": "art_q8bkkj",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "PublicPageProvider",
+    "originalTitle": "Money, Power, Inequality",
+    "chineseTitle": "Money，Power，Inequality",
+    "originalUrl": "https://www.bostonglobe.com/metro/money-power-inequality/?p1=BGHeader_MainNav",
+    "publishedAt": "2026-12-20T01:44:42.377Z",
+    "fetchedAt": "2026-12-20T01:44:43.196Z",
+    "rawDescription": "Money, Power, Inequality. Spotlight Technology Climate Cars <a target=\"_self\" href=\"/",
+    "contentSnippet": "Money, Power, Inequality. Spotlight Technology Climate Cars <a target=\"_self\" href=\"/",
+    "summaryZh": "基于标题/摘要生成：Money，Power，Inequality. Spotlight Technology Climate Cars <a target=\"_self\" href=\"，",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "PublicPageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/nation/",
+      "boston-globe https://www.bostonglobe.com/metro/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qy803w",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+    "chineseTitle": "Stephen and Katie Miller Host the Trump Elite Behind the…",
+    "originalUrl": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+    "publishedAt": "2026-12-20T00:45:50.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.545Z",
+    "rawDescription": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+    "contentSnippet": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+    "summaryZh": "基于标题/摘要生成：“Probably 60 percent of D.C. affirmatively hates us，’’ said Attorney General Todd Blanche，explaining why the Millers’ military base home has become a…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "斯蒂芬·米勒"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Stephen and Katie Miller Host the Trump Elite Behind the Gates Elisabeth Bumiller “Probably 60 percent of D.C. affirmatively hate"
+      },
+      {
+        "personId": "stephen-miller",
+        "nameEn": "Stephen Miller",
+        "nameZh": "斯蒂芬·米勒",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Miller",
+        "confidence": "low",
+        "contextSnippet": "Stephen and Katie Miller Host the Trump Elite Behind the Gates Elisabeth Bumiller “Probably 60 percent of D.C. aff"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Stephen and Katie Miller Host the Trump Elite Behind the Gates Elisabeth Bumiller \"Probably 60 percent of D.C. affirmatively hate"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_wd08vf",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "JD Vance Is Jeered During Speech at Conservative Conference",
+    "chineseTitle": "JD Vance Is Jeered During Speech at Conservative Conferen…",
+    "originalUrl": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+    "publishedAt": "2026-12-20T00:28:47.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.544Z",
+    "rawDescription": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
+    "contentSnippet": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
+    "summaryZh": "基于标题/摘要生成：Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering，where he was met with repeated interruptions and hit back at his Re…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "JD·万斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "JD Vance Is Jeered During Speech at Conservative Conference Emily Davies and John Yoon Vice Presid"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "JD Vance Is Jeered During Speech at Conservative Conference Emily Davies and John Yoon Vice Presid"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "JD Vance Is Jeered During Speech at Conservative Conference Emily Davies and John Yoon Vice Presid"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "JD Vance",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_m2u09z",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Charlie McAvoy not at his best, but he gave the Bruins everything he had against Devils",
+    "chineseTitle": "Charlie McAvoy not at his best，but he gave the Bruins eve…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/19/sports/bruins-charlie-mcavoy/",
+    "publishedAt": "2026-12-19T23:52:18.632Z",
+    "fetchedAt": "2026-12-20T01:44:41.287Z",
+    "rawDescription": "公开 sitemap 条目：Charlie McAvoy not at his best, but he gave the Bruins everything he had against Devils",
+    "contentSnippet": "公开 sitemap 条目：Charlie McAvoy not at his best, but he gave the Bruins everything he had against Devils",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Charlie McAvoy not at his best，but he gave the Bruins everything he had against Devils",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_6wn9ri",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "JD Vance booed and heckled at Turning Point conference",
+    "chineseTitle": "JD Vance booed and heckled at Turning Point conference",
+    "originalUrl": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
+    "publishedAt": "2026-12-19T23:00:47.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.487Z",
+    "rawDescription": "The hostility from the crowd puts a harsh spotlight on the right’s divisions as the VP weighs a 2028 bid.",
+    "contentSnippet": "The hostility from the crowd puts a harsh spotlight on the right’s divisions as the VP weighs a 2028 bid.",
+    "summaryZh": "基于标题/摘要生成：The hostility from the crowd puts a harsh spotlight on the right’s divisions as the VP weighs a 2028 bid",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "JD·万斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "JD Vance booed and heckled at Turning Point conference By Lauren Fedor The hostility from the crow"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "JD Vance booed and heckled at Turning Point conference By Lauren Fedor The hostility from the crow"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "JD Vance booed and heckled at Turning Point conference By Lauren Fedor The hostility from the crow"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "JD Vance",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "\"JD Vance\""
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_esybje",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+    "chineseTitle": "VP Vance honors Charlie Kirk's legacy at AmericaFest with…",
+    "originalUrl": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
+    "publishedAt": "2026-12-19T22:32:26.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.522Z",
+    "rawDescription": "JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix, honoring Charlie Kirk and vowing to keep the faith after the GOP's midterm setbacks.",
+    "contentSnippet": "JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix, honoring Charlie Kirk and vowing to keep the faith after the GOP's midterm setbacks.",
+    "summaryZh": "基于标题/摘要生成：JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix，honoring Charlie Kirk and vowing to keep the faith after the GOP's midterm setba…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "JD·万斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix, honoring Charlie Kirk and v"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the America"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix, honoring Charlie Kirk and vo"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "GOP",
+        "confidence": "high",
+        "contextSnippet": "ericaFest speech in Phoenix, honoring Charlie Kirk and vowing to keep the faith after the GOP's midterm setbacks. JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix,"
+      },
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "Vance",
+        "confidence": "medium",
+        "contextSnippet": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the America"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "JD Vance",
+      "Republican Party",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_tpyih0",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+    "chineseTitle": "Supreme Court lawyers up in secret standoff with Trump DO…",
+    "originalUrl": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+    "publishedAt": "2026-12-19T22:05:18.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.522Z",
+    "rawDescription": "The Supreme Court hired outside counsel Beth Wilkinson as it moves to limit the Justice Department's Dobbs leak investigation, the New York Times reports.",
+    "contentSnippet": "The Supreme Court hired outside counsel Beth Wilkinson as it moves to limit the Justice Department's Dobbs leak investigation, the New York Times reports.",
+    "summaryZh": "基于标题/摘要生成：The Supreme Court hired outside counsel Beth Wilkinson as it moves to limit the Justice Department's Dobbs leak investigation，the New York Times repo…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report The Supreme Court hired outside counsel Beth Wilkinson"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report The Supreme Court hired outside counsel Beth Wilkinson"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ljksqu",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Vance defiant as hecklers try to overtake Turning Point speech",
+    "chineseTitle": "Vance defiant as hecklers try to overtake Turning Point s…",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-hecklers-try-overtake-turning-point-speech/",
+    "publishedAt": "2026-12-19T21:28:57.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.652Z",
+    "rawDescription": "The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty.",
+    "contentSnippet": "The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty.",
+    "summaryZh": "基于标题/摘要生成：The vice president is seeking to build his own following as President 特朗普 tests MAGA's loyalty",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "JD·万斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "ech Natalie Allison The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty. The vice president is seeking to build his own following as Preside"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "alie Allison The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty. The vice president is seeking to build his own following as Preside"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "Vance defiant as hecklers try to overtake Turning Point speech Natalie Allison The vice preside"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "ech Natalie Allison The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty. The vice president is seeking to build his own following as Preside"
+      },
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "Vance",
+        "confidence": "medium",
+        "contextSnippet": "Vance defiant as hecklers try to overtake Turning Point speech Natalie Allison The vice preside"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "JD Vance",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ffnsqc",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Oklahoma becomes first state to sue DOJ for records under new Epstein files law",
+    "chineseTitle": "Oklahoma becomes first state to sue DOJ for records under…",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
+    "publishedAt": "2026-12-19T21:15:00.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.652Z",
+    "rawDescription": "Attorney General Gentner Drummond said his office has a duty to investigate any allegations of crimes against Oklahoma women that are mentioned in the documents.",
+    "contentSnippet": "Attorney General Gentner Drummond said his office has a duty to investigate any allegations of crimes against Oklahoma women that are mentioned in the documents.",
+    "summaryZh": "基于标题/摘要生成：Attorney General Gentner Drummond said his office has a duty to investigate any allegations of crimes against Oklahoma women that are mentioned in th…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_yiqkgg",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The Republicans Breaking From Trump",
+    "chineseTitle": "The 共和党人 Breaking From Trump",
+    "originalUrl": "https://www.theatlantic.com/national/2026/12/republicans-breaking-with-trump-washington-week/689880/",
+    "publishedAt": "2026-12-19T16:58:48.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.579Z",
+    "rawDescription": "Panelists on Washington Week With The Atlantic joined to discuss how the president may be facing a major rebuke from members of his own party.",
+    "contentSnippet": "Panelists on Washington Week With The Atlantic joined to discuss how the president may be facing a major rebuke from members of his own party.",
+    "summaryZh": "基于标题/摘要生成：Panelists on Washington Week With The Atlantic joined to discuss how the president may be facing a major rebuke from members of his own party",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "The Republicans Breaking From Trump The Editors Panelists on Washington Week With The Atlantic joined to discuss how the pres"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "The Republicans Breaking From Trump The Editors Panelists on Washington Week With The Atlantic joined to discuss how the pres"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "The Republicans Breaking From Trump The Editors Panelists on Washington Week With The Atlantic joined to"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Republican Party",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/",
+      "site:theatlantic.com China OR Taiwan OR Trump OR politics"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_txmkcz",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Unavoidable reckonings coming for Congress",
+    "chineseTitle": "Unavoidable reckonings coming for 美国国会",
+    "originalUrl": "https://www.axios.com/2026/12/19/congress-china-ai-national-debt-social-security",
+    "publishedAt": "2026-12-19T16:45:05.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.396Z",
+    "rawDescription": "In the next decade, Washington will be run by politicians whose political compasses have been calibrated — or distorted — by a MAGA magnetic field that's beginning to lose its pull. The House will have its first Black speaker next year. House Republicans will have a new leader next year, too, and Senate Democrats will get a new one in 2029. Why it matters: It's unclear whether the survival instincts that helped Democrats and Republicans navigate the Trump era will serve them in the post-Trump one. The next generation faces challenges that are daunting on their own and frightening altogether: 🤖 Uncontrollable AI: Frontier labs are begging for immediate regulation. Congress' response: We need to organize our committees first. Many (older) members insist they don't use it. 👵 Underfunded So…",
+    "contentSnippet": "In the next decade, Washington will be run by politicians whose political compasses have been calibrated — or distorted — by a MAGA magnetic field that's beginning to lose its pull. The House will have its first Black speaker next year. House Republicans will have a new leader next year, too, and Senate Democrats will get a new one in 2029. Why it matters: It's unclear whether the survival instincts that helped Democrats and Republicans navigate the Trump era will serve them in the post-Trump one. The next generation faces challenges that are daunting on their own and frightening altogether: 🤖 Uncontrollable AI: Frontier labs are begging for immediate regulation. Congress' response: We need to organize our committees first. Many (older) members insist they don't use it. 👵 Underfunded So…",
+    "summaryZh": "基于标题/摘要生成：In the next decade，Washington will be run by politicians whose political compasses have been calibrated — or distorted — by a MAGA magnetic field tha…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "unclear whether the survival instincts that helped Democrats and Republicans navigate the Trump era will serve them in the post-Trump one. The next generation faces challenges that are"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "unclear whether the survival instincts that helped Democrats and Republicans navigate the Trump era will serve them in the post-Trump one. The next generation faces challenges that are"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "ck speaker next year. House Republicans will have a new leader next year, too, and Senate Democrats will get a new one in 2029. Why it matters: It's unclear whether the survival instincts t"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "beginning to lose its pull. The House will have its first Black speaker next year. House Republicans will have a new leader next year, too, and Senate Democrats will get a new one in 2029. W"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Unavoidable reckonings coming for Congress In the next decade, Washington will be run by politicians whose political compasses have"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Republican Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Democratic Party",
+      "Republican Party",
+      "Congress",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml",
+      "Congress"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4wlxit",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The security nightmare hiding inside OpenAI's Skydive",
+    "chineseTitle": "The security nightmare hiding inside OpenAI's Skydive",
+    "originalUrl": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+    "publishedAt": "2026-12-19T15:07:24.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.398Z",
+    "rawDescription": "OpenAI's Skydive has left early users (including me) in awe of how effortlessly it takes control of their computers and work. It has also handed security teams a brand new AI nightmare. Rather than showing up at your bank or employer as an AI employee asking for access, Skydive shows up as you. In Axios tests, it navigated an online banking portal, bought products on Amazon and accessed New York Times articles, gliding through websites that have fought to curb bot activity. Why it matters: The very thing that makes Skydive so powerful — its ability to move freely among the apps and websites you use every day — poses a significant security challenge for institutions trying to control what AI can see and do. How it works: Many AI agents are like personal assistants who need their own employ…",
+    "contentSnippet": "OpenAI's Skydive has left early users (including me) in awe of how effortlessly it takes control of their computers and work. It has also handed security teams a brand new AI nightmare. Rather than showing up at your bank or employer as an AI employee asking for access, Skydive shows up as you. In Axios tests, it navigated an online banking portal, bought products on Amazon and accessed New York Times articles, gliding through websites that have fought to curb bot activity. Why it matters: The very thing that makes Skydive so powerful — its ability to move freely among the apps and websites you use every day — poses a significant security challenge for institutions trying to control what AI can see and do. How it works: Many AI agents are like personal assistants who need their own employ…",
+    "summaryZh": "基于标题/摘要生成：OpenAI's Skydive has left early users (including me) in awe of how effortlessly it takes control of their computers and work. It has also handed secu…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_f2fs6w",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Vance’s 2028 audition comes to a head today",
+    "chineseTitle": "Vance’s 2028 audition comes to a head today",
+    "originalUrl": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+    "publishedAt": "2026-12-19T12:00:00.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.488Z",
+    "rawDescription": "He needs the MAGA base on his side if he wants to be Donald Trump’s successor. He’ll speak to roughly 20,000 of them at AmericaFest.",
+    "contentSnippet": "He needs the MAGA base on his side if he wants to be Donald Trump’s successor. He’ll speak to roughly 20,000 of them at AmericaFest.",
+    "summaryZh": "基于标题/摘要生成：He needs the MAGA base on his side if he wants to be 特朗普’s successor. He’ll speak to roughly 20，000 of them at AmericaFest",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "JD·万斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "y By Lauren Fedor and Alex Gangitano He needs the MAGA base on his side if he wants to be Donald Trump’s successor. He’ll speak to roughly 20,000 of them at AmericaFest. He needs the MAGA base"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "uren Fedor and Alex Gangitano He needs the MAGA base on his side if he wants to be Donald Trump’s successor. He’ll speak to roughly 20,000 of them at AmericaFest. He needs the MAGA base"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "Vance’s 2028 audition comes to a head today By Lauren Fedor and Alex Gangitano He needs the MAG"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "y By Lauren Fedor and Alex Gangitano He needs the MAGA base on his side if he wants to be Donald Trump's successor. He'll speak to roughly 20,000 of them at AmericaFest. He needs the MAGA base"
+      },
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "Vance",
+        "confidence": "medium",
+        "contextSnippet": "Vance's 2028 audition comes to a head today By Lauren Fedor and Alex Gangitano He needs the MAG"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "JD Vance",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_x01hzj",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump Unites With Russia to Sideline the UN",
+    "chineseTitle": "Trump Unites With Russia to Sideline the UN",
+    "originalUrl": "https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/",
+    "publishedAt": "2026-12-19T12:00:00.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.581Z",
+    "rawDescription": "The administration doesn’t seem to mind that the global body is about to be leaderless.",
+    "contentSnippet": "The administration doesn’t seem to mind that the global body is about to be leaderless.",
+    "summaryZh": "基于标题/摘要生成：The administration doesn’t seem to mind that the global body is about to be leaderless",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump Unites With Russia to Sideline the UN The administration doesn’t seem to mind that the g"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump Unites With Russia to Sideline the UN The administration doesn't seem to mind that the gl"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/",
+      "site:theatlantic.com China OR Taiwan OR Trump OR politics"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_5nyg30",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump economic adviser: Lutnick &#039;spoke truthfully for himself&#039;",
+    "chineseTitle": "Trump economic adviser：Lutnick &#039;spoke truthfully for…",
+    "originalUrl": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
+    "publishedAt": "2026-12-18T21:37:30.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.445Z",
+    "rawDescription": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, after the Cabinet official deflected questions during a Senate hearing over Nvidia’s advanced AI chips making their way to China. “Secretary Lutnick spoke truthfully for himself, and I know that my other colleagues, who I have great affection for, are going to...",
+    "contentSnippet": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, after the Cabinet official deflected questions during a Senate hearing over Nvidia’s advanced AI chips making their way to China. “Secretary Lutnick spoke truthfully for himself, and I know that my other colleagues, who I have great affection for, are going to...",
+    "summaryZh": "基于标题/摘要生成：White 众议院 economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday，after the Cabinet official deflected questions during…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "us_domestic",
+      "congress_china",
+      "us_china_relations"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "霍华德·卢特尼克"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump economic adviser: Lutnick &#039;spoke truthfully for himself&#039; White House economic"
+      },
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "for himself&#039; White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, after the Cabinet official deflected questions during a Senate hearing over"
+      },
+      {
+        "personId": "howard-lutnick",
+        "nameEn": "Howard Lutnick",
+        "nameZh": "霍华德·卢特尼克",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lutnick",
+        "confidence": "low",
+        "contextSnippet": "Trump economic adviser: Lutnick &#039;spoke truthfully for himself&#039; White House economic adviser Kevin Hassett defe"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump economic adviser: Lutnick &#039;spoke truthfully for himself&#039; White House economic a"
+      },
+      {
+        "entityId": "howard-lutnick",
+        "name": "Howard Lutnick",
+        "type": "person",
+        "matchedAlias": "Howard Lutnick",
+        "confidence": "high",
+        "contextSnippet": "for himself&#039; White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, after the Cabinet official deflected questions during a Senate hearing over"
+      },
+      {
+        "entityId": "white-house",
+        "name": "White House",
+        "type": "organization",
+        "matchedAlias": "White House",
+        "confidence": "high",
+        "contextSnippet": "Trump economic adviser: Lutnick &#039;spoke truthfully for himself&#039; White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, af"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "etary Howard Lutnick on Thursday, after the Cabinet official deflected questions during a Senate hearing over Nvidia's advanced AI chips making their way to China. \"Secretary Lutnick spo"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "White House",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Howard Lutnick",
+      "White House",
+      "Congress",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "the-hill-technology https://thehill.com/policy/technology/feed/"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_sl2isq",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Is Japan Still a Pacifist Nation?",
+    "chineseTitle": "Is Japan Still a Pacifist Nation",
+    "originalUrl": "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+    "publishedAt": "2026-12-18T20:57:46.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.566Z",
+    "rawDescription": "Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.",
+    "contentSnippet": "Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.",
+    "summaryZh": "基于标题/摘要生成：Tokyo approves a 国家安全 and defense strategy that aims to prepare the country for prolonged regional war",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_34uxam",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "What in the World?",
+    "chineseTitle": "What in the World",
+    "originalUrl": "https://foreignpolicy.com/2026/12/18/news-quiz-israel-commission-inquiry-g20-taiwan-japan-agreement/",
+    "publishedAt": "2026-12-18T19:03:28.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.568Z",
+    "rawDescription": "Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and Taiwan signs an agreement with Japan.",
+    "contentSnippet": "Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and Taiwan signs an agreement with Japan.",
+    "summaryZh": "基于标题/摘要生成：Test yourself on the week of Dec. 12：Israel launches a commission of inquiry，world leaders attend the G-20 summit，and 台湾 signs an agreement with Japan",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "taiwan"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_xxyfqe",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Lawmakers to Trump: Repeal final Syria sanction law",
+    "chineseTitle": "Lawmakers to Trump：Repeal final Syria sanction law",
+    "originalUrl": "https://thehill.com/policy/international/6291306-lawmakers-trump-syria-sanctions-repeal/",
+    "publishedAt": "2026-12-18T18:33:20.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.446Z",
+    "rawDescription": "A bipartisan pair of lawmakers on Friday sent a letter to President Trump urging him to repeal one of the last sanction laws against Syria, saying the measure hampers U.S. efforts to support the country's new government two years after the overthrow of the Assad dictatorship. Sen. Jeanne Shaheen (D-N.H.), the outgoing ranking member of...",
+    "contentSnippet": "A bipartisan pair of lawmakers on Friday sent a letter to President Trump urging him to repeal one of the last sanction laws against Syria, saying the measure hampers U.S. efforts to support the country's new government two years after the overthrow of the Assad dictatorship. Sen. Jeanne Shaheen (D-N.H.), the outgoing ranking member of...",
+    "summaryZh": "基于标题/摘要生成：A bipartisan pair of lawmakers on Friday sent a letter to President Trump urging him to repeal one of the last sanction laws against Syria，saying the…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Lawmakers to Trump: Repeal final Syria sanction law Laura Kelly A bipartisan pair of lawmakers on Friday sen"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Lawmakers to Trump: Repeal final Syria sanction law Laura Kelly A bipartisan pair of lawmakers on Friday sen"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "the-hill-house https://thehill.com/homenews/house/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_rz1t5r",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "為科技社群主義一辯",
+    "chineseTitle": "為科技社群主義一辯",
+    "originalUrl": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
+    "publishedAt": "2026-12-18T09:00:00.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.433Z",
+    "rawDescription": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI 對自身生活與所在社區弊大於利的人，更是持相反看法者的兩倍。網路攻擊、醜聞與動輒數兆美元的企業市值輪番占據頭條，這股趨勢看來還會延續下去。面對人類史上規模最大的全球基礎建設工程，以及有史以來最極端、誓言顛覆人類社會的豪語，AI 讓幾乎各種立場的政治領袖與地方社群領袖，站到了同一陣線。Read in English (閱讀英文版)然而，面對如此重大的時刻，檯面上的政治對策卻遠遠不足以因應。一方面，抵制 AI 的政治主張簡單明瞭、深得民心，卻恐怕注定失敗，畢竟這項科技攸關地緣政治競爭。這種主張也流於表面，忽略了一個事實：AI 可能帶來的社群崩壞，不過是運行了數百年的現代性邏輯一路推演到盡頭的結果。另一方面，科技菁英一心關注技術進展的速度，又提出各式各樣中央集權的重分配構想，這只會加深疏離——而在多數人眼中，疏離才是 AI 真正帶來的威脅。更好的未來會是什麼模樣？迄今把這幅願景說得最清楚、也最廣受推崇的，不是政界，而是宗教界。教宗良十四世（Pope Leo XIV）今年 5 月頒布首道通諭《偉大的人類》（Magnifica Humanitas），這位天主教會領袖在其中為人類的科技未來勾勒出兩條道路。第一條路，他警告或許正是我們腳下這一條：人類的一切多樣性，都被「主要的經濟與科技行動者」收編，用來築起一座單一的巴別塔——也就是聖經裡那座「通天之塔」，它象徵人類最狂妄的野心，而天主的回應，是創造出語言的多樣性。第二條路則是教宗所倡議的：讓每個社群、每個家庭都有能力出一份力，保存多元的文化傳統，並獻身於共同的目標。不過教宗也指出，要…",
+    "contentSnippet": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI 對自身生活與所在社區弊大於利的人，更是持相反看法者的兩倍。網路攻擊、醜聞與動輒數兆美元的企業市值輪番占據頭條，這股趨勢看來還會延續下去。面對人類史上規模最大的全球基礎建設工程，以及有史以來最極端、誓言顛覆人類社會的豪語，AI 讓幾乎各種立場的政治領袖與地方社群領袖，站到了同一陣線。Read in English (閱讀英文版)然而，面對如此重大的時刻，檯面上的政治對策卻遠遠不足以因應。一方面，抵制 AI 的政治主張簡單明瞭、深得民心，卻恐怕注定失敗，畢竟這項科技攸關地緣政治競爭。這種主張也流於表面，忽略了一個事實：AI 可能帶來的社群崩壞，不過是運行了數百年的現代性邏輯一路推演到盡頭的結果。另一方面，科技菁英一心關注技術進展的速度，又提出各式各樣中央集權的重分配構想，這只會加深疏離——而在多數人眼中，疏離才是 AI 真正帶來的威脅。更好的未來會是什麼模樣？迄今把這幅願景說得最清楚、也最廣受推崇的，不是政界，而是宗教界。教宗良十四世（Pope Leo XIV）今年 5 月頒布首道通諭《偉大的人類》（Magnifica Humanitas），這位天主教會領袖在其中為人類的科技未來勾勒出兩條道路。第一條路，他警告或許正是我們腳下這一條：人類的一切多樣性，都被「主要的經濟與科技行動者」收編，用來築起一座單一的巴別塔——也就是聖經裡那座「通天之塔」，它象徵人類最狂妄的野心，而天主的回應，是創造出語言的多樣性。第二條路則是教宗所倡議的：讓每個社群、每個家庭都有能力出一份力，保存多元的文化傳統，並獻身於共同的目標。不過教宗也指出，要…",
+    "summaryZh": "基于标题/摘要生成：2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI 對自身生活與所在社區弊大於利的人，更是持…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_cj92ri",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The Case for Technocommunitarianism",
+    "chineseTitle": "The Case for Technocommunitarianism",
+    "originalUrl": "https://www.foreignaffairs.com/case-technocommunitarianism",
+    "publishedAt": "2026-12-18T09:00:00.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.435Z",
+    "rawDescription": "How AI can rebuild community and reimagine politics.",
+    "contentSnippet": "How AI can rebuild community and reimagine politics.",
+    "summaryZh": "基于标题/摘要生成：How AI can rebuild community and reimagine politics",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_5kkrb1",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday. Thank you to President Xi, the President of China, for making t",
+    "chineseTitle": "It was my Great Honor to bring the family of Jacky Liang，…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84azF5RlNUZHZ5Wi1qN1B5YW51LVlmLXJRdEh5aWt2QzY0VDZJd0ZFS3JLOXFhV1hveXZPZnJUTERSZWNwVUNwakxmX1VMRzQ4NVRtN1IxeWZKaU9KVHRCX1VmWjJoT0p3T0cw?oc=5",
+    "publishedAt": "2026-12-12T18:36:50.000Z",
+    "fetchedAt": "2026-12-20T01:44:58.573Z",
+    "rawDescription": "It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday. Thank you to President Xi, the President of China, for making t Truth Social",
+    "contentSnippet": "It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday. Thank you to President Xi, the President of China, for making t Truth Social",
+    "summaryZh": "基于标题/摘要生成：It was my Great Honor to bring the family of Jacky Liang，the chef who was violently murdered by a 12-year-old thug，to the United States. They have ju…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "at the funeral on Friday. Thank you to President Xi, the President of China, for making t Truth Social It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murd"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_9osuh9",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "I had a very productive conversation with President Vladimir Putin, of Russia, during which he agreed to a Holiday Ceasefire from December 31st through January 2nd, and again from January 6th through January 8th, with each Ceasefire beginning at one min",
+    "chineseTitle": "I had a very productive conversation with President Vladi…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZVHpNbEYtdjZObHhyU0ZOLUtsZXQzYmFUMEJpSjNEaFo2VEJXS0J3XzJaYzNwOGkycFJFWUZ3akJFTHl6cTBTWnpyYjU2Y3NYQzRjY0JIVGtiU2s0NmJYamxRTUVzMHFhMWNJ?oc=5",
+    "publishedAt": "2026-12-11T17:08:23.000Z",
+    "fetchedAt": "2026-12-20T01:44:58.572Z",
+    "rawDescription": "I had a very productive conversation with President Vladimir Putin, of Russia, during which he agreed to a Holiday Ceasefire from December 31st through January 2nd, and again from January 6th through January 8th, with each Ceasefire beginning at one min Truth Social",
+    "contentSnippet": "I had a very productive conversation with President Vladimir Putin, of Russia, during which he agreed to a Holiday Ceasefire from December 31st through January 2nd, and again from January 6th through January 8th, with each Ceasefire beginning at one min Truth Social",
+    "summaryZh": "基于标题/摘要生成：I had a very productive conversation with President Vladimir Putin，of Russia，during which he agreed to a Holiday Ceasefire from December 31st through…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "and again from January 6th through January 8th, with each Ceasefire beginning at one min Truth Social I had a very productive conversation with President Vladimir Putin, of Russia, during whi"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ifk8xt",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Lighthizer – AFPI",
+    "chineseTitle": "The Honorable Robert Lighthizer – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2STBHMXNzZTE3d3A4RGVHQWtwemFOcVJVVUwxWDhHQjRZWU1mVkhtalFBNk1hclhTWGpENEd6ZkJDWC1Gc0xKNHNsUHRQWGE1ZHlDUVRPRm51NzlNcUJFWUxiUEI?oc=5",
+    "publishedAt": "2026-09-18T03:00:14.000Z",
+    "fetchedAt": "2026-12-20T01:44:58.256Z",
+    "rawDescription": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "罗伯特·莱特希泽"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      },
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lighthizer",
+        "confidence": "low",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "robert-lighthizer",
+        "name": "Robert Lighthizer",
+        "type": "person",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert"
+      },
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert Lighth"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "Robert Lighthizer",
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "\"Robert Lighthizer\"",
+      "\"Robert Lighthizer\" China",
+      "\"America First Policy Institute\" trade",
+      "\"Robert Lighthizer\" Taiwan"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qjysbz",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Wilkie – AFPI",
+    "chineseTitle": "The Honorable Robert Wilkie – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JTEdpWVl0SlJlaDQwUHZCLUktSV90TmhMODlqNjFYdzFqOE5YcWM5bTdmM283R25nd180U0ZVUk8zZUY3emEyd2hYcDRJbkFTcVVXcHdmSXR0dkh6bUJsMWRyWlUzX3NTOTd2NEYxNVZYdw?oc=5",
+    "publishedAt": "2026-09-18T01:04:47.000Z",
+    "fetchedAt": "2026-12-20T01:44:58.256Z",
+    "rawDescription": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Wilkie – AFPI The Honorable Robert Wilkie – AFPI americafirstpolicy.com The Honorable Robert Wilkie – A"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4kwty9",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "How Foreign Aid Benefits The American People And Bolsters National Security",
+    "chineseTitle": "How Foreign Aid Benefits The American People And Bolsters…",
+    "originalUrl": "https://nationalsecurityaction.org/how-foreign-aid-benefits-the-american-people-and-bolsters-national-security",
+    "publishedAt": "2025-06-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-20T01:44:41.253Z",
+    "rawDescription": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "contentSnippet": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters 国家安全",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_axbi8n",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "chineseTitle": "Leading 中国 Property Developer Reports Huge loss，in Sign o…",
+    "originalUrl": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
+    "publishedAt": "2025-01-27T17:32:00.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.630Z",
+    "rawDescription": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "contentSnippet": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "summaryZh": "基于标题/摘要生成：Troubles at Vanke raise questions about the continued spread of the property crisis and whether the 中国 state will step in",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_3zp5n7",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "chineseTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies…",
+    "originalUrl": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
+    "publishedAt": "2025-01-27T17:12:00.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.631Z",
+    "rawDescription": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "contentSnippet": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "summaryZh": "基于标题/摘要生成：Some of the women were held alone for extended periods and spent eight months in tunnels，an Israeli medical official said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9b0wvn",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "American Public Opinion On Us China Policy",
+    "chineseTitle": "American Public Opinion On Us 中国 政策",
+    "originalUrl": "https://nationalsecurityaction.org/american-public-opinion-on-us-china-policy",
+    "publishedAt": "2024-07-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-20T01:44:41.252Z",
+    "rawDescription": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "contentSnippet": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：American Public Opinion On Us 中国 政策",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "china-policy",
+        "name": "China policy",
+        "type": "issue",
+        "matchedAlias": "China policy",
+        "confidence": "high",
+        "contextSnippet": "American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Op"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "China policy",
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1nutzs",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill",
+    "chineseTitle": "Meet the woman steering Biden's bipartisan winning streak…",
+    "originalUrl": "https://www.cnn.com/2022/12/11/politics/louisa-terrell-legislative-director/index.html",
+    "publishedAt": "2022-12-11T16:16:48.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.537Z",
+    "rawDescription": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "contentSnippet": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "summaryZh": "基于标题/摘要生成：The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midt"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill The Biden administration managed to rack up"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midte"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms. The Biden"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Democratic Party",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_at8qj6",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter",
+    "chineseTitle": "How Kyrsten Sinema's decision makes 民主党人' 2024 参议院 map ti…",
+    "originalUrl": "https://www.cnn.com/2022/12/10/politics/kyrsten-sinema-independent-democrats/index.html",
+    "publishedAt": "2022-12-10T17:24:17.000Z",
+    "fetchedAt": "2026-12-20T01:44:38.536Z",
+    "rawDescription": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "contentSnippet": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "summaryZh": "基于标题/摘要生成：Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political wo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  }
+]
