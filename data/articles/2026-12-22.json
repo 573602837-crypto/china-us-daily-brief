@@ -1,0 +1,1747 @@
+[
+  {
+    "id": "art_bztt8z",
+    "sourceName": "Truth Social",
+    "sourceDomain": "komonews.com",
+    "providerName": "SourceCoverageProvider",
+    "originalTitle": "Trump says DNI submitted election fraud , foreign election interference report",
+    "chineseTitle": "Trump says DNI submitted 选举 fraud，foreign 选举 interference…",
+    "originalUrl": "https://komonews.com/news/nation-world/trump-says-dni-submitted-election-fraud-foreign-election-interference-report-jay-clayton-midterms-dhs-ice-markwayne-mullin-rrt",
+    "publishedAt": "2026-12-22T03:47:59.185Z",
+    "fetchedAt": "2026-12-22T03:47:59.188Z",
+    "rawDescription": "",
+    "contentSnippet": "Trump says DNI submitted election fraud , foreign election interference report",
+    "summaryZh": "基于标题/摘要生成：Trump says DNI submitted 选举 fraud，foreign 选举 interference report",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump says DNI submitted election fraud , foreign election interference report Trump says DNI"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump says DNI submitted election fraud , foreign election interference report Trump says DNI s"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "SourceCoverageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "\"Truth Social\" (Trump OR China OR Taiwan OR tariffs OR trade OR national security)"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_keoyh6",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "A mystery bird flew onto the campus at URI. Thousands of photos later, he remains unidentified.",
+    "chineseTitle": "A mystery bird flew onto the campus at URI. Thousands of…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/21/metro/ri-mystery-bird-uri/",
+    "publishedAt": "2026-12-22T03:36:11.387Z",
+    "fetchedAt": "2026-12-22T03:43:53.183Z",
+    "rawDescription": "公开 sitemap 条目：A mystery bird flew onto the campus at URI. Thousands of photos later, he remains unidentified.",
+    "contentSnippet": "公开 sitemap 条目：A mystery bird flew onto the campus at URI. Thousands of photos later, he remains unidentified.",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：A mystery bird flew onto the campus at URI. Thousands of photos later，he remains unidentified",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_c23t5j",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Is AI affecting the job market? More evidence points to yes.",
+    "chineseTitle": "Is AI affecting the job market? More evidence points to y…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/21/business/is-ai-affecting-job-market-more-evidence-points-yes/",
+    "publishedAt": "2026-12-22T03:31:23.661Z",
+    "fetchedAt": "2026-12-22T03:43:53.184Z",
+    "rawDescription": "公开 sitemap 条目：Is AI affecting the job market? More evidence points to yes.",
+    "contentSnippet": "公开 sitemap 条目：Is AI affecting the job market? More evidence points to yes.",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Is AI affecting the job market? More evidence points to yes",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_pdnjd5",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
+    "chineseTitle": "ASRA NOMANI：New Anthropic 'constitution' wants Claude AI…",
+    "originalUrl": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
+    "publishedAt": "2026-12-22T02:48:56.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.994Z",
+    "rawDescription": "Anthropic's San Francisco-based AI giant revised Claude's constitution to seek dignity, love and meaning, igniting backlash over machine sentience.",
+    "contentSnippet": "Anthropic's San Francisco-based AI giant revised Claude's constitution to seek dignity, love and meaning, igniting backlash over machine sentience.",
+    "summaryZh": "基于标题/摘要生成：Anthropic's San Francisco-based AI giant revised Claude's constitution to seek dignity，love and meaning，igniting backlash over machine sentience",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_izfjba",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Former Trump aide tests if online popularity can support a presidential bid",
+    "chineseTitle": "Former Trump aide tests if online popularity can support…",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/21/john-mcentee-is-having-moment-perhaps-more-gop-politics/",
+    "publishedAt": "2026-12-22T02:19:47.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.133Z",
+    "rawDescription": "John McEntee’s following, especially among young conservative men, displays the internet’s power — and pitfalls.",
+    "contentSnippet": "John McEntee’s following, especially among young conservative men, displays the internet’s power — and pitfalls.",
+    "summaryZh": "基于标题/摘要生成：John McEntee’s following，especially among young conservative men，displays the internet’s power — and pitfalls",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Former Trump aide tests if online popularity can support a presidential bid Katherine Doyle, Natalie A"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Former Trump aide tests if online popularity can support a presidential bid Katherine Doyle, Natalie A"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_xus9gq",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+    "chineseTitle": "Assassinated scientist led Iran's chemical weapons effort…",
+    "originalUrl": "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons",
+    "publishedAt": "2026-12-22T01:58:13.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.864Z",
+    "rawDescription": "The Iranian scientist who was assassinated in a Tehran suburb on Sunday was leading Iran's chemical weapons project, according to three sources with direct knowledge of the matter. Why it matters: No country or organization claimed responsibility for the car bomb assassination of Reza Shahrabi Farahani, but Iranian commentators have fingered Israel as the key suspect. If Israel is indeed behind the assassination, it could point to a shift from the overt military strikes of the last two years to covert methods the Israelis used in the past to prevent Iran from developing weapons of mass destruction. The Israeli government declined to comment. Catch up quick: Israel has claimed in recent months that Iran has stepped up its efforts to produce chemical weapons. Roman Gofman, the director of I…",
+    "contentSnippet": "The Iranian scientist who was assassinated in a Tehran suburb on Sunday was leading Iran's chemical weapons project, according to three sources with direct knowledge of the matter. Why it matters: No country or organization claimed responsibility for the car bomb assassination of Reza Shahrabi Farahani, but Iranian commentators have fingered Israel as the key suspect. If Israel is indeed behind the assassination, it could point to a shift from the overt military strikes of the last two years to covert methods the Israelis used in the past to prevent Iran from developing weapons of mass destruction. The Israeli government declined to comment. Catch up quick: Israel has claimed in recent months that Iran has stepped up its efforts to produce chemical weapons. Roman Gofman, the director of I…",
+    "summaryZh": "基于标题/摘要生成：The Iranian scientist who was assassinated in a Tehran suburb on Sunday was leading Iran's chemical weapons project，according to three sources with d…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_88ecsl",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+    "chineseTitle": "Kentucky Democrat who campaigned on public safety lands b…",
+    "originalUrl": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+    "publishedAt": "2026-12-22T01:48:54.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.995Z",
+    "rawDescription": "Kentucky Democrat Kenya Wade says she was unaware of her October court date before her arrest on a traffic warrant in Louisville, weeks before taking office.",
+    "contentSnippet": "Kentucky Democrat Kenya Wade says she was unaware of her October court date before her arrest on a traffic warrant in Louisville, weeks before taking office.",
+    "summaryZh": "基于标题/摘要生成：Kentucky Democrat Kenya Wade says she was unaware of her October court date before her arrest on a traffic warrant in Louisville，weeks before taking…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_g1l2cr",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+    "chineseTitle": "President Trump Watched John McEntee’s Speech At Turning…",
+    "originalUrl": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+    "publishedAt": "2026-12-22T01:26:43.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.020Z",
+    "rawDescription": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
+    "contentSnippet": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
+    "summaryZh": "基于标题/摘要生成：In his remarks，the former presidential aide said the war in Iran was a “big，fat mistake.” Later，he and Mr. Trump discussed Vice President JD Vance an…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures",
+      "china_tech_policy"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "JD·万斯",
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him. Emily Davies In his r"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "he war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio. In his remarks, the former presidential aide said the"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio. In his remarks, the former presidential aide said the"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "istake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio. In his remarks, the former presidential aide said the war in Iran was a “big, fat mistak"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": ".” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio. In his remarks, the former presidential aide said the war in Iran was a “big, fat mistak"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "President Trump Watched John McEntee's Speech At Turning Point. Then He Called Him. Emily Davies In his r"
+      },
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "he war in Iran was a \"big, fat mistake.\" Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio. In his remarks, the former presidential aide said the"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "istake.\" Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio. In his remarks, the former presidential aide said the war in Iran was a \"big, fat mistak"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "JD Vance",
+      "Marco Rubio",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9hkn9q",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
+    "chineseTitle": "Scoop：Trump \"attaboy\" call for former aide Johnny McEntee…",
+    "originalUrl": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz",
+    "publishedAt": "2026-12-22T00:53:15.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.867Z",
+    "rawDescription": "President Trump had a \"friendly call\" Sunday with his former aide Johnny McEntee , after a speech that stoked online fervor for a 2028 presidential bid by McEntee, who has built a vocal following among hard-right young men. Why it matters: Turning Point USA's convention in Phoenix this weekend, AmericaFest, was supposed to be a homecoming coronation for Vice President Vance. Instead, Vance was jeered, and the annual gathering for young conservatives turned into an unlikely launching pad for McEntee. McEntee, who has built a huge TikTok following since Trump's first term, gave a 15-minute speech onstage on Friday. He was mobbed as he moved around the convention hall, with massive X speculation about his every meal and conversation. The intrigue: The president spoke warmly with McEntee, a T…",
+    "contentSnippet": "President Trump had a \"friendly call\" Sunday with his former aide Johnny McEntee , after a speech that stoked online fervor for a 2028 presidential bid by McEntee, who has built a vocal following among hard-right young men. Why it matters: Turning Point USA's convention in Phoenix this weekend, AmericaFest, was supposed to be a homecoming coronation for Vice President Vance. Instead, Vance was jeered, and the annual gathering for young conservatives turned into an unlikely launching pad for McEntee. McEntee, who has built a huge TikTok following since Trump's first term, gave a 15-minute speech onstage on Friday. He was mobbed as he moved around the convention hall, with massive X speculation about his every meal and conversation. The intrigue: The president spoke warmly with McEntee, a T…",
+    "summaryZh": "基于标题/摘要生成：President Trump had a \"friendly call\" Sunday with his former aide Johnny McEntee，after a speech that stoked online fervor for a 2028 presidential bid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "JD·万斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz Marc Caputo President Trump"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "this weekend, AmericaFest, was supposed to be a homecoming coronation for Vice President Vance. Instead, Vance was jeered, and the annual gathering for young conservatives turned into"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz Marc Caputo President Trump"
+      },
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "Vance",
+        "confidence": "medium",
+        "contextSnippet": "this weekend, AmericaFest, was supposed to be a homecoming coronation for Vice President Vance. Instead, Vance was jeered, and the annual gathering for young conservatives turned into"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "JD Vance",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_n6x1t3",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "US revokes the visas of 9 individuals over alleged Chinese influence",
+    "chineseTitle": "US revokes the visas of 9 individuals over alleged 中国 inf…",
+    "originalUrl": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
+    "publishedAt": "2026-12-22T00:16:02.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.915Z",
+    "rawDescription": "Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. In a Monday statement, Rubio said that the “the Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party...",
+    "contentSnippet": "Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. In a Monday statement, Rubio said that the “the Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party...",
+    "summaryZh": "基于标题/摘要生成：Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbean and Central America over al…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "l America over alleged Chinese influence. In a Monday statement, Rubio said that the “the Trump Administration has taken steps to impose visa restrictions on individuals acting on behal"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "s the visas of 9 individuals over alleged Chinese influence Tara Suter Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbea"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "visas of 9 individuals over alleged Chinese influence Tara Suter Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbea"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "l America over alleged Chinese influence. In a Monday statement, Rubio said that the \"the Trump Administration has taken steps to impose visa restrictions on individuals acting on behal"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "s the visas of 9 individuals over alleged Chinese influence Tara Suter Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbea"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "l America over alleged Chinese influence. In a Monday statement, Rubio said that the \"the Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chines"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Marco Rubio",
+      "Trump team",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_hegvem",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+    "chineseTitle": "Trump’s Year-End Foreign 政策：Iran Stalemate，Unhappy Allies…",
+    "originalUrl": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+    "publishedAt": "2026-12-21T23:38:06.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.019Z",
+    "rawDescription": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
+    "contentSnippet": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
+    "summaryZh": "基于标题/摘要生成：In Iran，Ukraine and now 中国，President Trump saw 2026 as the year of flexing American power. As he blew past warning signs，his efforts often backfired",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy",
+      "other_related",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs David E. Sange"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump's Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs David E. Sange"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_yy8ett",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Congress moves to curb Trump’s power on China chip exports",
+    "chineseTitle": "美国国会 moves to curb Trump’s power on 中国 芯片 exports",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
+    "publishedAt": "2026-12-21T22:53:33.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.133Z",
+    "rawDescription": "The legislation seeks to restrict China’s access to advanced chips following fallout from the Nvidia scandal.",
+    "contentSnippet": "The legislation seeks to restrict China’s access to advanced chips following fallout from the Nvidia scandal.",
+    "summaryZh": "基于标题/摘要生成：The legislation seeks to restrict 中国’s access to advanced 芯片 following fallout from the Nvidia scandal",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "congress_china",
+      "us_china_relations",
+      "us_domestic"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Congress moves to curb Trump’s power on China chip exports Cate Cadell, Mica Soellner The legislation seeks to restric"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Congress moves to curb Trump's power on China chip exports Cate Cadell, Mica Soellner The legislation seeks to restric"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Congress moves to curb Trump's power on China chip exports Cate Cadell, Mica Soellner The legislat"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Congress",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1989ya",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Ukraine Takes Down Putin’s Bridge",
+    "chineseTitle": "Ukraine Takes Down Putin’s Bridge",
+    "originalUrl": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+    "publishedAt": "2026-12-21T21:23:10.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.043Z",
+    "rawDescription": "It was the second strike on the bridge linking Crimea to Russia in a month.",
+    "contentSnippet": "It was the second strike on the bridge linking Crimea to Russia in a month.",
+    "summaryZh": "基于标题/摘要生成：It was the second strike on the bridge linking Crimea to Russia in a month",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_2s10uw",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Vance held closed-door meeting with young GOPers after being jeered onstage",
+    "chineseTitle": "Vance held closed-door meeting with young GOPers after be…",
+    "originalUrl": "https://www.politico.com/news/2026/12/21/vance-private-meeting-young-gop-activists-01223270",
+    "publishedAt": "2026-12-21T21:07:07.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.957Z",
+    "rawDescription": "It’s part of the vice president’s effort to rebuild the GOP coalition as he weighs a presidential run.",
+    "contentSnippet": "It’s part of the vice president’s effort to rebuild the GOP coalition as he weighs a presidential run.",
+    "summaryZh": "基于标题/摘要生成：It’s part of the vice president’s effort to rebuild the GOP coalition as he weighs a presidential run",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "JD·万斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "Vance held closed-door meeting with young GOPers after being jeered onstage By Lauren Fedor, Me"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "Vance",
+        "confidence": "medium",
+        "contextSnippet": "Vance held closed-door meeting with young GOPers after being jeered onstage By Lauren Fedor, Me"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "GOP",
+        "confidence": "high",
+        "contextSnippet": "edith Lee Hill and Megan Messerly It's part of the vice president's effort to rebuild the GOP coalition as he weighs a presidential run. It's part of the vice president's effort to re"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "JD Vance",
+      "Republican Party",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "\"JD Vance\""
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ot8dwl",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meeks accuses Trump admin of plotting ‘illegal and unnecessary’ military operation in Cuba",
+    "chineseTitle": "Meeks accuses Trump admin of plotting ‘illegal and unnece…",
+    "originalUrl": "https://thehill.com/homenews/house/6295505-meeks-accuses-trump-cuba-plot/",
+    "publishedAt": "2026-12-21T20:45:56.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.917Z",
+    "rawDescription": "Rep. Gregory Meeks (D-N.Y.), incoming chair of the House Foreign Affairs Committee, accused the Trump administration officials of plotting a U.S. military operation in Cuba, calling it “illegal and unnecessary.” “Even as [President] Trump, [Secretary of State Marco] Rubio and [Defense Secretary Pete] Hegseth’s failed war of choice in the Middle East continues to weigh...",
+    "contentSnippet": "Rep. Gregory Meeks (D-N.Y.), incoming chair of the House Foreign Affairs Committee, accused the Trump administration officials of plotting a U.S. military operation in Cuba, calling it “illegal and unnecessary.” “Even as [President] Trump, [Secretary of State Marco] Rubio and [Defense Secretary Pete] Hegseth’s failed war of choice in the Middle East continues to weigh...",
+    "summaryZh": "基于标题/摘要生成：Rep. Gregory Meeks (D-N.Y.)，incoming chair of the 众议院 Foreign Affairs Committee，accused the Trump administration officials of plotting a U.S. militar…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "马尔科·鲁比奥",
+      "皮特·赫格塞思"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Meeks accuses Trump admin of plotting ‘illegal and unnecessary’ military operation in Cuba Mira Bhakta Rep. G"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "ling it “illegal and unnecessary.” “Even as [President] Trump, [Secretary of State Marco] Rubio and [Defense Secretary Pete] Hegseth’s failed war of choice in the Middle East continues"
+      },
+      {
+        "personId": "pete-hegseth",
+        "nameEn": "Pete Hegseth",
+        "nameZh": "皮特·赫格塞思",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Hegseth",
+        "confidence": "low",
+        "contextSnippet": "“Even as [President] Trump, [Secretary of State Marco] Rubio and [Defense Secretary Pete] Hegseth’s failed war of choice in the Middle East continues to weigh... Rep. Gregory Meeks (D-N.Y"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Meeks accuses Trump admin of plotting 'illegal and unnecessary' military operation in Cuba Mira Bhakta Rep. G"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "ling it \"illegal and unnecessary.\" \"Even as [President] Trump, [Secretary of State Marco] Rubio and [Defense Secretary Pete] Hegseth's failed war of choice in the Middle East continues"
+      },
+      {
+        "entityId": "pete-hegseth",
+        "name": "Pete Hegseth",
+        "type": "person",
+        "matchedAlias": "Hegseth",
+        "confidence": "medium",
+        "contextSnippet": "\"Even as [President] Trump, [Secretary of State Marco] Rubio and [Defense Secretary Pete] Hegseth's failed war of choice in the Middle East continues to weigh... Rep. Gregory Meeks (D-N.Y"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "regory Meeks (D-N.Y.), incoming chair of the House Foreign Affairs Committee, accused the Trump administration officials of plotting a U.S. military operation in Cuba, calling it \"illegal and unnecess"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Marco Rubio",
+      "Pete Hegseth",
+      "Trump team",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "the-hill-house https://thehill.com/homenews/house/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_x5np00",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Democrats rode a wave of frustration to power in 2026. Voters are still angry.",
+    "chineseTitle": "民主党人 rode a wave of frustration to power in 2026. Voters…",
+    "originalUrl": "https://www.politico.com/news/2026/12/21/poll-democrat-voters-emotions-01223081",
+    "publishedAt": "2026-12-21T20:07:00.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.958Z",
+    "rawDescription": "A majority of Democratic voters say they’re frustrated by the state of politics, new data from The POLITICO Poll shows. More than half say they feel angry.",
+    "contentSnippet": "A majority of Democratic voters say they’re frustrated by the state of politics, new data from The POLITICO Poll shows. More than half say they feel angry.",
+    "summaryZh": "基于标题/摘要生成：A majority of Democratic voters say they’re frustrated by the state of politics，new data from The POLITICO Poll shows. More than half say they feel a…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Democrats rode a wave of frustration to power in 2026. Voters are still angry. By Eli Okun and Jess"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_trq6b1",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Security Clearances Aren’t What They Used to Be",
+    "chineseTitle": "Security Clearances Aren’t What They Used to Be",
+    "originalUrl": "https://www.theatlantic.com/ideas/2026/12/nvidia-lutnick-huang-security-clearances/689895/",
+    "publishedAt": "2026-12-21T19:24:33.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.057Z",
+    "rawDescription": "The Nvidia scandal illustrates the Trump administration’s indifference to matters of secrecy.",
+    "contentSnippet": "The Nvidia scandal illustrates the Trump administration’s indifference to matters of secrecy.",
+    "summaryZh": "基于标题/摘要生成：The Nvidia scandal illustrates the Trump administration’s indifference to matters of secrecy",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "ity Clearances Aren’t What They Used to Be Tom Nichols The Nvidia scandal illustrates the Trump administration’s indifference to matters of secrecy. The Nvidia scandal illustrates the T"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "ity Clearances Aren't What They Used to Be Tom Nichols The Nvidia scandal illustrates the Trump administration's indifference to matters of secrecy. The Nvidia scandal illustrates the T"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "ity Clearances Aren't What They Used to Be Tom Nichols The Nvidia scandal illustrates the Trump administration's indifference to matters of secrecy. The Nvidia scandal illustrates the Trump administra"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Trump team",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_97j7jc",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "At the Funeral of Jacky Liang",
+    "chineseTitle": "At the Funeral of Jacky Liang",
+    "originalUrl": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-funeral-new-york/689892/",
+    "publishedAt": "2026-12-21T19:17:05.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.058Z",
+    "rawDescription": "New Yorkers are tired of feeling afraid.",
+    "contentSnippet": "New Yorkers are tired of feeling afraid.",
+    "summaryZh": "基于标题/摘要生成：New Yorkers are tired of feeling afraid",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_clin17",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Putin’s Imaginary Victories Are Blocking Peace in Ukraine",
+    "chineseTitle": "How Putin’s Imaginary Victories Are Blocking Peace in Ukr…",
+    "originalUrl": "https://foreignpolicy.com/2026/12/21/putin-russia-ukraine-war-imaginary-peace/",
+    "publishedAt": "2026-12-21T17:46:40.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.044Z",
+    "rawDescription": "Fake war maps and bluffing aim to shape Western perceptions and avoid negotiations.",
+    "contentSnippet": "Fake war maps and bluffing aim to shape Western perceptions and avoid negotiations.",
+    "summaryZh": "基于标题/摘要生成：Fake war maps and bluffing aim to shape Western perceptions and avoid negotiations",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_whe5pw",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "What Eisenkot Must Do",
+    "chineseTitle": "What Eisenkot Must Do",
+    "originalUrl": "https://www.foreignaffairs.com/israel/what-eisenkot-must-do",
+    "publishedAt": "2026-12-21T14:32:00.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.902Z",
+    "rawDescription": "Israel is poised to move past Netanyahu’s failed security strategy.",
+    "contentSnippet": "Israel is poised to move past Netanyahu’s failed security strategy.",
+    "summaryZh": "基于标题/摘要生成：Israel is poised to move past Netanyahu’s failed security strategy",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_2cvlsu",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Spy agency watchdog makes three ‘urgent concern’ referrals, including China election interference: https://justthenews.com/government/security/spy-agency-watchdog-makes-three-urgent-concern-referrals-including-china",
+    "chineseTitle": "Spy agency watchdog makes three ‘urgent concern’ referral…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02QnU5bnFJOTVqZGh6MW1nVWt0OTlYVHpkeGhfeWhERW1BMzFpWWNTeC1kb29YV2R5V1lyeHlmVkhyQU1XWDJzOXNGUW9yUFlxSkxicHJudi1jWjFWbWV5QlBybFVrci1UTHdtVmZoWGRDcGM?oc=5",
+    "publishedAt": "2026-12-21T10:35:33.000Z",
+    "fetchedAt": "2026-12-22T03:44:10.740Z",
+    "rawDescription": "Spy agency watchdog makes three ‘urgent concern’ referrals, including China election interference: https://justthenews.com/government/security/spy-agency-watchdog-makes-three-urgent-concern-referrals-including-china Truth Social",
+    "contentSnippet": "Spy agency watchdog makes three ‘urgent concern’ referrals, including China election interference: https://justthenews.com/government/security/spy-agency-watchdog-makes-three-urgent-concern-referrals-including-china Truth Social",
+    "summaryZh": "基于标题/摘要生成：Spy agency watchdog makes three ‘urgent concern’ referrals，including 中国 选举 interference：https：，，justthenews.com，government，security，spy-agency-watchd…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "us_domestic"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "ernment/security/spy-agency-watchdog-makes-three-urgent-concern-referrals-including-china Truth Social Spy agency watchdog makes three 'urgent concern' referrals, including China election inte"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_9wedc4",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "What If Europe Abandons Ukraine?",
+    "chineseTitle": "What If Europe Abandons Ukraine",
+    "originalUrl": "https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine",
+    "publishedAt": "2026-12-21T09:00:00.000Z",
+    "fetchedAt": "2026-12-22T03:43:49.904Z",
+    "rawDescription": "How Russia would exploit a divided continent.",
+    "contentSnippet": "How Russia would exploit a divided continent.",
+    "summaryZh": "基于标题/摘要生成：How Russia would exploit a divided continent",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_sen8om",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "- Truth Social",
+    "chineseTitle": "- Truth Social",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGU1YteUVqYzJ6M3lnOE1ZT1R3bGtzaURzUmtnRllDRFpaeDJ4QTJoMkdwMXFCbG9KSjNDd2JiLVJLbzJaSHQtcDFrcC05d05neGtJOWg1aGIyMHNHbVBjTlBnbV9zWlNWbDRmdk5zNnlFdHM?oc=5",
+    "publishedAt": "2026-12-19T18:31:50.000Z",
+    "fetchedAt": "2026-12-22T03:44:10.740Z",
+    "rawDescription": "Truth Social",
+    "contentSnippet": "Truth Social",
+    "summaryZh": "基于标题/摘要生成：Truth Social",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "- Truth Social Truth Social Truth Social"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ifk8xt",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Lighthizer – AFPI",
+    "chineseTitle": "The Honorable Robert Lighthizer – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2STBHMXNzZTE3d3A4RGVHQWtwemFOcVJVVUwxWDhHQjRZWU1mVkhtalFBNk1hclhTWGpENEd6ZkJDWC1Gc0xKNHNsUHRQWGE1ZHlDUVRPRm51NzlNcUJFWUxiUEI?oc=5",
+    "publishedAt": "2026-09-18T03:00:14.000Z",
+    "fetchedAt": "2026-12-22T03:44:10.391Z",
+    "rawDescription": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "罗伯特·莱特希泽"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      },
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lighthizer",
+        "confidence": "low",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "robert-lighthizer",
+        "name": "Robert Lighthizer",
+        "type": "person",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert"
+      },
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert Lighth"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "Robert Lighthizer",
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "\"Robert Lighthizer\"",
+      "\"Robert Lighthizer\" China",
+      "\"Robert Lighthizer\" Taiwan"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qjysbz",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Wilkie – AFPI",
+    "chineseTitle": "The Honorable Robert Wilkie – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JTEdpWVl0SlJlaDQwUHZCLUktSV90TmhMODlqNjFYdzFqOE5YcWM5bTdmM283R25nd180U0ZVUk8zZUY3emEyd2hYcDRJbkFTcVVXcHdmSXR0dkh6bUJsMWRyWlUzX3NTOTd2NEYxNVZYdw?oc=5",
+    "publishedAt": "2026-09-18T01:04:47.000Z",
+    "fetchedAt": "2026-12-22T03:44:10.390Z",
+    "rawDescription": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Wilkie – AFPI The Honorable Robert Wilkie – AFPI americafirstpolicy.com The Honorable Robert Wilkie – A"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4kwty9",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "How Foreign Aid Benefits The American People And Bolsters National Security",
+    "chineseTitle": "How Foreign Aid Benefits The American People And Bolsters…",
+    "originalUrl": "https://nationalsecurityaction.org/how-foreign-aid-benefits-the-american-people-and-bolsters-national-security",
+    "publishedAt": "2025-06-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T03:43:53.148Z",
+    "rawDescription": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "contentSnippet": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters 国家安全",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_axbi8n",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "chineseTitle": "Leading 中国 Property Developer Reports Huge loss，in Sign o…",
+    "originalUrl": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
+    "publishedAt": "2025-01-27T17:32:00.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.112Z",
+    "rawDescription": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "contentSnippet": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "summaryZh": "基于标题/摘要生成：Troubles at Vanke raise questions about the continued spread of the property crisis and whether the 中国 state will step in",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_3zp5n7",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "chineseTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies…",
+    "originalUrl": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
+    "publishedAt": "2025-01-27T17:12:00.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.113Z",
+    "rawDescription": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "contentSnippet": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "summaryZh": "基于标题/摘要生成：Some of the women were held alone for extended periods and spent eight months in tunnels，an Israeli medical official said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9b0wvn",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "American Public Opinion On Us China Policy",
+    "chineseTitle": "American Public Opinion On Us 中国 政策",
+    "originalUrl": "https://nationalsecurityaction.org/american-public-opinion-on-us-china-policy",
+    "publishedAt": "2024-07-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T03:43:53.148Z",
+    "rawDescription": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "contentSnippet": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：American Public Opinion On Us 中国 政策",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "china-policy",
+        "name": "China policy",
+        "type": "issue",
+        "matchedAlias": "China policy",
+        "confidence": "high",
+        "contextSnippet": "American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Op"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "China policy",
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1nutzs",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill",
+    "chineseTitle": "Meet the woman steering Biden's bipartisan winning streak…",
+    "originalUrl": "https://www.cnn.com/2022/12/11/politics/louisa-terrell-legislative-director/index.html",
+    "publishedAt": "2022-12-11T16:16:48.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.010Z",
+    "rawDescription": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "contentSnippet": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "summaryZh": "基于标题/摘要生成：The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midt"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill The Biden administration managed to rack up"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midte"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms. The Biden"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Democratic Party",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_at8qj6",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter",
+    "chineseTitle": "How Kyrsten Sinema's decision makes 民主党人' 2024 参议院 map ti…",
+    "originalUrl": "https://www.cnn.com/2022/12/10/politics/kyrsten-sinema-independent-democrats/index.html",
+    "publishedAt": "2022-12-10T17:24:17.000Z",
+    "fetchedAt": "2026-12-22T03:43:50.008Z",
+    "rawDescription": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "contentSnippet": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "summaryZh": "基于标题/摘要生成：Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political wo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  }
+]
