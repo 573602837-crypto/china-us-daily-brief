@@ -1,0 +1,2103 @@
+[
+  {
+    "id": "art_egc6kq",
+    "sourceName": "Fox News",
+    "sourceDomain": "radio.foxnews.com",
+    "providerName": "SourceCoverageProvider",
+    "originalTitle": "It Is Actually Scary : Tristan Harris Warns AI Control Could Slip Away in Months",
+    "chineseTitle": "It Is Actually Scary：Tristan Harris Warns AI Control Coul…",
+    "originalUrl": "https://radio.foxnews.com/2026/12/27/it-is-actually-scary-tristan-harris-warns-ai-control-could-slip-away-in-months/",
+    "publishedAt": "2026-12-29T04:36:49.320Z",
+    "fetchedAt": "2026-12-29T04:40:00.773Z",
+    "rawDescription": "",
+    "contentSnippet": "It Is Actually Scary : Tristan Harris Warns AI Control Could Slip Away in Months",
+    "summaryZh": "基于标题/摘要生成：It Is Actually Scary：Tristan Harris Warns AI Control Could Slip Away in Months",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "卡玛拉·哈里斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "kamala-harris",
+        "nameEn": "Kamala Harris",
+        "nameZh": "卡玛拉·哈里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Harris",
+        "confidence": "low",
+        "contextSnippet": "It Is Actually Scary : Tristan Harris Warns AI Control Could Slip Away in Months It Is Actually Scary : Tristan Harris Warns"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "kamala-harris",
+        "name": "Kamala Harris",
+        "type": "person",
+        "matchedAlias": "Harris",
+        "confidence": "medium",
+        "contextSnippet": "It Is Actually Scary : Tristan Harris Warns AI Control Could Slip Away in Months It Is Actually Scary : Tristan Harris Warns AI"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Kamala Harris",
+      "Fox News"
+    ],
+    "providersSeen": [
+      "SourceCoverageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "domain:foxnews.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_6qo7nl",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Greene says Trump has &#039;blown it&#039; for future of GOP, calls him &#039;complete narcissist&#039;",
+    "chineseTitle": "Greene says Trump has &#039;blown it&#039; for future of…",
+    "originalUrl": "https://thehill.com/homenews/administration/6305256-marjorie-taylor-greene-donald-trump-cuba-2028/",
+    "publishedAt": "2026-12-29T04:17:27.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.811Z",
+    "rawDescription": "Former Rep. Marjorie Taylor Greene (R-Ga.) on Monday slammed President Trump for the recent U.S. strikes against Cuba. In an interview with CNN’s Kaitlan Collins on “The Source,” Greene said that Americans “voted no more foreign wars in 2024” and “voted no more wars in 2026.” “I don't think a Republican can win in 2028....",
+    "contentSnippet": "Former Rep. Marjorie Taylor Greene (R-Ga.) on Monday slammed President Trump for the recent U.S. strikes against Cuba. In an interview with CNN’s Kaitlan Collins on “The Source,” Greene said that Americans “voted no more foreign wars in 2024” and “voted no more wars in 2026.” “I don't think a Republican can win in 2028....",
+    "summaryZh": "基于标题/摘要生成：Former Rep. Marjorie Taylor Greene (R-Ga.) on Monday slammed President Trump for the recent U.S. strikes against Cuba. In an interview with CNN’s Kai…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Greene says Trump has &#039;blown it&#039; for future of GOP, calls him &#039;complete narcissist&#039; Tar"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Greene says Trump has &#039;blown it&#039; for future of GOP, calls him &#039;complete narcissist&#039; Tar"
+      },
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "GOP",
+        "confidence": "high",
+        "contextSnippet": "Greene says Trump has &#039;blown it&#039; for future of GOP, calls him &#039;complete narcissist&#039; Tara Suter Former Rep. Marjorie Taylor Greene"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Republican Party",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_5xg5kp",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Rain, high winds move out of the region Tuesday, while Wednesday could bring snow flurries",
+    "chineseTitle": "Rain，high winds move out of the region Tuesday，while Wedn…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/28/metro/new-england-forecast-flurries-on-wednesday/",
+    "publishedAt": "2026-12-29T03:50:54.211Z",
+    "fetchedAt": "2026-12-29T04:35:37.760Z",
+    "rawDescription": "公开 sitemap 条目：Rain, high winds move out of the region Tuesday, while Wednesday could bring snow flurries",
+    "contentSnippet": "公开 sitemap 条目：Rain, high winds move out of the region Tuesday, while Wednesday could bring snow flurries",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Rain，high winds move out of the region Tuesday，while Wednesday could bring snow flurries",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ec686",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Coons calls on Rubio to publicly testify before Senate Foreign Relations Committee",
+    "chineseTitle": "Coons calls on Rubio to publicly testify before 参议院 Forei…",
+    "originalUrl": "https://thehill.com/homenews/senate/6305235-chris-coons-marco-rubio-publicly-testify/",
+    "publishedAt": "2026-12-29T03:14:39.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.813Z",
+    "rawDescription": "Sen. Chris Coons (D-Del.) on Monday pressed Secretary of State Marco Rubio to testify before the Senate Foreign Relations Committee late next month following U.S. strikes against Cuba. In a Monday letter addressed to Rubio, Coons said he was writing “to request your testimony before the Senate Committee on Foreign Relations on Wednesday, January 27,...",
+    "contentSnippet": "Sen. Chris Coons (D-Del.) on Monday pressed Secretary of State Marco Rubio to testify before the Senate Foreign Relations Committee late next month following U.S. strikes against Cuba. In a Monday letter addressed to Rubio, Coons said he was writing “to request your testimony before the Senate Committee on Foreign Relations on Wednesday, January 27,...",
+    "summaryZh": "基于标题/摘要生成：Sen. Chris Coons (D-Del.) on Monday pressed Secretary of State Marco Rubio to testify before the 参议院 Foreign Relations Committee late next month foll…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "congress_china",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "tions Committee Tara Suter Sen. Chris Coons (D-Del.) on Monday pressed Secretary of State Marco Rubio to testify before the Senate Foreign Relations Committee late next month following U.S. s"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "Coons calls on Rubio to publicly testify before Senate Foreign Relations Committee Tara Suter Sen. Chris Coons"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "tions Committee Tara Suter Sen. Chris Coons (D-Del.) on Monday pressed Secretary of State Marco Rubio to testify before the Senate Foreign Relations Committee late next month following U.S. s"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "Coons calls on Rubio to publicly testify before Senate Foreign Relations Committee Tara Suter Sen. Chris Coons (D-Del.) on Monday pressed Secret"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "Coons calls on Rubio to publicly testify before Senate Foreign Relations Committee 公开 sitemap 条目：Coons calls o"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Marco Rubio",
+      "Congress",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "the-hill-senate https://thehill.com/homenews/senate/feed/",
+      "the-hill https://thehill.com/robots.txt",
+      "the-hill-technology https://thehill.com/robots.txt",
+      "the-hill-house https://thehill.com/robots.txt",
+      "the-hill-senate https://thehill.com/robots.txt",
+      "\"Marco Rubio\"",
+      "site:thehill.com Senate China OR Trump OR Congress"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_5ofoys",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+    "chineseTitle": "Tactical Necessity or Strategic Ploy，Cuba Strike Serves T…",
+    "originalUrl": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+    "publishedAt": "2026-12-29T03:01:02.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.935Z",
+    "rawDescription": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
+    "contentSnippet": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
+    "summaryZh": "基于标题/摘要生成：The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine：“The bottom line is，they will do as we s…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision David E. Sanger The bombing of drone and missile stores in Havana re"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump's Hemispheric Vision David E. Sanger The bombing of drone and missile stores in Havana re"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_vzipts",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Voters said they want Beacon Hill subject to public records law. Now lawmakers have their own idea.",
+    "chineseTitle": "Voters said they want Beacon Hill subject to public recor…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/28/metro/lawmakers-public-records-bill-massachusetts/",
+    "publishedAt": "2026-12-29T01:56:23.941Z",
+    "fetchedAt": "2026-12-29T04:35:37.764Z",
+    "rawDescription": "公开 sitemap 条目：Voters said they want Beacon Hill subject to public records law. Now lawmakers have their own idea.",
+    "contentSnippet": "公开 sitemap 条目：Voters said they want Beacon Hill subject to public records law. Now lawmakers have their own idea.",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Voters said they want Beacon Hill subject to public records law. Now lawmakers have their own idea",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider",
+      "PublicPageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt",
+      "boston-globe https://www.bostonglobe.com/metro/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_rzj1yb",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+    "chineseTitle": "Potential 2028 民主党人 seize on Trump’s Cuba strikes",
+    "originalUrl": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+    "publishedAt": "2026-12-29T01:30:00.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.862Z",
+    "rawDescription": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
+    "contentSnippet": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
+    "summaryZh": "基于标题/摘要生成：With the first Democratic presidential campaign launches potentially just weeks away，Trump’s strikes give possible candidates an opening to stake out…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Potential 2028 Democrats seize on Trump’s Cuba strikes By Erin Doherty and Aaron Pellish With the first Democratic presidential c"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Potential 2028 Democrats seize on Trump's Cuba strikes By Erin Doherty and Aaron Pellish With the first Democratic presidential c"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Potential 2028 Democrats seize on Trump's Cuba strikes By Erin Doherty and Aaron Pellish With the first Democratic"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Democratic Party",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "site:politico.com China OR Taiwan OR Trump OR Congress",
+      "site:politico.com Congress China OR Taiwan OR Trump",
+      "\"Democratic Party\" Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_5fg17",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+    "chineseTitle": "In Striking Cuba，Trump Defies Post-Midterm Politics",
+    "originalUrl": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
+    "publishedAt": "2026-12-29T00:15:50.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.936Z",
+    "rawDescription": "The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.",
+    "contentSnippet": "The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.",
+    "summaryZh": "基于标题/摘要生成：The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "In Striking Cuba, Trump Defies Post-Midterm Politics Maggie Haberman The president has made clear that he will ig"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "In Striking Cuba, Trump Defies Post-Midterm Politics Maggie Haberman The president has made clear that he will ig"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_rp6f0w",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "‘A very large wager’: Rubio places a political bet on Cuba",
+    "chineseTitle": "‘A very large wager’：Rubio places a political bet on Cuba",
+    "originalUrl": "https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963",
+    "publishedAt": "2026-12-29T00:02:40.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.863Z",
+    "rawDescription": "His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started to take focus.",
+    "contentSnippet": "His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started to take focus.",
+    "summaryZh": "基于标题/摘要生成：His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started t…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "马尔科·鲁比奥",
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "‘A very large wager’: Rubio places a political bet on Cuba By Meredith Lee Hill, Lauren Fedor and Ali Bianco His alli"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "s Rubio Contacted Some in Congress, State Department Says WSJ Commentary: By bombing Cuba, Trump just torpedoed Rubio's presidential hopes Los Angeles Times Trump, Rubio Say Goal Of Cub"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "political bet on Cuba ‘A very large wager’: Rubio places a political bet on Cuba Politico Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes The New York Times Rubio Contacted Som"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "'A very large wager': Rubio places a political bet on Cuba By Meredith Lee Hill, Lauren Fedor and Ali Bianco His alli"
+      },
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Rubio Contacted Some in Congress, State Department Says WSJ Commentary: By bombing Cuba, Trump just torpedoed Rubio's presidential hopes Los Angeles Times Trump, Rubio Say Goal Of Cuba"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "political bet on Cuba 'A very large wager': Rubio places a political bet on Cuba Politico Marco Rubio's Goal of Remaking Cuba Is Tested by U.S. Strikes The New York Times Rubio Contacted Some"
+      },
+      {
+        "entityId": "state-department",
+        "name": "State Department",
+        "type": "organization",
+        "matchedAlias": "State Department",
+        "confidence": "high",
+        "contextSnippet": "aking Cuba Is Tested by U.S. Strikes The New York Times Rubio Contacted Some in Congress, State Department Says WSJ Commentary: By bombing Cuba, Trump just torpedoed Rubio's presidential hopes Los"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "oal of Remaking Cuba Is Tested by U.S. Strikes The New York Times Rubio Contacted Some in Congress, State Department Says WSJ Commentary: By bombing Cuba, Trump just torpedoed Rubio's pres"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "State Department",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Marco Rubio",
+      "Politico",
+      "Donald Trump",
+      "State Department",
+      "Congress"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "\"Marco Rubio\""
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_6svjd9",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Inside Democrats' game plan to fight Trump on Cuba",
+    "chineseTitle": "Inside 民主党人' game plan to fight Trump on Cuba",
+    "originalUrl": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
+    "publishedAt": "2026-12-28T23:46:23.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.752Z",
+    "rawDescription": "House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues Monday evening they must \"use every single tool available\" to respond to the Trump administration's strikes on Cuba , according to half a dozen House Democrats. Why it matters: Democrats retake control of both chambers of Congress on Jan. 3. They plan to use their power to try to stymie President Trump's latest foreign intervention. Incoming House committee chairs said on the members-only call they are eyeing an array of Cuba-related actions next week in coordination with the Senate, sources told Axios. Those could include votes on measures ordering an end to hostilities and cutting off funding for Department of Defense operations in the region. Jeffries described this as an \"all hands on deck\" effort, sources said. What we'…",
+    "contentSnippet": "House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues Monday evening they must \"use every single tool available\" to respond to the Trump administration's strikes on Cuba , according to half a dozen House Democrats. Why it matters: Democrats retake control of both chambers of Congress on Jan. 3. They plan to use their power to try to stymie President Trump's latest foreign intervention. Incoming House committee chairs said on the members-only call they are eyeing an array of Cuba-related actions next week in coordination with the Senate, sources told Axios. Those could include votes on measures ordering an end to hostilities and cutting off funding for Department of Defense operations in the region. Jeffries described this as an \"all hands on deck\" effort, sources said. What we'…",
+    "summaryZh": "基于标题/摘要生成：众议院 Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues Monday evening they must \"use every single tool available\" to respond to the Trump adm…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "哈基姆·杰弗里斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Inside Democrats' game plan to fight Trump on Cuba Andrew Solender House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues"
+      },
+      {
+        "personId": "hakeem-jeffries",
+        "nameEn": "Hakeem Jeffries",
+        "nameZh": "哈基姆·杰弗里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Hakeem Jeffries",
+        "confidence": "high",
+        "contextSnippet": "nside Democrats' game plan to fight Trump on Cuba Andrew Solender House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues Monday evening they must \"use every single tool available\" to re"
+      },
+      {
+        "personId": "hakeem-jeffries",
+        "nameEn": "Hakeem Jeffries",
+        "nameZh": "哈基姆·杰弗里斯",
+        "team": "民主党重点人物",
+        "matchedAlias": "Jeffries",
+        "confidence": "low",
+        "contextSnippet": "emocrats' game plan to fight Trump on Cuba Andrew Solender House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues Monday evening they must \"use every single tool available\" to re"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Inside Democrats' game plan to fight Trump on Cuba Andrew Solender House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues"
+      },
+      {
+        "entityId": "hakeem-jeffries",
+        "name": "Hakeem Jeffries",
+        "type": "person",
+        "matchedAlias": "Hakeem Jeffries",
+        "confidence": "high",
+        "contextSnippet": "nside Democrats' game plan to fight Trump on Cuba Andrew Solender House Speaker-Designate Hakeem Jeffries (D-N.Y.) told colleagues Monday evening they must \"use every single tool available\" to re"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "d colleagues Monday evening they must \"use every single tool available\" to respond to the Trump administration's strikes on Cuba , according to half a dozen House Democrats. Why it matters: Democrats"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Inside Democrats' game plan to fight Trump on Cuba Andrew Solender House Speaker-Designate Hakeem Jeffries"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "alf a dozen House Democrats. Why it matters: Democrats retake control of both chambers of Congress on Jan. 3. They plan to use their power to try to stymie President Trump's latest foreign"
+      },
+      {
+        "entityId": "hakeem-jeffries",
+        "name": "Hakeem Jeffries",
+        "type": "person",
+        "matchedAlias": "Jeffries",
+        "confidence": "medium",
+        "contextSnippet": "Cuba Democrats Trump War Powers Congress Jeffries 公开 sitemap 条目：Cuba Democrats Trump War Powers Congress Jeffries 公开 sitemap 条目：Cuba Democr"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team",
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Hakeem Jeffries",
+      "Trump team",
+      "Democratic Party",
+      "Congress",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml",
+      "\"Hakeem Jeffries\"",
+      "\"Hakeem Jeffries\" Trump"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ywwqd",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Remember the Maine",
+    "chineseTitle": "Remember the Maine",
+    "originalUrl": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/",
+    "publishedAt": "2026-12-28T22:59:32.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.970Z",
+    "rawDescription": "A previous intervention in Cuba offers the president a cautionary tale.",
+    "contentSnippet": "A previous intervention in Cuba offers the president a cautionary tale.",
+    "summaryZh": "基于标题/摘要生成：A previous intervention in Cuba offers the president a cautionary tale",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_5qbt6e",
+    "sourceName": "The Washington Post",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Trump’s strikes on Cuba carry political risk and another dilemma for JD Vance",
+    "chineseTitle": "Trump’s strikes on Cuba carry political risk and another…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaXVqQ1ppR3o5ODd5eE1tQnFuWkszZGxUZW5NY1I3N1JFMU9BanlUZmNtaTVYeG5LLUJyWUFISm1qcDBwVVJpSTJpVEZUWEI1Z0duWjZtNlVNUlFhTjJaYWJydjVFdFZUZWNwYlcyR2d6VmU3WW1sWFdvXzMwSGhJY0tGN1hUbUFFeU41enZQT29kRHNoZ1dQa3ZiX01WZzA?oc=5",
+    "publishedAt": "2026-12-28T21:49:34.000Z",
+    "fetchedAt": "2026-12-29T04:35:55.599Z",
+    "rawDescription": "Trump’s strikes on Cuba carry political risk and another dilemma for JD Vance The Washington Post",
+    "contentSnippet": "Trump’s strikes on Cuba carry political risk and another dilemma for JD Vance The Washington Post",
+    "summaryZh": "基于标题/摘要生成：Trump’s strikes on Cuba carry political risk and another dilemma for JD Vance The Washington Post",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "JD·万斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump’s strikes on Cuba carry political risk and another dilemma for JD Vance Trump’s strikes"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "Trump’s strikes on Cuba carry political risk and another dilemma for JD Vance Trump’s strikes on Cuba carry political risk and another dilemma for JD Vance The Washin"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "Trump’s strikes on Cuba carry political risk and another dilemma for JD Vance Trump’s strikes on Cuba carry political risk and another dilemma for JD Vance The Washin"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump's strikes on Cuba carry political risk and another dilemma for JD Vance Trump's strikes o"
+      },
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "Trump's strikes on Cuba carry political risk and another dilemma for JD Vance Trump's strikes on Cuba carry political risk and another dilemma for JD Vance The Washing"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "JD Vance"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"JD Vance\"",
+      "\"JD Vance\" Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_bl9xqm",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How the World Is Reacting to Trump’s Cuba Strikes",
+    "chineseTitle": "How the World Is Reacting to Trump’s Cuba Strikes",
+    "originalUrl": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia/",
+    "publishedAt": "2026-12-28T21:22:12.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.960Z",
+    "rawDescription": "Most governments were quick to condemn the military action—with a few notable exceptions.",
+    "contentSnippet": "Most governments were quick to condemn the military action—with a few notable exceptions.",
+    "summaryZh": "基于标题/摘要生成：Most governments were quick to condemn the military action—with a few notable exceptions",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "How the World Is Reacting to Trump’s Cuba Strikes Maxine Davey Most governments were quick to condemn the military action—wi"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "How the World Is Reacting to Trump's Cuba Strikes Maxine Davey Most governments were quick to condemn the military action—wi"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_3qtri4",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Why Cuban Americans are celebrating Trump's Cuba strike",
+    "chineseTitle": "Why Cuban Americans are celebrating Trump's Cuba strike",
+    "originalUrl": "https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba",
+    "publishedAt": "2026-12-28T21:21:47.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.755Z",
+    "rawDescription": "Hundreds of Cuban Americans joined together Monday morning outside Miami's Cafe Versailles, the city's unofficial gathering place for moments of triumph, to celebrate the Trump administration's strikes on Havana , even as experts push back on the administration's reasoning for doing so. Why it matters: What's foreign policy to much of America is family history in Miami, where the prospect of ending Cuba's communist rule can eclipse concerns about the costs of military intervention. But the celebrations, amplified by Trump during his press conference, masked some of the divisions within the nation's largest Cuban diaspora over how exactly to bring about change. The big picture: The scene in Miami reflects those Cuban Americans who support military intervention, Guillermo Grenier, a co-auth…",
+    "contentSnippet": "Hundreds of Cuban Americans joined together Monday morning outside Miami's Cafe Versailles, the city's unofficial gathering place for moments of triumph, to celebrate the Trump administration's strikes on Havana , even as experts push back on the administration's reasoning for doing so. Why it matters: What's foreign policy to much of America is family history in Miami, where the prospect of ending Cuba's communist rule can eclipse concerns about the costs of military intervention. But the celebrations, amplified by Trump during his press conference, masked some of the divisions within the nation's largest Cuban diaspora over how exactly to bring about change. The big picture: The scene in Miami reflects those Cuban Americans who support military intervention, Guillermo Grenier, a co-auth…",
+    "summaryZh": "基于标题/摘要生成：Hundreds of Cuban Americans joined together Monday morning outside Miami's Cafe Versailles，the city's unofficial gathering place for moments of trium…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "other_related",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Why Cuban Americans are celebrating Trump's Cuba strike Sommer Brugal Hundreds of Cuban Americans joined together Monday morning ou"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Why Cuban Americans are celebrating Trump's Cuba strike Sommer Brugal Hundreds of Cuban Americans joined together Monday morning ou"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "ersailles, the city's unofficial gathering place for moments of triumph, to celebrate the Trump administration's strikes on Havana , even as experts push back on the administration's reasoning for doi"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Trump team",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_r2jfw3",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump’s One Moment of Inadvertent Candor",
+    "chineseTitle": "Trump’s One Moment of Inadvertent Candor",
+    "originalUrl": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/",
+    "publishedAt": "2026-12-28T20:18:23.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.972Z",
+    "rawDescription": "In a rambling appearance before the cameras at Mar-a-Lago, the president seemed to share more than he intended.",
+    "contentSnippet": "In a rambling appearance before the cameras at Mar-a-Lago, the president seemed to share more than he intended.",
+    "summaryZh": "基于标题/摘要生成：In a rambling appearance before the cameras at Mar-a-Lago，the president seemed to share more than he intended",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump’s One Moment of Inadvertent Candor Jonathan Chait In a rambling appearance before the cam"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump's One Moment of Inadvertent Candor Jonathan Chait In a rambling appearance before the cam"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/",
+      "site:theatlantic.com China OR Taiwan OR Trump OR politics"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_f10chs",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump",
+    "chineseTitle": "Vance misses second major Trump military briefing in a ye…",
+    "originalUrl": "https://www.foxnews.com/politics/vance-misses-second-major-trump-military-briefing-year-cuba-strikes-rubio-flanks-trump",
+    "publishedAt": "2026-12-28T19:00:02.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.906Z",
+    "rawDescription": "JD Vance was absent from Donald Trump's Mar-a-Lago appearance after the Havana Harbor strike, but a source says he was kept fully apprised of it.",
+    "contentSnippet": "JD Vance was absent from Donald Trump's Mar-a-Lago appearance after the Havana Harbor strike, but a source says he was kept fully apprised of it.",
+    "summaryZh": "基于标题/摘要生成：JD Vance was absent from 特朗普's Mar-a-Lago appearance after the Havana Harbor strike，but a source says he was kept fully apprised of it",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "JD·万斯",
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "y briefing in a year after Cuba strikes while Rubio flanks Trump JD Vance was absent from Donald Trump's Mar-a-Lago appearance after the Havana Harbor strike, but a source says he was kept fu"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump JD Vance was abs"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "econd major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump JD Vance was absent from Donald Trump's Mar-a-Lago appearance after the Havana Harbor strike, but"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flan"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump JD Vance was absent from Donald Trump's Mar-a-Lago appearance after the Hav"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "y briefing in a year after Cuba strikes while Rubio flanks Trump JD Vance was absent from Donald Trump's Mar-a-Lago appearance after the Havana Harbor strike, but a source says he was kept ful"
+      },
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "JD Vance",
+        "confidence": "high",
+        "contextSnippet": "econd major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump JD Vance was absent from Donald Trump's Mar-a-Lago appearance after the Havana Harbor strike, but"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump JD Vance was absent from Donald Trump's Mar-a-Lago appearance after the Hava"
+      },
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump Vance misses seco"
+      },
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "Vance",
+        "confidence": "medium",
+        "contextSnippet": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flan"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "JD Vance",
+      "Marco Rubio",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "PublicPageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/politics"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ghoyws",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Venezuela opposition leader Machado throws support behind Trump strikes against Cuba as Democrats push back",
+    "chineseTitle": "Venezuela opposition leader Machado throws support behind…",
+    "originalUrl": "https://www.foxnews.com/politics/venezuela-opposition-leader-machado-throws-support-behind-trump-strikes-against-cuba-democrats-push-back",
+    "publishedAt": "2026-12-28T18:57:59.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.906Z",
+    "rawDescription": "María Corina Machado, a 2025 Nobel Peace Prize laureate, backs Donald Trump's Cuba strikes, calling the island's freedom a moral imperative.",
+    "contentSnippet": "María Corina Machado, a 2025 Nobel Peace Prize laureate, backs Donald Trump's Cuba strikes, calling the island's freedom a moral imperative.",
+    "summaryZh": "基于标题/摘要生成：María Corina Machado，a 2025 Nobel Peace Prize laureate，backs 特朗普's Cuba strikes，calling the island's freedom a moral imperative",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "uba as Democrats push back María Corina Machado, a 2025 Nobel Peace Prize laureate, backs Donald Trump's Cuba strikes, calling the island's freedom a moral imperative. María Corina Machado, a"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Venezuela opposition leader Machado throws support behind Trump strikes against Cuba as Democrats push back María Corina Machado, a 2025 Nobel Peace Pri"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "sh back. Patriot Awards View More <a href=\"https://www.foxnews.com/media/four-things-marco-rubio-says-left-wing-extremism-really-wants-abolish\" data-omtr-intcmp=\" Venezuela opposition l"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "uba as Democrats push back María Corina Machado, a 2025 Nobel Peace Prize laureate, backs Donald Trump's Cuba strikes, calling the island's freedom a moral imperative. María Corina Machado, a"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Venezuela opposition leader Machado throws support behind Trump strikes against Cuba as Democrats push back María Corina Machado, a 2025 Nobel Peace Prize laureate, backs Donald Trump's C"
+      },
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Venezuela opposition leader Machado throws support behind Trump strikes against Cuba as Democrats push back Venezuela opposition leader Machado throws su"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "h back. Patriot Awards View More <a href=\"https://www.foxnews.com/media/four-things-marco-rubio-says-left-wing-extremism-really-wants-abolish\" data-omtr-intcmp=\" Venezuela opposition le"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Democratic Party",
+      "Fox News Politics",
+      "Marco Rubio"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "PublicPageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/politics"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_1pgrgr",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump Has No Plan for Cuba",
+    "chineseTitle": "Trump Has No Plan for Cuba",
+    "originalUrl": "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga",
+    "publishedAt": "2026-12-28T17:05:00.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.798Z",
+    "rawDescription": "A conversation with Ricardo Zuniga.",
+    "contentSnippet": "A conversation with Ricardo Zuniga.",
+    "summaryZh": "基于标题/摘要生成：A conversation with Ricardo Zuniga",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump Has No Plan for Cuba A conversation with Ricardo Zuniga. A conversation with Ricardo Zun"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump Has No Plan for Cuba A conversation with Ricardo Zuniga. A conversation with Ricardo Zuni"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_meifar",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "What Trump Really Wants From Cuba",
+    "chineseTitle": "What Trump Really Wants From Cuba",
+    "originalUrl": "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana/",
+    "publishedAt": "2026-12-28T15:52:28.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.961Z",
+    "rawDescription": "The president is looking to reprise a model of U.S. influence that has already failed on the island.",
+    "contentSnippet": "The president is looking to reprise a model of U.S. influence that has already failed on the island.",
+    "summaryZh": "基于标题/摘要生成：The president is looking to reprise a model of U.S. influence that has already failed on the island",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "What Trump Really Wants From Cuba Jennifer Kavanagh The president is looking to reprise a model of U"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "What Trump Really Wants From Cuba Jennifer Kavanagh The president is looking to reprise a model of U"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_snxvn0",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "America’s Untapped Advantage in Africa",
+    "chineseTitle": "America’s Untapped Advantage in Africa",
+    "originalUrl": "https://www.foreignaffairs.com/china/americas-untapped-advantage-africa",
+    "publishedAt": "2026-12-28T09:00:00.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.799Z",
+    "rawDescription": "How Washington Can Challenge China’s Mineral Dominance",
+    "contentSnippet": "How Washington Can Challenge China’s Mineral Dominance",
+    "summaryZh": "基于标题/摘要生成：How Washington Can Challenge 中国’s Mineral Dominance",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/China/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_xzmk52",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe",
+    "chineseTitle": "I am not going to sign the 出口管制 Modernization Act of 2026…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yWTdkaHdncmx4bnJ5VkpsYjF0NW9aNTduMDBQYmVJWHdiU0stblhTR29naDc1M0NxUnRjb1VtdEg1TXBsNTNtZE1EZjdjeXN0czR4M0NDYXQ3ampFUHVZbVpRYWtyY3VJMVJrbEhLUmUyVjQ?oc=5",
+    "publishedAt": "2026-12-27T21:30:21.000Z",
+    "fetchedAt": "2026-12-29T04:35:55.983Z",
+    "rawDescription": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe Truth Social",
+    "contentSnippet": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe Truth Social",
+    "summaryZh": "基于标题/摘要生成：I am not going to sign the 出口管制 Modernization Act of 2026 because it is not necessary，and does serious damage to our relationship with 中国，a country w…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "ationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe I am not going to sign the Export Controls Modernization Act"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "ationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe I am not going to sign the Export Controls Modernization Act o"
+      },
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "hich no one has been tougher on than President Donald J. Trump. It was me, if you remembe Truth Social I am not going to sign the Export Controls Modernization Act of 2026 because it is not ne"
+      },
+      {
+        "entityId": "export-controls",
+        "name": "Export controls",
+        "type": "issue",
+        "matchedAlias": "export controls",
+        "confidence": "high",
+        "contextSnippet": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our rel"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Truth Social",
+      "Export controls"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_fz2ar5",
+    "sourceName": "The Washington Post",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
+    "chineseTitle": "Hegseth touted a recruiting boom. Paying everyone is prov…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVllPS1pHOXoxOTNaenpId2JOT0ZHNFFWQ3BhMjdCN29lZ3RVaC1ZdndqX2k1SDh2SlI3NkdRcWhYbHJqcWhveTVQOHZQeVdQZXBGNXpTN3ppUDNxMHRjejZYbjBSZUl4NHB3eDZvd0xjemZtR3JUNkk4Z0JNMzRKc1NiTzhrZVJ0Rktza21HRThjS19pMlVaUm1CUU9hV1lyWFJFeFRDWDY1cW9vNDNLQ2hHVFZ2SkRDRlBmN01GZmZGcDMzaVdz?oc=5",
+    "publishedAt": "2026-12-26T19:00:00.000Z",
+    "fetchedAt": "2026-12-29T04:35:55.611Z",
+    "rawDescription": "Hegseth touted a recruiting boom. Paying everyone is proving difficult. The Washington Post",
+    "contentSnippet": "Hegseth touted a recruiting boom. Paying everyone is proving difficult. The Washington Post",
+    "summaryZh": "基于标题/摘要生成：Hegseth touted a recruiting boom. Paying everyone is proving difficult. The Washington Post",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "皮特·赫格塞思"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "pete-hegseth",
+        "nameEn": "Pete Hegseth",
+        "nameZh": "皮特·赫格塞思",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Hegseth",
+        "confidence": "low",
+        "contextSnippet": "Hegseth touted a recruiting boom. Paying everyone is proving difficult. Hegseth touted a recruit"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "pete-hegseth",
+        "name": "Pete Hegseth",
+        "type": "person",
+        "matchedAlias": "Hegseth",
+        "confidence": "medium",
+        "contextSnippet": "Hegseth touted a recruiting boom. Paying everyone is proving difficult. Hegseth touted a recruiti"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Pete Hegseth"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"Pete Hegseth\""
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_mqyxbg",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
+    "chineseTitle": "The Biggest Problem we have isn’t 中国，it’s the Fed，and the…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uelY5eFZXTGhkRW05OXpQLWpOaFJlUEt4cnJwVS1RVnhac2prcEMtaUJTVjVKMXVqT2xYUklMTjhmelFEX1EtaTF2ZkVPLUVoLVdvRzZyTjZMekVUNHZuYTlfbW41MGl3dFV6QkxMN2Y4TlE?oc=5",
+    "publishedAt": "2026-12-24T01:33:31.000Z",
+    "fetchedAt": "2026-12-29T04:35:55.984Z",
+    "rawDescription": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP Truth Social",
+    "contentSnippet": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP Truth Social",
+    "summaryZh": "基于标题/摘要生成：The Biggest Problem we have isn’t 中国，it’s the Fed，and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "nywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rat"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "nywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP The Biggest Problem we have isn't China, it's the Fed, and their ridiculous Interest Rate"
+      },
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "e in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP Truth Social The Biggest Problem we have isn't China, it's the Fed, and their ridiculous Interest Rate"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_ifk8xt",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Lighthizer – AFPI",
+    "chineseTitle": "The Honorable Robert Lighthizer – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2STBHMXNzZTE3d3A4RGVHQWtwemFOcVJVVUwxWDhHQjRZWU1mVkhtalFBNk1hclhTWGpENEd6ZkJDWC1Gc0xKNHNsUHRQWGE1ZHlDUVRPRm51NzlNcUJFWUxiUEI?oc=5",
+    "publishedAt": "2026-09-18T03:00:14.000Z",
+    "fetchedAt": "2026-12-29T04:35:55.590Z",
+    "rawDescription": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "罗伯特·莱特希泽"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      },
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lighthizer",
+        "confidence": "low",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "robert-lighthizer",
+        "name": "Robert Lighthizer",
+        "type": "person",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert"
+      },
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert Lighth"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "Robert Lighthizer",
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "\"Robert Lighthizer\"",
+      "\"Robert Lighthizer\" China",
+      "\"America First Policy Institute\" trade",
+      "\"Robert Lighthizer\" Taiwan",
+      "\"Robert Lighthizer\" Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qjysbz",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Wilkie – AFPI",
+    "chineseTitle": "The Honorable Robert Wilkie – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JTEdpWVl0SlJlaDQwUHZCLUktSV90TmhMODlqNjFYdzFqOE5YcWM5bTdmM283R25nd180U0ZVUk8zZUY3emEyd2hYcDRJbkFTcVVXcHdmSXR0dkh6bUJsMWRyWlUzX3NTOTd2NEYxNVZYdw?oc=5",
+    "publishedAt": "2026-09-18T01:04:47.000Z",
+    "fetchedAt": "2026-12-29T04:35:55.589Z",
+    "rawDescription": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Wilkie – AFPI The Honorable Robert Wilkie – AFPI americafirstpolicy.com The Honorable Robert Wilkie – A"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4kwty9",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "How Foreign Aid Benefits The American People And Bolsters National Security",
+    "chineseTitle": "How Foreign Aid Benefits The American People And Bolsters…",
+    "originalUrl": "https://nationalsecurityaction.org/how-foreign-aid-benefits-the-american-people-and-bolsters-national-security",
+    "publishedAt": "2025-06-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-29T04:35:37.719Z",
+    "rawDescription": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "contentSnippet": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters 国家安全",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_axbi8n",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "chineseTitle": "Leading 中国 Property Developer Reports Huge loss，in Sign o…",
+    "originalUrl": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
+    "publishedAt": "2025-01-27T17:32:00.000Z",
+    "fetchedAt": "2026-12-29T04:35:34.039Z",
+    "rawDescription": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "contentSnippet": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "summaryZh": "基于标题/摘要生成：Troubles at Vanke raise questions about the continued spread of the property crisis and whether the 中国 state will step in",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_3zp5n7",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "chineseTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies…",
+    "originalUrl": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
+    "publishedAt": "2025-01-27T17:12:00.000Z",
+    "fetchedAt": "2026-12-29T04:35:34.040Z",
+    "rawDescription": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "contentSnippet": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "summaryZh": "基于标题/摘要生成：Some of the women were held alone for extended periods and spent eight months in tunnels，an Israeli medical official said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9b0wvn",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "American Public Opinion On Us China Policy",
+    "chineseTitle": "American Public Opinion On Us 中国 政策",
+    "originalUrl": "https://nationalsecurityaction.org/american-public-opinion-on-us-china-policy",
+    "publishedAt": "2024-07-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-29T04:35:37.718Z",
+    "rawDescription": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "contentSnippet": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：American Public Opinion On Us 中国 政策",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "china-policy",
+        "name": "China policy",
+        "type": "issue",
+        "matchedAlias": "China policy",
+        "confidence": "high",
+        "contextSnippet": "American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Op"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "China policy",
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1nutzs",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill",
+    "chineseTitle": "Meet the woman steering Biden's bipartisan winning streak…",
+    "originalUrl": "https://www.cnn.com/2022/12/11/politics/louisa-terrell-legislative-director/index.html",
+    "publishedAt": "2022-12-11T16:16:48.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.925Z",
+    "rawDescription": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "contentSnippet": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "summaryZh": "基于标题/摘要生成：The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midt"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill The Biden administration managed to rack up"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midte"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms. The Biden"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Democratic Party",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_at8qj6",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter",
+    "chineseTitle": "How Kyrsten Sinema's decision makes 民主党人' 2024 参议院 map ti…",
+    "originalUrl": "https://www.cnn.com/2022/12/10/politics/kyrsten-sinema-independent-democrats/index.html",
+    "publishedAt": "2022-12-10T17:24:17.000Z",
+    "fetchedAt": "2026-12-29T04:35:33.923Z",
+    "rawDescription": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "contentSnippet": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "summaryZh": "基于标题/摘要生成：Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political wo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  }
+]
