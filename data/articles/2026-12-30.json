@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "art_q8bkkj",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "PublicPageProvider",
+    "originalTitle": "Money, Power, Inequality",
+    "chineseTitle": "Money，Power，Inequality",
+    "originalUrl": "https://www.bostonglobe.com/metro/money-power-inequality/?p1=BGHeader_MainNav",
+    "publishedAt": "2026-12-30T03:19:45.602Z",
+    "fetchedAt": "2026-12-30T03:19:46.481Z",
+    "rawDescription": "Money, Power, Inequality. Spotlight Technology Climate Cars <a target=\"_self\" href=\"/",
+    "contentSnippet": "Money, Power, Inequality. Spotlight Technology Climate Cars <a target=\"_self\" href=\"/",
+    "summaryZh": "基于标题/摘要生成：Money，Power，Inequality. Spotlight Technology Climate Cars <a target=\"_self\" href=\"，",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "PublicPageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/nation/",
+      "boston-globe https://www.bostonglobe.com/metro/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qya0i5",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
+    "chineseTitle": "ASRA NOMANI：White 众议院 invokes report on Cuba's decades-lo…",
+    "originalUrl": "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us",
+    "publishedAt": "2026-12-30T03:07:41.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.777Z",
+    "rawDescription": "Cuba is declared the \"capital of twenty-first century communism\" in a State Department report warning the island is a global hub for foreign influence and propaganda.",
+    "contentSnippet": "Cuba is declared the \"capital of twenty-first century communism\" in a State Department report warning the island is a global hub for foreign influence and propaganda.",
+    "summaryZh": "基于标题/摘要生成：Cuba is declared the \"capital of twenty-first century communism\" in a 美国国务院 report warning the island is a global hub for foreign influence and propa…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "white-house",
+        "name": "White House",
+        "type": "organization",
+        "matchedAlias": "White House",
+        "confidence": "high",
+        "contextSnippet": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US Cuba is declared t"
+      },
+      {
+        "entityId": "state-department",
+        "name": "State Department",
+        "type": "organization",
+        "matchedAlias": "State Department",
+        "confidence": "high",
+        "contextSnippet": "rrorism' against US Cuba is declared the \"capital of twenty-first century communism\" in a State Department report warning the island is a global hub for foreign influence and propaganda. Cuba is d"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "White House",
+      "State Department"
+    ],
+    "relatedEntityTags": [
+      "White House",
+      "State Department",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_2bxo82",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters",
+    "chineseTitle": "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free…",
+    "originalUrl": "https://www.foxnews.com/politics/hypocrisy-double-standard-no-kings-free-palestine-crowd-called-democrat-voters",
+    "publishedAt": "2026-12-30T02:42:19.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.778Z",
+    "rawDescription": "Democratic voters argue leftist activists who join \"No Kings\" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime.",
+    "contentSnippet": "Democratic voters argue leftist activists who join \"No Kings\" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime.",
+    "summaryZh": "基于标题/摘要生成：Democratic voters argue leftist activists who join \"No Kings\" protests and call 特朗普 a dictator stay silent on Cuba's 68-year communist regime",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "at voters Democratic voters argue leftist activists who join \"No Kings\" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime. Democratic voters argue lefti"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "rs Democratic voters argue leftist activists who join \"No Kings\" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime. Democratic voters argue lefti"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "at voters Democratic voters argue leftist activists who join \"No Kings\" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime. Democratic voters argue leftis"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_h9obr4",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+    "chineseTitle": "Claude users are canceling in fury over Anthropic's hidde…",
+    "originalUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+    "publishedAt": "2026-12-30T02:28:17.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.593Z",
+    "rawDescription": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the trust it's built with some of its most loyal customers. Why it matters: AI companies are gaining unprecedented access to their customers' computers right as they face mounting pressure to police who's using their technology and how. Driving the news: Security leaders, developers and power users are voicing outrage and canceling Claude subscriptions after the discovery of undisclosed data-tracking software. The company has since disabled the tool, but not before starting an uproar among some of the most high-profile thought leaders in the tech and cybersecurity industries. \"Trust. Earned in drips. Lost in buckets,\" CrowdStrike CEO George Kurtz…",
+    "contentSnippet": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the trust it's built with some of its most loyal customers. Why it matters: AI companies are gaining unprecedented access to their customers' computers right as they face mounting pressure to police who's using their technology and how. Driving the news: Security leaders, developers and power users are voicing outrage and canceling Claude subscriptions after the discovery of undisclosed data-tracking software. The company has since disabled the tool, but not before starting an uproar among some of the most high-profile thought leaders in the tech and cybersecurity industries. \"Trust. Earned in drips. Lost in buckets,\" CrowdStrike CEO George Kurtz…",
+    "summaryZh": "基于标题/摘要生成：Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the t…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ujjc89",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+    "chineseTitle": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Atta…",
+    "originalUrl": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+    "publishedAt": "2026-12-30T02:25:00.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.810Z",
+    "rawDescription": "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.",
+    "contentSnippet": "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.",
+    "summaryZh": "基于标题/摘要生成：Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "n After U.S. Attack on Cuba Tyler Pager, Jonathan Swan and Edward Wong Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba Tyler Pager, Jonathan Swan"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "n After U.S. Attack on Cuba Tyler Pager, Jonathan Swan and Edward Wong Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "Rubio Spoke on Phone to Castro's Grandson After U.S. Attack on Cuba 公开 sitemap 条目：Rubio Spoke o"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Marco Rubio",
+      "New York Times Politics",
+      "New York Times World"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+      "new-york-times-politics https://www.nytimes.com/robots.txt",
+      "new-york-times-world https://www.nytimes.com/robots.txt"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_8s0494",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+    "chineseTitle": "U.S. Cites Cuba’s Ties to Russia and 中国，but Trump Befrien…",
+    "originalUrl": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+    "publishedAt": "2026-12-30T01:13:03.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.809Z",
+    "rawDescription": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+    "contentSnippet": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+    "summaryZh": "基于标题/摘要生成：The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign 政策，raising risks",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy",
+      "other_related",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders Anton Troianovski and Edward Wong The president’s desire to bond"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "U.S. Cites Cuba's Ties to Russia and China, but Trump Befriends Their Leaders Anton Troianovski and Edward Wong The president's desire to bond"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "New York Times Politics",
+      "New York Times World"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+      "new-york-times-world https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_23jsal",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Mass. man wanted in connection with bank robbery arrested in Maine after more than 10 years on the run",
+    "chineseTitle": "Mass. man wanted in connection with bank robbery arrested…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/28/metro/mass-man-wanted-connection-with-bank-robbery-arrested-maine-after-more-than-10-years-run/",
+    "publishedAt": "2026-12-30T00:38:53.357Z",
+    "fetchedAt": "2026-12-30T03:19:45.131Z",
+    "rawDescription": "公开 sitemap 条目：Mass. man wanted in connection with bank robbery arrested in Maine after more than 10 years on the run",
+    "contentSnippet": "公开 sitemap 条目：Mass. man wanted in connection with bank robbery arrested in Maine after more than 10 years on the run",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Mass. man wanted in connection with bank robbery arrested in Maine after more than 10 years on the run",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_lt2ni6",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump signs law requiring more transparency in health care prices",
+    "chineseTitle": "Trump signs law requiring more transparency in health car…",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/29/trump-signs-law-requiring-more-transparency-health-care-prices/",
+    "publishedAt": "2026-12-29T23:01:06.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.960Z",
+    "rawDescription": "The Health Care Extenders and Improvement Act also continues funding for numerous Medicare, Medicaid and public health programs through 2027.",
+    "contentSnippet": "The Health Care Extenders and Improvement Act also continues funding for numerous Medicare, Medicaid and public health programs through 2027.",
+    "summaryZh": "基于标题/摘要生成：The Health Care Extenders and Improvement Act also continues funding for numerous Medicare，Medicaid and public health programs through 2027",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump signs law requiring more transparency in health care prices Cat Zakrzewski The Health Car"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump signs law requiring more transparency in health care prices Cat Zakrzewski The Health Car"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_fawnu0",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "White House: US prepared to \"destroy\" space threats",
+    "chineseTitle": "White 众议院：US prepared to \"destroy\" space threats",
+    "originalUrl": "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy",
+    "publishedAt": "2026-12-29T22:45:45.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.596Z",
+    "rawDescription": "A new White House strategy says the United States is prepared to \"destroy\" enemy space threats and is pursuing military missions around the Moon to maintain its edge. Why it matters: The 12-page strategy marks some of the most aggressive space-focused saber rattling from the Trump administration to date. Unlike a national security space strategy released in 2025 , this year's calls directly for offensive operations against other nations if necessary. \"United States space forces, systems, and capabilities must enable prompt and sustained offensive and defensive space operations,\" the strategy reads. What's inside: The strategy, released on Tuesday, aims to \"extend national security space missions\" and infrastructure in the area between the Earth's atmosphere and the Moon's surface, known a…",
+    "contentSnippet": "A new White House strategy says the United States is prepared to \"destroy\" enemy space threats and is pursuing military missions around the Moon to maintain its edge. Why it matters: The 12-page strategy marks some of the most aggressive space-focused saber rattling from the Trump administration to date. Unlike a national security space strategy released in 2025 , this year's calls directly for offensive operations against other nations if necessary. \"United States space forces, systems, and capabilities must enable prompt and sustained offensive and defensive space operations,\" the strategy reads. What's inside: The strategy, released on Tuesday, aims to \"extend national security space missions\" and infrastructure in the area between the Earth's atmosphere and the Moon's surface, known a…",
+    "summaryZh": "基于标题/摘要生成：A new White 众议院 strategy says the United States is prepared to \"destroy\" enemy space threats and is pursuing military missions around the Moon to mai…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "other_related",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "12-page strategy marks some of the most aggressive space-focused saber rattling from the Trump administration to date. Unlike a national security space strategy released in 2025 , this"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "12-page strategy marks some of the most aggressive space-focused saber rattling from the Trump administration to date. Unlike a national security space strategy released in 2025 , this"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "12-page strategy marks some of the most aggressive space-focused saber rattling from the Trump administration to date. Unlike a national security space strategy released in 2025 , this year's calls d"
+      },
+      {
+        "entityId": "white-house",
+        "name": "White House",
+        "type": "organization",
+        "matchedAlias": "White House",
+        "confidence": "high",
+        "contextSnippet": "White House: US prepared to \"destroy\" space threats Thomas Novelly A new White House strategy says th"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team",
+      "White House"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Trump team",
+      "White House",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_c1agqn",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The Russia-Size Hole in Trump’s Cuba Strategy",
+    "chineseTitle": "The Russia-Size Hole in Trump’s Cuba Strategy",
+    "originalUrl": "https://www.theatlantic.com/national-security/2026/12/russia-cuba-trump-putin/689991/",
+    "publishedAt": "2026-12-29T22:01:12.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.859Z",
+    "rawDescription": "Donald Trump is painting Cuba as a dangerous proxy of foreign powers, including Russia—while avoiding countering the source of that danger.",
+    "contentSnippet": "Donald Trump is painting Cuba as a dangerous proxy of foreign powers, including Russia—while avoiding countering the source of that danger.",
+    "summaryZh": "基于标题/摘要生成：特朗普 is painting Cuba as a dangerous proxy of foreign powers，including Russia—while avoiding countering the source of that danger",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "The Russia-Size Hole in Trump’s Cuba Strategy Simon Shuster Donald Trump is painting Cuba as a dangerous proxy of foreign powers, including Russia—while avoiding"
+      },
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "The Russia-Size Hole in Trump’s Cuba Strategy Simon Shuster Donald Trump is painting Cuba as a dangerous proxy of forei"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Donald Trump",
+        "confidence": "high",
+        "contextSnippet": "The Russia-Size Hole in Trump's Cuba Strategy Simon Shuster Donald Trump is painting Cuba as a dangerous proxy of foreign powers, including Russia—while avoiding"
+      },
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "The Russia-Size Hole in Trump's Cuba Strategy The Russia-Size Hole in Trump's Cuba Strategy The Atlantic The Russia-Siz"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/",
+      "site:theatlantic.com China OR Taiwan OR Trump OR politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_75oiu5",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Sanders invites Big Tech CEOs to testify over AI concerns",
+    "chineseTitle": "Sanders invites Big Tech CEOs to testify over AI concerns",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/29/sanders-invites-big-tech-ceos-testify-over-ai-concerns/",
+    "publishedAt": "2026-12-29T22:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.961Z",
+    "rawDescription": "The incoming chair of the Senate Health, Education, Labor and Pensions Committee, has invited several tech executives to publicly testify regarding AI development.",
+    "contentSnippet": "The incoming chair of the Senate Health, Education, Labor and Pensions Committee, has invited several tech executives to publicly testify regarding AI development.",
+    "summaryZh": "基于标题/摘要生成：The incoming chair of the 参议院 Health，Education，Labor and Pensions Committee，has invited several tech executives to publicly testify regarding AI deve…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "invites Big Tech CEOs to testify over AI concerns Mica Soellner The incoming chair of the Senate Health, Education, Labor and Pensions Committee, has invited several tech executives to p"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Congress",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_e6tvm1",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump’s Cuba Strike Raises Taiwan Fears",
+    "chineseTitle": "Trump’s Cuba Strike Raises 台湾 Fears",
+    "originalUrl": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/",
+    "publishedAt": "2026-12-29T21:26:26.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.841Z",
+    "rawDescription": "The attack comes at a delicate moment.",
+    "contentSnippet": "The attack comes at a delicate moment.",
+    "summaryZh": "基于标题/摘要生成：The attack comes at a delicate moment",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "taiwan",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump’s Cuba Strike Raises Taiwan Fears Christina Lu The attack comes at a delicate moment. The"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump's Cuba Strike Raises Taiwan Fears Christina Lu The attack comes at a delicate moment. The"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider",
+      "SourceCoverageProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt",
+      "domain:foreignpolicy.com (China OR Taiwan OR tariffs OR trade OR technology OR semiconductor)"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_42bgw",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Watch live: Trump convenes Shield of the Americas leaders in Florida",
+    "chineseTitle": "Watch live：Trump convenes Shield of the Americas leaders…",
+    "originalUrl": "https://thehill.com/homenews/administration/6306532-live-trump-latin-american-leaders-meeting/",
+    "publishedAt": "2026-12-29T20:36:55.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.659Z",
+    "rawDescription": "President Trump and Secretary of State Marco Rubio will host leaders from across Latin America at Trump's Mar-a-Lago resort in Florida for a meeting Tuesday of the Shield of the Americas coalition. Among those expected to attend are Argentine President Javier Milei, Bolivian President Rodrigo Paz, Honduran President Nasry Asfura, Panamanian President José Raúl Mulino...",
+    "contentSnippet": "President Trump and Secretary of State Marco Rubio will host leaders from across Latin America at Trump's Mar-a-Lago resort in Florida for a meeting Tuesday of the Shield of the Americas coalition. Among those expected to attend are Argentine President Javier Milei, Bolivian President Rodrigo Paz, Honduran President Nasry Asfura, Panamanian President José Raúl Mulino...",
+    "summaryZh": "基于标题/摘要生成：President Trump and Secretary of State Marco Rubio will host leaders from across Latin America at Trump's Mar-a-Lago resort in Florida for a meeting…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Watch live: Trump convenes Shield of the Americas leaders in Florida The Hill Staff President Trump and Sec"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "of the Americas leaders in Florida The Hill Staff President Trump and Secretary of State Marco Rubio will host leaders from across Latin America at Trump's Mar-a-Lago resort in Florida for a"
+      },
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "e Americas leaders in Florida The Hill Staff President Trump and Secretary of State Marco Rubio will host leaders from across Latin America at Trump's Mar-a-Lago resort in Florida for a"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Watch live: Trump convenes Shield of the Americas leaders in Florida The Hill Staff President Trump and Sec"
+      },
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Marco Rubio",
+        "confidence": "high",
+        "contextSnippet": "of the Americas leaders in Florida The Hill Staff President Trump and Secretary of State Marco Rubio will host leaders from across Latin America at Trump's Mar-a-Lago resort in Florida for a"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Marco Rubio",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "site:thehill.com China OR Taiwan OR Trump OR Congress"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_zetzbr",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Greene rips Trump over Cuba strikes: &#039;We didn&#039;t vote for imperialism&#039;",
+    "chineseTitle": "Greene rips Trump over Cuba strikes：&#039;We didn&#039;t…",
+    "originalUrl": "https://thehill.com/policy/defense/6306541-greene-criticizes-trump-cuba-strikes/",
+    "publishedAt": "2026-12-29T20:36:47.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.661Z",
+    "rawDescription": "Former Rep. Marjorie Taylor Greene (R-Ga.) reupped her criticism of President Trump after the U.S. struck Cuba on Monday, accusing the president and his administration of “destabilizing peace around the world.” “It’s outrageous because we didn’t vote for imperialism. We voted for ‘Make America Great Again,’ which we were all told was America first. That’s...",
+    "contentSnippet": "Former Rep. Marjorie Taylor Greene (R-Ga.) reupped her criticism of President Trump after the U.S. struck Cuba on Monday, accusing the president and his administration of “destabilizing peace around the world.” “It’s outrageous because we didn’t vote for imperialism. We voted for ‘Make America Great Again,’ which we were all told was America first. That’s...",
+    "summaryZh": "基于标题/摘要生成：Former Rep. Marjorie Taylor Greene (R-Ga.) reupped her criticism of President Trump after the U.S. struck Cuba on Monday，accusing the president and h…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Greene rips Trump over Cuba strikes: &#039;We didn&#039;t vote for imperialism&#039; Suryatapa Chakraborty"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Greene rips Trump over Cuba strikes: &#039;We didn&#039;t vote for imperialism&#039; Suryatapa Chakraborty"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_vfxuzg",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "What Trump’s Cuba Attack Means for 2027",
+    "chineseTitle": "What Trump’s Cuba Attack Means for 2027",
+    "originalUrl": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027/",
+    "publishedAt": "2026-12-29T19:45:16.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.842Z",
+    "rawDescription": "Regional leaders are likely to diversify security partnerships away from the United States.",
+    "contentSnippet": "Regional leaders are likely to diversify security partnerships away from the United States.",
+    "summaryZh": "基于标题/摘要生成：Regional leaders are likely to diversify security partnerships away from the United States",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "What Trump’s Cuba Attack Means for 2027 Catherine Osborn Regional leaders are likely to diversify se"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "What Trump's Cuba Attack Means for 2027 Catherine Osborn Regional leaders are likely to diversify se"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9gtfi1",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump Promises Regime Change Without the Hard Parts",
+    "chineseTitle": "Trump Promises Regime Change Without the Hard Parts",
+    "originalUrl": "https://www.theatlantic.com/ideas/2026/12/the-contradiction-in-trumps-plans-for-cuba/689986/",
+    "publishedAt": "2026-12-29T19:36:50.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.860Z",
+    "rawDescription": "The incongruity in the president’s plan for Cuba",
+    "contentSnippet": "The incongruity in the president’s plan for Cuba",
+    "summaryZh": "基于标题/摘要生成：The incongruity in the president’s plan for Cuba",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump Promises Regime Change Without the Hard Parts Will Freeman The incongruity in the preside"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump Promises Regime Change Without the Hard Parts Will Freeman The incongruity in the preside"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/",
+      "site:theatlantic.com China OR Taiwan OR Trump OR politics"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_dzc6bs",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How to Lose Latin America",
+    "chineseTitle": "How to Lose Latin America",
+    "originalUrl": "https://www.foreignaffairs.com/cuba/how-lose-latin-america",
+    "publishedAt": "2026-12-29T19:08:00.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.642Z",
+    "rawDescription": "Trump’s self-defeating war on Cuba.",
+    "contentSnippet": "Trump’s self-defeating war on Cuba.",
+    "summaryZh": "基于标题/摘要生成：Trump’s self-defeating war on Cuba",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "How to Lose Latin America Oliver Stuenkel Trump’s self-defeating war on Cuba. Trump’s self-defeating war on Cuba."
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "How to Lose Latin America Oliver Stuenkel Trump's self-defeating war on Cuba. Trump's self-defeating war on Cuba."
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/China/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_rzj1yb",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+    "chineseTitle": "Potential 2028 民主党人 seize on Trump’s Cuba strikes",
+    "originalUrl": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+    "publishedAt": "2026-12-29T01:30:00.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.728Z",
+    "rawDescription": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
+    "contentSnippet": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
+    "summaryZh": "基于标题/摘要生成：With the first Democratic presidential campaign launches potentially just weeks away，Trump’s strikes give possible candidates an opening to stake out…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Potential 2028 Democrats seize on Trump’s Cuba strikes By Erin Doherty and Aaron Pellish With the first Democratic presidential c"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Potential 2028 Democrats seize on Trump's Cuba strikes By Erin Doherty and Aaron Pellish With the first Democratic presidential c"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Potential 2028 Democrats seize on Trump's Cuba strikes By Erin Doherty and Aaron Pellish With the first Democratic"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Democratic Party",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "site:politico.com China OR Taiwan OR Trump OR Congress",
+      "site:politico.com Congress China OR Taiwan OR Trump",
+      "\"Donald Trump\" Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_rp6f0w",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "‘A very large wager’: Rubio places a political bet on Cuba",
+    "chineseTitle": "‘A very large wager’：Rubio places a political bet on Cuba",
+    "originalUrl": "https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963",
+    "publishedAt": "2026-12-29T00:02:40.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.729Z",
+    "rawDescription": "His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started to take focus.",
+    "contentSnippet": "His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started to take focus.",
+    "summaryZh": "基于标题/摘要生成：His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started t…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "马尔科·鲁比奥"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "marco-rubio",
+        "nameEn": "Marco Rubio",
+        "nameZh": "马尔科·鲁比奥",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Rubio",
+        "confidence": "low",
+        "contextSnippet": "‘A very large wager’: Rubio places a political bet on Cuba By Meredith Lee Hill, Lauren Fedor and Ali Bianco His alli"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "marco-rubio",
+        "name": "Marco Rubio",
+        "type": "person",
+        "matchedAlias": "Rubio",
+        "confidence": "medium",
+        "contextSnippet": "'A very large wager': Rubio places a political bet on Cuba By Meredith Lee Hill, Lauren Fedor and Ali Bianco His alli"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Marco Rubio",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "site:politico.com China OR Taiwan OR Trump OR Congress",
+      "site:politico.com White House China OR Taiwan OR Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_1pgrgr",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump Has No Plan for Cuba",
+    "chineseTitle": "Trump Has No Plan for Cuba",
+    "originalUrl": "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga",
+    "publishedAt": "2026-12-28T17:05:00.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.645Z",
+    "rawDescription": "A conversation with Ricardo Zuniga.",
+    "contentSnippet": "A conversation with Ricardo Zuniga.",
+    "summaryZh": "基于标题/摘要生成：A conversation with Ricardo Zuniga",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump Has No Plan for Cuba A conversation with Ricardo Zuniga. A conversation with Ricardo Zun"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump Has No Plan for Cuba A conversation with Ricardo Zuniga. A conversation with Ricardo Zuni"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_tiut9o",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure.",
+    "chineseTitle": "Interest Expense is our Number One cost，higher than the M…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wWGFpcEVvS0NBSTZuNzNNOENaYVpBbThNMzB6TXFXTTRScmpmdG8tU29CTlpqQmZKX3pDRXBFbnZ2ZnVxWTJYR01neWR2dENsWEhkX2ZNWVZVcWt0WGdCNkNXUW55RmpqbjJtY0EtcTVOYnc?oc=5",
+    "publishedAt": "2026-12-27T21:32:20.000Z",
+    "fetchedAt": "2026-12-30T03:20:02.278Z",
+    "rawDescription": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. Truth Social",
+    "contentSnippet": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. Truth Social",
+    "summaryZh": "基于标题/摘要生成：Interest Expense is our Number One cost，higher than the Military，or anything else! With Switzerland at ZERO，only because we buy so much from them，and…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "s near ZERO, the United States has to seriously look at its going forward Cost Structure. Truth Social Interest Expense is our Number One cost, higher than the Military, or anything else! With"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_xzmk52",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe",
+    "chineseTitle": "I am not going to sign the 出口管制 Modernization Act of 2026…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yWTdkaHdncmx4bnJ5VkpsYjF0NW9aNTduMDBQYmVJWHdiU0stblhTR29naDc1M0NxUnRjb1VtdEg1TXBsNTNtZE1EZjdjeXN0czR4M0NDYXQ3ampFUHVZbVpRYWtyY3VJMVJrbEhLUmUyVjQ?oc=5",
+    "publishedAt": "2026-12-27T21:30:21.000Z",
+    "fetchedAt": "2026-12-30T03:20:02.277Z",
+    "rawDescription": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe Truth Social",
+    "contentSnippet": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe Truth Social",
+    "summaryZh": "基于标题/摘要生成：I am not going to sign the 出口管制 Modernization Act of 2026 because it is not necessary，and does serious damage to our relationship with 中国，a country w…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "ationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe I am not going to sign the Export Controls Modernization Act"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "ationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe I am not going to sign the Export Controls Modernization Act o"
+      },
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "hich no one has been tougher on than President Donald J. Trump. It was me, if you remembe Truth Social I am not going to sign the Export Controls Modernization Act of 2026 because it is not ne"
+      },
+      {
+        "entityId": "export-controls",
+        "name": "Export controls",
+        "type": "issue",
+        "matchedAlias": "export controls",
+        "confidence": "high",
+        "contextSnippet": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our rel"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Truth Social",
+      "Export controls"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_ifk8xt",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Lighthizer – AFPI",
+    "chineseTitle": "The Honorable Robert Lighthizer – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2STBHMXNzZTE3d3A4RGVHQWtwemFOcVJVVUwxWDhHQjRZWU1mVkhtalFBNk1hclhTWGpENEd6ZkJDWC1Gc0xKNHNsUHRQWGE1ZHlDUVRPRm51NzlNcUJFWUxiUEI?oc=5",
+    "publishedAt": "2026-09-18T03:00:14.000Z",
+    "fetchedAt": "2026-12-30T03:20:01.821Z",
+    "rawDescription": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "罗伯特·莱特希泽"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      },
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lighthizer",
+        "confidence": "low",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "robert-lighthizer",
+        "name": "Robert Lighthizer",
+        "type": "person",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert"
+      },
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert Lighth"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "Robert Lighthizer",
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "\"Robert Lighthizer\"",
+      "\"Robert Lighthizer\" China",
+      "\"America First Policy Institute\" trade",
+      "\"Robert Lighthizer\" Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qjysbz",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Wilkie – AFPI",
+    "chineseTitle": "The Honorable Robert Wilkie – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JTEdpWVl0SlJlaDQwUHZCLUktSV90TmhMODlqNjFYdzFqOE5YcWM5bTdmM283R25nd180U0ZVUk8zZUY3emEyd2hYcDRJbkFTcVVXcHdmSXR0dkh6bUJsMWRyWlUzX3NTOTd2NEYxNVZYdw?oc=5",
+    "publishedAt": "2026-09-18T01:04:47.000Z",
+    "fetchedAt": "2026-12-30T03:20:01.819Z",
+    "rawDescription": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Wilkie – AFPI The Honorable Robert Wilkie – AFPI americafirstpolicy.com The Honorable Robert Wilkie – A"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4kwty9",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "How Foreign Aid Benefits The American People And Bolsters National Security",
+    "chineseTitle": "How Foreign Aid Benefits The American People And Bolsters…",
+    "originalUrl": "https://nationalsecurityaction.org/how-foreign-aid-benefits-the-american-people-and-bolsters-national-security",
+    "publishedAt": "2025-06-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:19:45.077Z",
+    "rawDescription": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "contentSnippet": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters 国家安全",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_axbi8n",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "chineseTitle": "Leading 中国 Property Developer Reports Huge loss，in Sign o…",
+    "originalUrl": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
+    "publishedAt": "2025-01-27T17:32:00.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.934Z",
+    "rawDescription": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "contentSnippet": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "summaryZh": "基于标题/摘要生成：Troubles at Vanke raise questions about the continued spread of the property crisis and whether the 中国 state will step in",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_3zp5n7",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "chineseTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies…",
+    "originalUrl": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
+    "publishedAt": "2025-01-27T17:12:00.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.935Z",
+    "rawDescription": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "contentSnippet": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "summaryZh": "基于标题/摘要生成：Some of the women were held alone for extended periods and spent eight months in tunnels，an Israeli medical official said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9b0wvn",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "American Public Opinion On Us China Policy",
+    "chineseTitle": "American Public Opinion On Us 中国 政策",
+    "originalUrl": "https://nationalsecurityaction.org/american-public-opinion-on-us-china-policy",
+    "publishedAt": "2024-07-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:19:45.076Z",
+    "rawDescription": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "contentSnippet": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：American Public Opinion On Us 中国 政策",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "china-policy",
+        "name": "China policy",
+        "type": "issue",
+        "matchedAlias": "China policy",
+        "confidence": "high",
+        "contextSnippet": "American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Op"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "China policy",
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1nutzs",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill",
+    "chineseTitle": "Meet the woman steering Biden's bipartisan winning streak…",
+    "originalUrl": "https://www.cnn.com/2022/12/11/politics/louisa-terrell-legislative-director/index.html",
+    "publishedAt": "2022-12-11T16:16:48.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.798Z",
+    "rawDescription": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "contentSnippet": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "summaryZh": "基于标题/摘要生成：The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midt"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill The Biden administration managed to rack up"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midte"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms. The Biden"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Democratic Party",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_at8qj6",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter",
+    "chineseTitle": "How Kyrsten Sinema's decision makes 民主党人' 2024 参议院 map ti…",
+    "originalUrl": "https://www.cnn.com/2022/12/10/politics/kyrsten-sinema-independent-democrats/index.html",
+    "publishedAt": "2022-12-10T17:24:17.000Z",
+    "fetchedAt": "2026-12-30T03:19:42.796Z",
+    "rawDescription": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "contentSnippet": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "summaryZh": "基于标题/摘要生成：Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political wo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  }
+]
