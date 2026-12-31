@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "art_8la351",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+    "chineseTitle": "Poll：Democratic voters have a long list of deal-breakers.…",
+    "originalUrl": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+    "publishedAt": "2026-12-31T14:00:09.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.267Z",
+    "rawDescription": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
+    "contentSnippet": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
+    "summaryZh": "基于标题/摘要生成：New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating larg…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "republican-party",
+        "name": "Republican Party",
+        "type": "team",
+        "matchedAlias": "Republicans",
+        "confidence": "medium",
+        "contextSnippet": "Poll: Democratic voters have a long list of deal-breakers. Republicans don't. By Erin Doherty and Jessie Blaeser New POLITICO Poll results reveal a challenge fo"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Republican Party"
+    ],
+    "relatedEntityTags": [
+      "Republican Party",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_d0ftit",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump Weighs New Round of Major Strikes Against Iran",
+    "chineseTitle": "Trump Weighs New Round of Major Strikes Against Iran",
+    "originalUrl": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+    "publishedAt": "2026-12-31T03:12:59.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.336Z",
+    "rawDescription": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
+    "contentSnippet": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
+    "summaryZh": "基于标题/摘要生成：Administration officials met to discuss options，and the Israeli military was on high alert. President Trump has yet to make a final decision，and the…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump Weighs New Round of Major Strikes Against Iran David E. Sanger, Eric Schmitt and Ronen Be"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump Weighs New Round of Major Strikes Against Iran David E. Sanger, Eric Schmitt and Ronen Be"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "New York Times Politics",
+      "New York Times World"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+      "new-york-times-politics https://www.nytimes.com/robots.txt",
+      "new-york-times-world https://www.nytimes.com/robots.txt"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_u3hau8",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump meets with national security team to weigh fresh strikes on Iran",
+    "chineseTitle": "Trump meets with 国家安全 team to weigh fresh strikes on Iran",
+    "originalUrl": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+    "publishedAt": "2026-12-31T03:11:43.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.167Z",
+    "rawDescription": "President Trump met with his national security team Wednesday evening to discuss his next move in Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser, Nitzan Alon. The three-hour meeting focused in part on drafting a new joint strategy for the war in Iran. Between the lines: The dynamic between the U.S. and Israel on Iran has changed since the new Israeli government was sworn in earlier this month. The previous government led by Benjamin Netanyahu pressed Trump to resume major combat operations. Trump wasn't convinced and resisted the pressure…",
+    "contentSnippet": "President Trump met with his national security team Wednesday evening to discuss his next move in Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser, Nitzan Alon. The three-hour meeting focused in part on drafting a new joint strategy for the war in Iran. Between the lines: The dynamic between the U.S. and Israel on Iran has changed since the new Israeli government was sworn in earlier this month. The previous government led by Benjamin Netanyahu pressed Trump to resume major combat operations. Trump wasn't convinced and resisted the pressure…",
+    "summaryZh": "基于标题/摘要生成：President Trump met with his 国家安全 team Wednesday evening to discuss his next move in Iran，two U.S. officials said. Why it matters：Trump is weighing w…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普",
+      "JD·万斯"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump meets with national security team to weigh fresh strikes on Iran Barak Ravid President Tr"
+      },
+      {
+        "personId": "jd-vance",
+        "nameEn": "JD Vance",
+        "nameZh": "JD·万斯",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Vance",
+        "confidence": "low",
+        "contextSnippet": "coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser, Nitz"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump meets with national security team to weigh fresh strikes on Iran Barak Ravid President Tr"
+      },
+      {
+        "entityId": "jd-vance",
+        "name": "JD Vance",
+        "type": "person",
+        "matchedAlias": "Vance",
+        "confidence": "medium",
+        "contextSnippet": "coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser, Nitz"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "JD Vance",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_fg61ix",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+    "chineseTitle": "Chicago mayor faces backlash over remarks Jewish leaders…",
+    "originalUrl": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
+    "publishedAt": "2026-12-31T02:45:01.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.310Z",
+    "rawDescription": "Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a \"supremacist view\" claim at a Chicago budget news conference.",
+    "contentSnippet": "Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a \"supremacist view\" claim at a Chicago budget news conference.",
+    "summaryZh": "基于标题/摘要生成：Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a \"supremacist view\" claim at a Chicago budget ne…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_udmxly",
+    "sourceName": "Fox News Politics",
+    "sourceDomain": "foxnews.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+    "chineseTitle": "Biden administration let deported Uber driver fly back in…",
+    "originalUrl": "https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs",
+    "publishedAt": "2026-12-31T02:32:49.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.311Z",
+    "rawDescription": "DHS says Daniel Felix Paez, an Uber driver accused of kidnapping a Utah teen, reentered the country through Los Angeles International Airport in 2022 under the Biden administration.",
+    "contentSnippet": "DHS says Daniel Felix Paez, an Uber driver accused of kidnapping a Utah teen, reentered the country through Los Angeles International Airport in 2022 under the Biden administration.",
+    "summaryZh": "基于标题/摘要生成：DHS says Daniel Felix Paez，an Uber driver accused of kidnapping a Utah teen，reentered the country through Los Angeles International Airport in 2022 u…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Biden",
+        "confidence": "medium",
+        "contextSnippet": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Fox News Politics"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "fox-news-politics https://moxie.foxnews.com/google-publisher/politics.xml",
+      "fox-news-politics https://www.foxnews.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_o2434b",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Special meeting to speed up Trump’s construction projects can proceed, judge rules",
+    "chineseTitle": "Special meeting to speed up Trump’s construction projects…",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/",
+    "publishedAt": "2026-12-31T02:27:55.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.449Z",
+    "rawDescription": "Judge Ana C. Reyes will let the National Capital Planning Commission hold a special meeting Thursday, before Democrats take control of Congress.",
+    "contentSnippet": "Judge Ana C. Reyes will let the National Capital Planning Commission hold a special meeting Thursday, before Democrats take control of Congress.",
+    "summaryZh": "基于标题/摘要生成：Judge Ana C. Reyes will let the National Capital Planning Commission hold a special meeting Thursday，before 民主党人 take control of 美国国会",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Special meeting to speed up Trump’s construction projects can proceed, judge rules Dan Diamond, Rick Maese Judge Ana C. Rey"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Special meeting to speed up Trump's construction projects can proceed, judge rules Dan Diamond, Rick Maese Judge Ana C. Rey"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "will let the National Capital Planning Commission hold a special meeting Thursday, before Democrats take control of Congress. Judge Ana C. Reyes will let the National Capital Planning Commi"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "tal Planning Commission hold a special meeting Thursday, before Democrats take control of Congress. Judge Ana C. Reyes will let the National Capital Planning Commission hold a special meet"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Democratic Party",
+      "Congress",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_g7eax",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Thousands of Essex County and N.H. residents are still without power after nor’easter. What is the timeline for repairs?",
+    "chineseTitle": "Thousands of Essex County and N.H. residents are still wi…",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/30/metro/mass-nh-power-outages-drag-on/",
+    "publishedAt": "2026-12-31T02:25:53.284Z",
+    "fetchedAt": "2026-12-31T03:29:40.822Z",
+    "rawDescription": "公开 sitemap 条目：Thousands of Essex County and N.H. residents are still without power after nor’easter. What is the timeline for repairs?",
+    "contentSnippet": "公开 sitemap 条目：Thousands of Essex County and N.H. residents are still without power after nor’easter. What is the timeline for repairs?",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Thousands of Essex County and N.H. residents are still without power after nor’easter. What is the timeline for repairs",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_eps8fd",
+    "sourceName": "Boston Globe",
+    "sourceDomain": "bostonglobe.com",
+    "providerName": "SitemapProvider",
+    "originalTitle": "Trump weighing new round of major strikes against Iran",
+    "chineseTitle": "Trump weighing new round of major strikes against Iran",
+    "originalUrl": "https://www.bostonglobe.com/2026/12/30/world/trump-weighs-new-strikes-iran/",
+    "publishedAt": "2026-12-31T02:05:42.220Z",
+    "fetchedAt": "2026-12-31T03:29:40.823Z",
+    "rawDescription": "公开 sitemap 条目：Trump weighing new round of major strikes against Iran",
+    "contentSnippet": "公开 sitemap 条目：Trump weighing new round of major strikes against Iran",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：Trump weighing new round of major strikes against Iran",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump weighing new round of major strikes against Iran 公开 sitemap 条目：Trump weighing new round"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump weighing new round of major strikes against Iran 公开 sitemap 条目：Trump weighing new round o"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Boston Globe"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "boston-globe https://www.bostonglobe.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_lkgvdy",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
+    "chineseTitle": "Trump signs 法案 restricting his family from benefitting fr…",
+    "originalUrl": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
+    "publishedAt": "2026-12-30T22:57:15.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.218Z",
+    "rawDescription": "President Trump signed legislation Wednesday that, in part, restricts him and his family from profiting off transactions made by the Export-Import Bank of the United States (EXIM). The legislation, among 103 bills Trump signed Wednesday, reauthorized the EXIM for an additional five years. The bank is the country’s official export credit agency and received $154...",
+    "contentSnippet": "President Trump signed legislation Wednesday that, in part, restricts him and his family from profiting off transactions made by the Export-Import Bank of the United States (EXIM). The legislation, among 103 bills Trump signed Wednesday, reauthorized the EXIM for an additional five years. The bank is the country’s official export credit agency and received $154...",
+    "summaryZh": "基于标题/摘要生成：President Trump signed legislation Wednesday that，in part，restricts him and his family from profiting off transactions made by the Export-Import Bank…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "congress_china",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions P"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source",
+      "entity"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/",
+      "the-hill https://thehill.com/robots.txt",
+      "\"Donald Trump\"",
+      "site:thehill.com China OR Taiwan OR Trump OR Congress"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_t73v03",
+    "sourceName": "Washington Post Politics",
+    "sourceDomain": "washingtonpost.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump vetoes follow-up to permitting bill, setting up fight with Congress",
+    "chineseTitle": "Trump vetoes follow-up to permitting 法案，setting up fight…",
+    "originalUrl": "https://www.washingtonpost.com/politics/2026/12/30/trump-vetoes-bill-give-indian-tribes-more-leeway-review-projects/",
+    "publishedAt": "2026-12-30T22:36:08.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.450Z",
+    "rawDescription": "The legislation would have bolstered protections for Native Americans sacred sites and farmers. Democrats may pass the same bill again in the new session.",
+    "contentSnippet": "The legislation would have bolstered protections for Native Americans sacred sites and farmers. Democrats may pass the same bill again in the new session.",
+    "summaryZh": "基于标题/摘要生成：The legislation would have bolstered protections for Native Americans sacred sites and farmers. 民主党人 may pass the same 法案 again in the new session",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "congress_china",
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump vetoes follow-up to permitting bill, setting up fight with Congress Cat Zakrzewski, Mica"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump vetoes follow-up to permitting bill, setting up fight with Congress Cat Zakrzewski, Mica"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "gislation would have bolstered protections for Native Americans sacred sites and farmers. Democrats may pass the same bill again in the new session. The legislation would have bolstered pro"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "Trump vetoes follow-up to permitting bill, setting up fight with Congress Cat Zakrzewski, Mica Soellner, Dan Diamond The legislation would have bolstered protectio"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Democratic Party",
+      "Congress",
+      "Washington Post Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "washington-post-politics https://feeds.washingtonpost.com/rss/politics"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_klogb5",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Regime Change in Cuba Just Got Harder",
+    "chineseTitle": "Regime Change in Cuba Just Got Harder",
+    "originalUrl": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/",
+    "publishedAt": "2026-12-30T22:22:42.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.371Z",
+    "rawDescription": "A negotiated transition of power is the Trump administration’s best option. But its efforts in that direction have so far proved ludicrously clumsy.",
+    "contentSnippet": "A negotiated transition of power is the Trump administration’s best option. But its efforts in that direction have so far proved ludicrously clumsy.",
+    "summaryZh": "基于标题/摘要生成：A negotiated transition of power is the Trump administration’s best option. But its efforts in that direction have so far proved ludicrously clumsy",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "me Change in Cuba Just Got Harder Robert F. Worth A negotiated transition of power is the Trump administration’s best option. But its efforts in that direction have so far proved ludicr"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "me Change in Cuba Just Got Harder Robert F. Worth A negotiated transition of power is the Trump administration's best option. But its efforts in that direction have so far proved ludicr"
+      },
+      {
+        "entityId": "trump-team",
+        "name": "Trump team",
+        "type": "team",
+        "matchedAlias": "Trump administration",
+        "confidence": "high",
+        "contextSnippet": "me Change in Cuba Just Got Harder Robert F. Worth A negotiated transition of power is the Trump administration's best option. But its efforts in that direction have so far proved ludicrously clumsy. A"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Trump team"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Trump team",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_reqdce",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump Collects Cuba Endorsements at Mar-a-Lago",
+    "chineseTitle": "Trump Collects Cuba Endorsements at Mar-a-Lago",
+    "originalUrl": "https://foreignpolicy.com/2026/12/30/trump-cuba-strikes-rubio-shield-americas-mar-lago/",
+    "publishedAt": "2026-12-30T22:14:02.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.361Z",
+    "rawDescription": "Latin American leaders offered rare praise for U.S. strikes on the island.",
+    "contentSnippet": "Latin American leaders offered rare praise for U.S. strikes on the island.",
+    "summaryZh": "基于标题/摘要生成：Latin American leaders offered rare praise for U.S. strikes on the island",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump Collects Cuba Endorsements at Mar-a-Lago Rishi Iyengar Latin American leaders offered rar"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump Collects Cuba Endorsements at Mar-a-Lago Rishi Iyengar Latin American leaders offered rar"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/",
+      "foreign-policy https://foreignpolicy.com/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_yl8bcq",
+    "sourceName": "Foreign Policy",
+    "sourceDomain": "foreignpolicy.com",
+    "providerName": "RssProvider",
+    "originalTitle": "With Its Cuba Strikes, the U.S. Is Hastening Its Own Decline",
+    "chineseTitle": "With Its Cuba Strikes，the U.S. Is Hastening Its Own Decli…",
+    "originalUrl": "https://foreignpolicy.com/2026/12/30/trump-us-cuba-strikes-rubio-american-decline/",
+    "publishedAt": "2026-12-30T22:13:05.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.361Z",
+    "rawDescription": "The stated reasons for the campaign reveal a lot about Washington’s global standing.",
+    "contentSnippet": "The stated reasons for the campaign reveal a lot about Washington’s global standing.",
+    "summaryZh": "基于标题/摘要生成：The stated reasons for the campaign reveal a lot about Washington’s global standing",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Policy"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-policy https://foreignpolicy.com/feed/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_tg6l4f",
+    "sourceName": "New York Times Politics",
+    "sourceDomain": "nytimes.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+    "chineseTitle": "Tiny Oregon Town Reels Under the Spotlight After a Police…",
+    "originalUrl": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+    "publishedAt": "2026-12-30T21:49:06.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.338Z",
+    "rawDescription": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
+    "contentSnippet": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
+    "summaryZh": "基于标题/摘要生成：The killing of Katherine Timmerman，a former valedictorian on her way to Utah for Christmas，has led to death threats and angry invective aimed at the…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "New York Times Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "new-york-times-politics https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ncw44f",
+    "sourceName": "The Hill",
+    "sourceDomain": "thehill.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as &#039;alternative&#039; to US imperialism as Dems prepare to take majorities",
+    "chineseTitle": "Live updates：Trump vetoes 3 bills; DSA hails Cuba as &#03…",
+    "originalUrl": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
+    "publishedAt": "2026-12-30T21:12:07.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.220Z",
+    "rawDescription": "President Trump vetoed three pieces of legislation Wednesday, including tweaks to a bipartisan permitting reform package and a measure that aimed to complete a Colorado water infrastructure project. Trump said in a veto message the changes to permitting reform “weaken a core achievement” of the bill. Meanwhile, Democrats are dealing with a new headache Wednesday...",
+    "contentSnippet": "President Trump vetoed three pieces of legislation Wednesday, including tweaks to a bipartisan permitting reform package and a measure that aimed to complete a Colorado water infrastructure project. Trump said in a veto message the changes to permitting reform “weaken a core achievement” of the bill. Meanwhile, Democrats are dealing with a new headache Wednesday...",
+    "summaryZh": "基于标题/摘要生成：President Trump vetoed three pieces of legislation Wednesday，including tweaks to a bipartisan permitting reform package and a measure that aimed to c…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "congress_china",
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as &#039;alternative&#039; to US imperialism as Dems prepa"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as &#039;alternative&#039; to US imperialism as Dems prepa"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "sage the changes to permitting reform \"weaken a core achievement\" of the bill. Meanwhile, Democrats are dealing with a new headache Wednesday... President Trump vetoed three pieces of legis"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Democratic Party",
+      "The Hill"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-hill https://thehill.com/policy/international/feed/"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_alr8wy",
+    "sourceName": "Axios",
+    "sourceDomain": "axios.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Trump signs ban on war and death bets on prediction markets",
+    "chineseTitle": "Trump signs ban on war and death bets on prediction marke…",
+    "originalUrl": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+    "publishedAt": "2026-12-30T20:34:38.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.169Z",
+    "rawDescription": "President Trump signed a bill into law Monday banning bets on war, death or terrorism on federally regulated prediction markets , the White House announced Tuesday evening. Why it matters: The law seeks to stop Americans from gamifying tragedy or egging on potential threats and is the first bill regulating prediction markets to pass both chambers of this Congress. What they're saying: \"Betting on war and death jeopardizes our national security by creating a perverse environment in which violence is incentivized and insiders are allowed to profit off privileged or classified information,\" Sen. Adam Schiff (D-Calif.) said in a statement. \"There is no justification for gambling on lives, or public benefit to be derived by such a market.\" How it works: The DEATH BETS Act prohibits contracts r…",
+    "contentSnippet": "President Trump signed a bill into law Monday banning bets on war, death or terrorism on federally regulated prediction markets , the White House announced Tuesday evening. Why it matters: The law seeks to stop Americans from gamifying tragedy or egging on potential threats and is the first bill regulating prediction markets to pass both chambers of this Congress. What they're saying: \"Betting on war and death jeopardizes our national security by creating a perverse environment in which violence is incentivized and insiders are allowed to profit off privileged or classified information,\" Sen. Adam Schiff (D-Calif.) said in a statement. \"There is no justification for gambling on lives, or public benefit to be derived by such a market.\" How it works: The DEATH BETS Act prohibits contracts r…",
+    "summaryZh": "基于标题/摘要生成：President Trump signed a 法案 into law Monday banning bets on war，death or terrorism on federally regulated prediction markets，白宫 announced Tuesday eve…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Trump signs ban on war and death bets on prediction markets Josephine Walker President Trump si"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Trump signs ban on war and death bets on prediction markets Josephine Walker President Trump si"
+      },
+      {
+        "entityId": "white-house",
+        "name": "White House",
+        "type": "organization",
+        "matchedAlias": "White House",
+        "confidence": "high",
+        "contextSnippet": "y banning bets on war, death or terrorism on federally regulated prediction markets , the White House announced Tuesday evening. Why it matters: The law seeks to stop Americans from gamifying"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Congress",
+        "confidence": "medium",
+        "contextSnippet": "threats and is the first bill regulating prediction markets to pass both chambers of this Congress. What they're saying: \"Betting on war and death jeopardizes our national security by crea"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "White House",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "White House",
+      "Congress",
+      "Axios"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "axios https://www.axios.com/feeds/feed.rss",
+      "axios https://api.axios.com/feed/",
+      "axios https://www.axios.com/sitemaps/last200.xml",
+      "axios https://www.axios.com/sitemap.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_i5vau2",
+    "sourceName": "The Atlantic",
+    "sourceDomain": "theatlantic.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Likely Illegal, Hard to Stop",
+    "chineseTitle": "Likely Illegal，Hard to Stop",
+    "originalUrl": "https://www.theatlantic.com/national-security/2026/12/cuba-strikes-legality-trump-constraints/689992/",
+    "publishedAt": "2026-12-30T18:31:32.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.372Z",
+    "rawDescription": "Trump’s strikes on Cuba reveal the challenges of constraining the president.",
+    "contentSnippet": "Trump’s strikes on Cuba reveal the challenges of constraining the president.",
+    "summaryZh": "基于标题/摘要生成：Trump’s strikes on Cuba reveal the challenges of constraining the president",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Likely Illegal, Hard to Stop Trump’s strikes on Cuba reveal the challenges of constraining the president. Trump’s strikes o"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Likely Illegal, Hard to Stop Trump's strikes on Cuba reveal the challenges of constraining the president. Trump's strikes on"
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "The Atlantic"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "the-atlantic https://www.theatlantic.com/feed/all/"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_dl82z7",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "The AI Accidents Waiting to Happen",
+    "chineseTitle": "The AI Accidents Waiting to Happen",
+    "originalUrl": "https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen",
+    "publishedAt": "2026-12-30T09:00:00.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.205Z",
+    "rawDescription": "What Silicon Valley and Washington can learn from the Cold War’s close calls.",
+    "contentSnippet": "What Silicon Valley and Washington can learn from the Cold War’s close calls.",
+    "summaryZh": "基于标题/摘要生成：What Silicon Valley and Washington can learn from the Cold War’s close calls",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_dzc6bs",
+    "sourceName": "Foreign Affairs",
+    "sourceDomain": "foreignaffairs.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How to Lose Latin America",
+    "chineseTitle": "How to Lose Latin America",
+    "originalUrl": "https://www.foreignaffairs.com/cuba/how-lose-latin-america",
+    "publishedAt": "2026-12-29T19:08:00.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.206Z",
+    "rawDescription": "Trump’s self-defeating war on Cuba.",
+    "contentSnippet": "Trump’s self-defeating war on Cuba.",
+    "summaryZh": "基于标题/摘要生成：Trump’s self-defeating war on Cuba",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "How to Lose Latin America Oliver Stuenkel Trump’s self-defeating war on Cuba. Trump’s self-defeating war on Cuba."
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "How to Lose Latin America Oliver Stuenkel Trump's self-defeating war on Cuba. Trump's self-defeating war on Cuba."
+      }
+    ],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Foreign Affairs"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "foreign-affairs https://www.foreignaffairs.com/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/China/rss.xml",
+      "foreign-affairs https://www.foreignaffairs.com/feeds/region/United%20States/rss.xml"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_rzj1yb",
+    "sourceName": "Politico",
+    "sourceDomain": "politico.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+    "chineseTitle": "Potential 2028 民主党人 seize on Trump’s Cuba strikes",
+    "originalUrl": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+    "publishedAt": "2026-12-29T01:30:00.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.269Z",
+    "rawDescription": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
+    "contentSnippet": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
+    "summaryZh": "基于标题/摘要生成：With the first Democratic presidential campaign launches potentially just weeks away，Trump’s strikes give possible candidates an opening to stake out…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "Potential 2028 Democrats seize on Trump’s Cuba strikes By Erin Doherty and Aaron Pellish With the first Democratic presidential c"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "Potential 2028 Democrats seize on Trump's Cuba strikes By Erin Doherty and Aaron Pellish With the first Democratic presidential c"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "Potential 2028 Democrats seize on Trump's Cuba strikes By Erin Doherty and Aaron Pellish With the first Democratic"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Democratic Party",
+      "Politico"
+    ],
+    "providersSeen": [
+      "RssProvider",
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "politico https://rss.politico.com/politics-news.xml",
+      "site:politico.com Congress China OR Taiwan OR Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_xzmk52",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe",
+    "chineseTitle": "I am not going to sign the 出口管制 Modernization Act of 2026…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yWTdkaHdncmx4bnJ5VkpsYjF0NW9aNTduMDBQYmVJWHdiU0stblhTR29naDc1M0NxUnRjb1VtdEg1TXBsNTNtZE1EZjdjeXN0czR4M0NDYXQ3ampFUHVZbVpRYWtyY3VJMVJrbEhLUmUyVjQ?oc=5",
+    "publishedAt": "2026-12-27T21:50:24.000Z",
+    "fetchedAt": "2026-12-31T03:29:58.609Z",
+    "rawDescription": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe Truth Social",
+    "contentSnippet": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe Truth Social",
+    "summaryZh": "基于标题/摘要生成：I am not going to sign the 出口管制 Modernization Act of 2026 because it is not necessary，and does serious damage to our relationship with 中国，a country w…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "唐纳德·特朗普"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "donald-trump",
+        "nameEn": "Donald Trump",
+        "nameZh": "唐纳德·特朗普",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Trump",
+        "confidence": "low",
+        "contextSnippet": "ationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe I am not going to sign the Export Controls Modernization Act"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "donald-trump",
+        "name": "Donald Trump",
+        "type": "person",
+        "matchedAlias": "Trump",
+        "confidence": "medium",
+        "contextSnippet": "ationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remembe I am not going to sign the Export Controls Modernization Act o"
+      },
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "hich no one has been tougher on than President Donald J. Trump. It was me, if you remembe Truth Social I am not going to sign the Export Controls Modernization Act of 2026 because it is not ne"
+      },
+      {
+        "entityId": "export-controls",
+        "name": "Export controls",
+        "type": "issue",
+        "matchedAlias": "export controls",
+        "confidence": "high",
+        "contextSnippet": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our rel"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Donald Trump",
+      "Truth Social",
+      "Export controls"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_tiut9o",
+    "sourceName": "Truth Social",
+    "sourceDomain": "truthsocial.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure.",
+    "chineseTitle": "Interest Expense is our Number One cost，higher than the M…",
+    "originalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wWGFpcEVvS0NBSTZuNzNNOENaYVpBbThNMzB6TXFXTTRScmpmdG8tU29CTlpqQmZKX3pDRXBFbnZ2ZnVxWTJYR01neWR2dENsWEhkX2ZNWVZVcWt0WGdCNkNXUW55RmpqbjJtY0EtcTVOYnc?oc=5",
+    "publishedAt": "2026-12-27T21:32:20.000Z",
+    "fetchedAt": "2026-12-31T03:29:58.610Z",
+    "rawDescription": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. Truth Social",
+    "contentSnippet": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. Truth Social",
+    "summaryZh": "基于标题/摘要生成：Interest Expense is our Number One cost，higher than the Military，or anything else! With Switzerland at ZERO，only because we buy so much from them，and…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "truth-social",
+        "name": "Truth Social",
+        "type": "organization",
+        "matchedAlias": "Truth Social",
+        "confidence": "high",
+        "contextSnippet": "s near ZERO, the United States has to seriously look at its going forward Cost Structure. Truth Social Interest Expense is our Number One cost, higher than the Military, or anything else! With"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Truth Social"
+    ],
+    "relatedEntityTags": [
+      "Truth Social"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "site:truthsocial.com/@realDonaldTrump China"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_ifk8xt",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Lighthizer – AFPI",
+    "chineseTitle": "The Honorable Robert Lighthizer – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2STBHMXNzZTE3d3A4RGVHQWtwemFOcVJVVUwxWDhHQjRZWU1mVkhtalFBNk1hclhTWGpENEd6ZkJDWC1Gc0xKNHNsUHRQWGE1ZHlDUVRPRm51NzlNcUJFWUxiUEI?oc=5",
+    "publishedAt": "2026-09-18T03:00:14.000Z",
+    "fetchedAt": "2026-12-31T03:29:58.256Z",
+    "rawDescription": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Lighthizer – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "key_figures"
+    ],
+    "peopleTags": [
+      "罗伯特·莱特希泽"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      },
+      {
+        "personId": "robert-lighthizer",
+        "nameEn": "Robert Lighthizer",
+        "nameZh": "罗伯特·莱特希泽",
+        "team": "特朗普团队 / 共和党政策网络",
+        "matchedAlias": "Lighthizer",
+        "confidence": "low",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Rober"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "robert-lighthizer",
+        "name": "Robert Lighthizer",
+        "type": "person",
+        "matchedAlias": "Robert Lighthizer",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert"
+      },
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Lighthizer – AFPI The Honorable Robert Lighthizer – AFPI americafirstpolicy.com The Honorable Robert Lighth"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "Robert Lighthizer",
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "\"Robert Lighthizer\"",
+      "\"Robert Lighthizer\" China",
+      "\"America First Policy Institute\" trade",
+      "\"Robert Lighthizer\" Trump"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_qjysbz",
+    "sourceName": "americafirstpolicy.com",
+    "sourceDomain": "americafirstpolicy.com",
+    "providerName": "GoogleNewsRssProvider",
+    "originalTitle": "The Honorable Robert Wilkie – AFPI",
+    "chineseTitle": "The Honorable Robert Wilkie – AFPI",
+    "originalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JTEdpWVl0SlJlaDQwUHZCLUktSV90TmhMODlqNjFYdzFqOE5YcWM5bTdmM283R25nd180U0ZVUk8zZUY3emEyd2hYcDRJbkFTcVVXcHdmSXR0dkh6bUJsMWRyWlUzX3NTOTd2NEYxNVZYdw?oc=5",
+    "publishedAt": "2026-09-18T01:04:47.000Z",
+    "fetchedAt": "2026-12-31T03:29:58.255Z",
+    "rawDescription": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "contentSnippet": "The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryZh": "基于标题/摘要生成：The Honorable Robert Wilkie – AFPI americafirstpolicy.com",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "america-first-policy-institute",
+        "name": "America First Policy Institute",
+        "type": "organization",
+        "matchedAlias": "AFPI",
+        "confidence": "high",
+        "contextSnippet": "The Honorable Robert Wilkie – AFPI The Honorable Robert Wilkie – AFPI americafirstpolicy.com The Honorable Robert Wilkie – A"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "America First Policy Institute"
+    ],
+    "relatedEntityTags": [
+      "America First Policy Institute"
+    ],
+    "providersSeen": [
+      "GoogleNewsRssProvider"
+    ],
+    "discoveryLayers": [
+      "entity"
+    ],
+    "matchedQueries": [
+      "\"America First Policy Institute\" Taiwan",
+      "AFPI"
+    ],
+    "importanceLevel": 2,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_4kwty9",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "How Foreign Aid Benefits The American People And Bolsters National Security",
+    "chineseTitle": "How Foreign Aid Benefits The American People And Bolsters…",
+    "originalUrl": "https://nationalsecurityaction.org/how-foreign-aid-benefits-the-american-people-and-bolsters-national-security",
+    "publishedAt": "2025-06-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T03:29:40.784Z",
+    "rawDescription": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "contentSnippet": "公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters National Security",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：How Foreign Aid Benefits The American People And Bolsters 国家安全",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy",
+      "other_related"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_axbi8n",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "chineseTitle": "Leading 中国 Property Developer Reports Huge loss，in Sign o…",
+    "originalUrl": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
+    "publishedAt": "2025-01-27T17:32:00.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.429Z",
+    "rawDescription": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "contentSnippet": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "summaryZh": "基于标题/摘要生成：Troubles at Vanke raise questions about the continued spread of the property crisis and whether the 中国 state will step in",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations",
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 5,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_3zp5n7",
+    "sourceName": "Wall Street Journal",
+    "sourceDomain": "wsj.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "chineseTitle": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies…",
+    "originalUrl": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
+    "publishedAt": "2025-01-27T17:12:00.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.429Z",
+    "rawDescription": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "contentSnippet": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "summaryZh": "基于标题/摘要生成：Some of the women were held alone for extended periods and spent eight months in tunnels，an Israeli medical official said",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "china_tech_policy"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [],
+    "relatedOrganizationTags": [],
+    "relatedEntityTags": [
+      "Wall Street Journal"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "wall-street-journal https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_9b0wvn",
+    "sourceName": "National Security Action",
+    "sourceDomain": "nationalsecurityaction.org",
+    "providerName": "SitemapProvider",
+    "originalTitle": "American Public Opinion On Us China Policy",
+    "chineseTitle": "American Public Opinion On Us 中国 政策",
+    "originalUrl": "https://nationalsecurityaction.org/american-public-opinion-on-us-china-policy",
+    "publishedAt": "2024-07-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T03:29:40.783Z",
+    "rawDescription": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "contentSnippet": "公开 sitemap 条目：American Public Opinion On Us China Policy",
+    "summaryZh": "基于标题/摘要生成：公开 sitemap 条目：American Public Opinion On Us 中国 政策",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_china_relations"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "china-policy",
+        "name": "China policy",
+        "type": "issue",
+        "matchedAlias": "China policy",
+        "confidence": "high",
+        "contextSnippet": "American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Opinion On Us China Policy 公开 sitemap 条目：American Public Op"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "National Security Action"
+    ],
+    "relatedEntityTags": [
+      "China policy",
+      "National Security Action"
+    ],
+    "providersSeen": [
+      "SitemapProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "national-security-action https://nationalsecurityaction.org/sitemap.xml",
+      "national-security-action https://nationalsecurityaction.org/robots.txt"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": true
+  },
+  {
+    "id": "art_1nutzs",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill",
+    "chineseTitle": "Meet the woman steering Biden's bipartisan winning streak…",
+    "originalUrl": "https://www.cnn.com/2022/12/11/politics/louisa-terrell-legislative-director/index.html",
+    "publishedAt": "2022-12-11T16:16:48.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.328Z",
+    "rawDescription": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "contentSnippet": "The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divided Congresses in history. From bipartisan action on infrastructure, gun safety and same-sex marriage to party-line bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms.",
+    "summaryZh": "基于标题/摘要生成：The Biden administration managed to rack up a long list of major legislative wins in its first two years despite facing one of the most closely-divid…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china",
+      "china_tech_policy",
+      "key_figures"
+    ],
+    "peopleTags": [
+      "乔·拜登"
+    ],
+    "peopleMatches": [
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midt"
+      },
+      {
+        "personId": "joe-biden",
+        "nameEn": "Joe Biden",
+        "nameZh": "乔·拜登",
+        "team": "民主党重点人物",
+        "matchedAlias": "Biden",
+        "confidence": "low",
+        "contextSnippet": "Meet the woman steering Biden's bipartisan winning streak on Capitol Hill The Biden administration managed to rack up"
+      }
+    ],
+    "entityMatches": [
+      {
+        "entityId": "joe-biden",
+        "name": "Joe Biden",
+        "type": "person",
+        "matchedAlias": "Joe Biden",
+        "confidence": "high",
+        "contextSnippet": "bills tackling climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midte"
+      },
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "climate change and expanding health care coverage, it's a record President Joe Biden and Democrats on the ballot were all eager to tout on the campaign trail during the midterms. The Biden"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party"
+    ],
+    "relatedEntityTags": [
+      "Joe Biden",
+      "Democratic Party",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 4,
+    "chinaRelated": false
+  },
+  {
+    "id": "art_at8qj6",
+    "sourceName": "CNN Politics",
+    "sourceDomain": "cnn.com",
+    "providerName": "RssProvider",
+    "originalTitle": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter",
+    "chineseTitle": "How Kyrsten Sinema's decision makes 民主党人' 2024 参议院 map ti…",
+    "originalUrl": "https://www.cnn.com/2022/12/10/politics/kyrsten-sinema-independent-democrats/index.html",
+    "publishedAt": "2022-12-10T17:24:17.000Z",
+    "fetchedAt": "2026-12-31T03:29:37.326Z",
+    "rawDescription": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "contentSnippet": "Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with the party in the Senate, so the Democratic caucus still has 51 members. Now, instead of 49 Democrats and two independents within their ranks, the caucus has 48 Democrats and three independents.",
+    "summaryZh": "基于标题/摘要生成：Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday by becoming an independent. The former Democrat is still caucusing with…",
+    "summaryBasis": "基于标题/摘要生成",
+    "topicTags": [
+      "us_domestic",
+      "congress_china"
+    ],
+    "peopleTags": [],
+    "peopleMatches": [],
+    "entityMatches": [
+      {
+        "entityId": "democratic-party",
+        "name": "Democratic Party",
+        "type": "team",
+        "matchedAlias": "Democrats",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political wo"
+      },
+      {
+        "entityId": "congress",
+        "name": "Congress",
+        "type": "organization",
+        "matchedAlias": "Senate",
+        "confidence": "medium",
+        "contextSnippet": "How Kyrsten Sinema's decision makes Democrats' 2024 Senate map tighter Arizona Sen. Kyrsten Sinema decided to shake up the political world on Friday"
+      }
+    ],
+    "relatedOrganizationTags": [
+      "Democratic Party",
+      "Congress"
+    ],
+    "relatedEntityTags": [
+      "Democratic Party",
+      "Congress",
+      "CNN Politics"
+    ],
+    "providersSeen": [
+      "RssProvider"
+    ],
+    "discoveryLayers": [
+      "source"
+    ],
+    "matchedQueries": [
+      "cnn-politics http://rss.cnn.com/rss/cnn_allpolitics.rss"
+    ],
+    "importanceLevel": 3,
+    "chinaRelated": false
+  }
+]
